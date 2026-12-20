@@ -92,35 +92,6 @@ class SettingsScreen extends StatelessWidget {
           ),
 
           const SizedBox(height: 22),
-          _SectionLabel('IKLAN'),
-          _SettingCard(
-            child: Row(
-              children: [
-                const Icon(Icons.ads_click, color: ManorColors.goldSoft, size: 20),
-                const SizedBox(width: 12),
-                Expanded(
-                  child: Column(
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    children: [
-                      Text('Tampilkan Iklan', style: ManorTheme.body(size: 15, color: ManorColors.ivory)),
-                      const SizedBox(height: 2),
-                      Text(
-                        'Banner & interstitial dengan frekuensi wajar',
-                        style: ManorTheme.body(size: 12, color: ManorColors.muted),
-                      ),
-                    ],
-                  ),
-                ),
-                Switch(
-                  value: state.adsEnabled,
-                  activeColor: ManorColors.gold,
-                  onChanged: (v) => state.setAdsEnabled(v),
-                ),
-              ],
-            ),
-          ),
-
-          const SizedBox(height: 22),
           _SectionLabel('TENTANG'),
           _SettingCard(
             child: Column(

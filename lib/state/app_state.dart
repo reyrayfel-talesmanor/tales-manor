@@ -52,7 +52,6 @@ class AppState extends ChangeNotifier {
   static const _kHistory = 'tm_history';
   static const _kFontSize = 'tm_font_size';
   static const _kDarkReading = 'tm_dark_reading';
-  static const _kAds = 'tm_ads_enabled';
 
   Future<void> init() async {
     try {
@@ -84,7 +83,7 @@ class AppState extends ChangeNotifier {
     }
     fontSize = p.getDouble(_kFontSize) ?? 18.0;
     darkReading = p.getBool(_kDarkReading) ?? true;
-    adsEnabled = p.getBool(_kAds) ?? true;
+    adsEnabled = true;
   }
 
   Future<void> _saveBookmarks() async {
@@ -188,9 +187,4 @@ class AppState extends ChangeNotifier {
     await _prefs?.setBool(_kDarkReading, value);
   }
 
-  Future<void> setAdsEnabled(bool value) async {
-    adsEnabled = value;
-    notifyListeners();
-    await _prefs?.setBool(_kAds, value);
-  }
 }
