@@ -7,16 +7,17 @@ import android.widget.ImageView
 import android.widget.TextView
 import com.google.android.gms.ads.nativead.NativeAd
 import com.google.android.gms.ads.nativead.NativeAdView
-import io.flutter.plugins.googlemobileads.GoogleMobileAdsPlugin
+import io.flutter.plugins.googlemobileads.GoogleMobileAdsPlugin.NativeAdFactory
 
 class ListTileNativeAdFactory(
     private val context: Context
-) : GoogleMobileAdsPlugin.NativeAdFactory {
+) : NativeAdFactory {
 
     override fun createNativeAd(
         nativeAd: NativeAd,
         customOptions: MutableMap<String, Any>?
     ): NativeAdView {
+
         val adView = LayoutInflater.from(context)
             .inflate(R.layout.list_tile_native_ad, null) as NativeAdView
 
@@ -39,6 +40,7 @@ class ListTileNativeAdFactory(
             smallLabel.visibility = View.INVISIBLE
             largeLabel.visibility = View.VISIBLE
         }
+
         adView.iconView = iconView
 
         val headlineView = adView.findViewById<TextView>(
