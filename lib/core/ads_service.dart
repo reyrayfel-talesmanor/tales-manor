@@ -5,10 +5,10 @@ import 'package:google_mobile_ads/google_mobile_ads.dart';
 
 class AdIds {
   static const String androidBannerTest =
-      'ca-app-pub-6762612124671787/7498519824';
+    'ca-app-pub-3940256099942544/6300978111';
 
-  static const String androidInterstitialTest =
-      'ca-app-pub-6762612124671787/5770505184';
+static const String androidInterstitialTest =
+    'ca-app-pub-3940256099942544/1033173712';
 
   static const String bannerUnitId = androidBannerTest;
   static const String interstitialUnitId = androidInterstitialTest;
