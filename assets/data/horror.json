@@ -1,0 +1,845 @@
+{
+  "genre": "Horror",
+  "stories": [
+    {
+      "id": "hr-01",
+      "title": "Rumah yang Menghitung",
+      "author": "Aksara Wening",
+      "genre": "Horror",
+      "tagline": "Setiap malam, rumah itu menghitung penghuninya.",
+      "synopsis": "Sebuah keluarga pindah ke rumah tua di pinggir kota. Setiap tengah malam, mereka mendengar suara ketukan berurutan dari lantai atas, seperti seseorang menghitung. Ketika hitungan itu mencapai angka yang salah, salah satu dari mereka menghilang.",
+      "featured": true,
+      "accentIndex": 5,
+      "chapters": [
+        {
+          "number": 1,
+          "title": "Rumah Baru",
+          "paragraphs": [
+            "Ayah membuka setiap pintu di lantai atas satu per satu. Kamar-kamarnya kosong, hanya berisi lemari tua dan kasur tanpa seprai. Di ujung lorong, ada pintu yang tidak bisa dibuka. 'Nanti saja,' katanya kepada istrinya. 'Mungkin kuncinya hilang.'",
+            "Malam itu, Sari terbangun dan melihat ayahnya berdiri di kaki tempat tidur, menatap langit-langit. 'Ayah dengar?' bisiknya. Ayah mengangguk.",
+            "Dari atas, suara itu terus berdetak, teratur, seperti jantung yang tidak mau berhenti. Tidak ada yang tidur lagi sampai pagi."
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Hitungan Pertama",
+          "paragraphs": [
+            "Pagi harinya, Ayah memeriksa seluruh lantai atas dengan meteran dan kertas. Ia menggambar denah, menandai setiap kamar, dan menghitung luasnya. Hasilnya membuatnya terdiam: ada ruang kosong selebar satu kamar di antara kamar Dika dan kamar Sari yang tidak punya pintu.",
+            "Ia mengetuk dinding itu. Bunyinya kopong. Di dalamnya, sesuatu mengetuk balik, tiga kali, pelan, seperti menjawab. Ayah menarik tangannya cepat-cepat dan menutup telinga Sari.",
+            "'Jangan bilang siapa-siapa,' katanya. 'Kita cari rumah lain.' Tetapi kontrak sewa sudah ditandatangani untuk setahun."
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Angka yang Salah",
+          "paragraphs": [
+            "Ibu duduk di dapur lama setelah Sari pergi ke sekolah. Ia membuka album foto keluarga dan menatap halaman demi halaman. Ada foto liburan di pantai: tiga orang. Ada foto ulang tahun: tiga orang. Di setiap foto, ada ruang kosong di sebelah Sari, seperti seseorang sengaja dipotong dari gambar.",
+            "Ia menutup album dan menangis tanpa suara. Ayah memeluknya dari belakang. 'Kita punya dua anak,' katanya, suaranya pecah. 'Aku tahu.",
+            "Aku tahu.' Mereka berdua berdiri di dapur, saling memegang, sementara di lantai atas, suara ketukan itu mulai lagi, lebih awal dari biasanya, seperti tidak sabar."
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Kamar yang Kosong",
+          "paragraphs": [
+            "Di dalam kamar itu, Ayah menemukan sebuah sepeda kecil di sudut, masih baru, dengan roda bantu yang belum dilepas. Di dinding, ada gambar krayon: rumah, pohon mangga, dan empat orang yang berpegangan tangan. Di bawah gambar itu, tulisan anak-anak: 'Keluarga Wijaya'.",
+            "Ayah duduk di tempat tidur anak itu dan memegang bantalnya. Bantal itu masih berbau rambut anak, bau sabun dan keringat pagi.",
+            "Ia menekan wajahnya ke bantal dan menangis seperti anak kecil. Di ambang pintu, Sari berdiri, menatapnya bingung. 'Ayah, kenapa Ayah menangis?' Ayah tidak bisa menjawab."
+          ]
+        },
+        {
+          "number": 5,
+          "title": "Aturan Rumah",
+          "paragraphs": [
+            "Mereka membaca buku harian itu bersama-sama di meja dapur. Halaman-halamannya penuh gambar: rumah dengan mata, tangga yang menghitung, dan anak laki-laki yang bersembunyi di bawah tempat tidur. Di salah satu halaman, ada gambar empat orang dengan angka di atas kepala mereka: 1, 2, 3, 4.",
+            "Di halaman terakhir, tulisan anak itu lebih besar dan lebih miring: 'Aku tidak mau dihitung. Aku sembunyi.",
+            "Kalau rumah tidak menemukanku, mungkin ia akan berhenti.' Ibu menutup buku itu. 'Dia bersembunyi,' bisiknya. 'Dia bersembunyi di suatu tempat di rumah ini.'"
+          ]
+        },
+        {
+          "number": 6,
+          "title": "Malam Ketiga",
+          "paragraphs": [
+            "Ibu berlari ke lantai atas, membuka setiap lemari, mengintip ke bawah setiap tempat tidur. Ayah menyusul, memanggil nama yang tidak bisa ia ucapkan. Sari berdiri di tengah lorong, memegang boneka, dan berkata pelan, 'Dia ada di kamar yang tidak ada pintunya.'",
+            "Mereka menatap dinding kopong itu. Ayah mengambil palu dan memukulnya sekali, dua kali, sampai papan kayu pecah.",
+            "Di baliknya, ada ruang sempit berdebu, dan di sudut, seorang anak laki-laki duduk memeluk lututnya, menatap mereka dengan mata yang sudah lama tidak berkedip. 'Aku sudah bilang jangan dihitung,' katanya."
+          ]
+        },
+        {
+          "number": 7,
+          "title": "Menghitung Mundur",
+          "paragraphs": [
+            "Mereka menghitung mundur bersama-sama, suara mereka bergabung di ruang tamu yang gelap. Setiap angka yang mereka ucapkan membuat rumah bergetar pelan, seperti mesin yang kehabisan bahan bakar. Ketukan di atas melambat, lalu berhenti sama sekali.",
+            "Ketika angka nol diucapkan, hening. Lalu terdengar suara langkah kecil di tangga. Dika turun pelan-pelan, menggosok matanya, dan bertanya, 'Kenapa lampunya mati?' Ibu berlari memeluknya.",
+            "Sari ikut memeluk. Ayah berdiri di belakang mereka, menangis, dan untuk pertama kalinya sejak mereka pindah, rumah itu terasa seperti rumah."
+          ]
+        },
+        {
+          "number": 8,
+          "title": "Nol",
+          "paragraphs": [
+            "Mereka mengemas barang-barang pada malam itu juga, tanpa menunggu pagi. Dika dan Sari tidur di mobil, sementara ayah dan ibu mengangkut kardus. Sebelum pergi, Ayah kembali ke lantai atas dan menutup pintu kamar itu dengan rapat. 'Kami sudah menghitung dengan benar,' katanya kepada rumah itu. 'Jangan ganggu keluarga lain.'",
+            "Rumah itu dijual kembali tiga bulan kemudian kepada keluarga lain. Agen properti yang sama menyerahkan kunci dengan senyum yang sama.",
+            "Di buku harian yang tertinggal di bawah kasur, di halaman terakhir, ada tulisan baru yang belum pernah ada sebelumnya: 'Terima kasih sudah menghitung dengan benar. Aku akan menunggu yang berikutnya.'"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hr-02",
+      "title": "Cermin Kamar 304",
+      "author": "Nara Sastrawijaya",
+      "genre": "Horror",
+      "tagline": "Pantulanmu di kamar itu tidak selalu mengikuti gerakanmu.",
+      "synopsis": "Seorang perawat magang di rumah sakit tua menemukan cermin di kamar 304 yang tidak memantulkan ruangan, melainkan versi lain dari kamar itu. Setiap malam, pantulan di cermin mulai bergerak sendiri.",
+      "featured": false,
+      "accentIndex": 5,
+      "chapters": [
+        {
+          "number": 1,
+          "title": "Kamar 304",
+          "paragraphs": [
+            "Nadia berdiri di ambang pintu kamar 304 dengan ember dan kain pel. Udara di dalam terasa lebih dingin daripada lorong, dan debu di lantai tebal seperti salju. Ia menyalakan lampu, tetapi lampu itu berkedip dua kali lalu mati. Ia terpaksa bekerja dengan cahaya dari jendela yang tertutup kain hitam.",
+            "Ketika ia menarik kain itu, cahaya sore masuk dan menerpa cermin di dinding utara.",
+            "Untuk sesaat, Nadia melihat pantulannya sendiri berdiri di tengah kamar, tetapi ruangan di pantulan itu tampak lebih terang, lebih bersih, seperti kamar yang baru saja dirapikan seseorang."
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Pantulan yang Salah",
+          "paragraphs": [
+            "Nadia menyelesaikan pekerjaannya cepat-cepat dan keluar. Di lorong, ia bertemu perawat senior yang menatapnya dengan wajah cemas. 'Kau baik-baik saja?' tanya perempuan itu. 'Kamar itu...' Nadia menggeleng. 'Cuma berdebu.' Perawat senior mengangguk, tetapi matanya mengikuti Nadia sampai ia menghilang di ujung lorong.",
+            "Malam itu, Nadia tidak bisa tidur. Ia terus memikirkan kursi di cermin, sosok yang duduk membelakanginya. Ia mencoba meyakinkan diri bahwa itu hanya bayangan, kelelahan, pantulan lampu.",
+            "Tetapi ia masih ingat bentuk bahu itu, dan cara kepala itu menunduk, seperti orang yang menunggu sangat lama."
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Malam Pertama",
+          "paragraphs": [
+            "Nadia berdiri di ambang pintu kamar 304, senter di tangan. Di dalam cermin, kamar itu terang oleh lampu yang tidak ada di dunia nyata. Perempuan berseragam perawat itu duduk di kursi, punggungnya tegak, tangannya terlipat di pangkuan. Nadia menunggu. Perempuan itu tidak bergerak.",
+            "Setelah beberapa menit, Nadia memberanikan diri melangkah masuk. Ketika kakinya melewati ambang, perempuan di cermin itu menoleh pelan, seperti orang yang baru mendengar pintu terbuka.",
+            "Wajahnya pucat, matanya lelah, dan seragamnya tampak basah di bagian dada. Nadia mundur dan menutup pintu dengan keras."
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Perawat Lain",
+          "paragraphs": [
+            "Perawat senior itu menatap Nadia lama sebelum berbicara. 'Rina bekerja di sini sepuluh tahun lalu. Ia perawat yang baik. Suatu malam, ia masuk ke kamar 304 untuk memeriksa pasien. Pasien itu sudah meninggal sejak sore. Kami hanya menemukan seragamnya di kursi, terlipat rapi, seperti sengaja ditinggalkan.'",
+            "'Sejak itu, kamar 304 dikunci. Kami bilang kamar itu rusak. Tapi sebenarnya kami takut. Setiap malam, ada yang mendengar suara kursi bergeser dari dalam.",
+            "Kami tidak pernah membukanya. Sampai kau datang.' Perawat senior menggenggam tangan Nadia. 'Kalau kau melihatnya, jangan menatap terlalu lama. Ia tidak jahat. Ia hanya... terjebak.'"
+          ]
+        },
+        {
+          "number": 5,
+          "title": "Ajakan",
+          "paragraphs": [
+            "Nadia menempelkan telapak tangannya ke kaca. Dingin, seperti menyentuh es. Di seberang, perempuan itu melakukan hal yang sama, dan untuk sesaat Nadia merasakan sesuatu yang aneh: seperti dua tangan yang menyatu, seperti dua detak jantung yang saling mendengar.",
+            "Perempuan itu membuka mulutnya dan berbicara, tetapi suaranya tidak keluar. Nadia membaca gerakan bibirnya: 'Aku tidak bisa keluar. Pintunya terkunci dari sini.' Nadia menoleh ke pintu kamar 304.",
+            "Pintu itu tertutup, tetapi tidak terkunci. Ia mendorongnya, dan pintu itu terbuka dengan mudah. Ketika ia menoleh kembali ke cermin, perempuan itu sudah berdiri tepat di depan kaca, menatapnya dengan mata yang penuh harap."
+          ]
+        },
+        {
+          "number": 6,
+          "title": "Di Balik Kaca",
+          "paragraphs": [
+            "Nadia menyadari sesuatu yang membuat darahnya dingin: di dalam cermin, pintu kamar 304 terbuka, tetapi di luar pintu itu hanya ada kegelapan, bukan lorong rumah sakit. Perempuan itu tidak bisa keluar karena di sisinya, tidak ada dunia untuk dituju.",
+            "Nadia menutup pintu kamar, lalu membukanya lagi. Di cermin, pintu itu tetap menampilkan kegelapan. Ia mencoba menyalakan lampu kamar, dan di cermin, lampu itu tidak menyala.",
+            "'Kau butuh pintu yang benar,' kata Nadia pelan. Perempuan di cermin mengangguk, lalu menunjuk ke arah Nadia, lalu ke arah dirinya sendiri. Nadia mengerti: ia harus menukar tempat, sebentar saja."
+          ]
+        },
+        {
+          "number": 7,
+          "title": "Menukar Tempat",
+          "paragraphs": [
+            "Nadia terbangun di kamarnya sendiri dengan jantung berdebar. Ia bermimpi berada di kamar 304 versi cermin: dinding yang sama, kursi yang sama, tetapi pintunya terbuka ke kegelapan yang dingin. Perempuan itu duduk di kursi, menatapnya dengan wajah yang mirip wajahnya sendiri, hanya lebih tua dan lebih lelah.",
+            "'Kalau kau mau, kita bisa bertukar,' kata perempuan itu dalam mimpinya. 'Kau di sini, aku di luar. Hanya sebentar.",
+            "Aku hanya ingin melihat lorong sekali lagi.' Nadia terbangun dengan keringat dingin dan menatap cermin di kamarnya sendiri. Pantulannya normal. Tetapi untuk sesaat, ia melihat perempuan itu tersenyum."
+          ]
+        },
+        {
+          "number": 8,
+          "title": "Cermin Pecah",
+          "paragraphs": [
+            "Nadia membawa palu ke kamar 304 pada siang hari, ketika matahari masuk lewat jendela yang tidak lagi ditutup kain. Perempuan di cermin menggeleng panik, menempelkan kedua tangannya ke kaca. 'Jangan! Kalau kau pecahkan, aku tidak bisa keluar selamanya!'",
+            "Nadia menghentikan palunya. Ia menatap perempuan itu lama, lalu menoleh ke pintu kamar yang terbuka. 'Kalau aku membuka pintu ini, kau bisa keluar?' Perempuan itu mengangguk. Nadia meletakkan palu, berjalan ke pintu, dan membukanya lebar-lebar.",
+            "Angin dari lorong masuk, menerpa cermin. Ketika Nadia menoleh, cermin itu kosong, hanya memantulkan kamar yang berdebu dan sunyi. Untuk pertama kalinya dalam sepuluh tahun, kamar 304 terasa tenang."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hr-03",
+      "title": "Suara di Sumur Tua",
+      "author": "Rendra Mahesa",
+      "genre": "Horror",
+      "tagline": "Sumur itu tidak dalam. Yang dalam adalah apa yang menunggu di dasarnya.",
+      "synopsis": "Di desa kering, sebuah sumur tua kembali berair setelah puluhan tahun. Warga mulai mengambil airnya, tetapi setiap malam mereka mendengar suara anak kecil memanggil dari dasar sumur. Seorang pemuda memutuskan untuk turun dan mencari tahu.",
+      "featured": false,
+      "accentIndex": 1,
+      "chapters": [
+        {
+          "number": 1,
+          "title": "Sumur yang Berair",
+          "paragraphs": [
+            "Joko berdiri di tepi sumur bersama warga lain, menatap air yang meluap. Air itu jernih sekali sampai ia bisa melihat dasar sumur yang dalam, dan di dasarnya, sesuatu berkilau seperti koin. Seorang lelaki tua mengulurkan timba, menimba air, lalu meminumnya. 'Segar,' katanya. Warga bersorak lagi.",
+            "Nenek Joko menarik lengannya. 'Jangan minum air itu,' bisiknya. 'Ingat cerita yang dulu kusampaikan? Sumur ini bukan sumur biasa.' Joko menatap air di timba.",
+            "Di permukaannya, pantulan wajahnya tampak sedikit berbeda, lebih muda, seperti wajah anak kecil. Ia mengalihkan pandangan dan menurunkan timba."
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Suara Malam",
+          "paragraphs": [
+            "Joko duduk di tepi sumur sampai suara itu berhenti. Ia menyalakan lampu minyak dan menatap ke dalam. Airnya tenang, hitam, memantulkan wajahnya. 'Siapa di sana?' tanyanya. Tidak ada jawaban. Hanya gema suaranya sendiri yang kembali dari dinding batu, pelan, seperti bisikan.",
+            "Ketika ia berdiri untuk pulang, ia melihat sesuatu di dasar sumur: sebuah tangan kecil, putih, menempel di dinding batu, lalu menghilang ke dalam air.",
+            "Joko berlari pulang tanpa menoleh. Malam itu, ia mengunci pintunya dan duduk di dapur sampai pagi, ditemani lampu minyak yang menyala sampai habis."
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Yang Ditarik",
+          "paragraphs": [
+            "Warga berkumpul di balai desa. Ibu dari anak yang hilang menangis histeris, dipeluk suaminya. 'Dia hanya bermain di dekat sumur,' katanya. 'Dia tidak pernah pergi jauh.' Seorang lelaki mengusulkan agar sumur itu ditutup lagi dengan papan. 'Terlambat,' kata Nenek Joko dari sudut ruangan. 'Sumur itu sudah membuka mulutnya.'",
+            "Malam itu, Joko duduk di jendela, menatap sumur di kejauhan. Suara anak-anak itu sekarang banyak, saling menimpa, seperti paduan suara yang tidak selaras.",
+            "Di antara suara-suara itu, ia mendengar satu suara yang lebih jelas: 'Kakak... tolong...' Suara itu memanggilnya dengan nada yang membuat dadanya sesak, seperti suara adik yang sudah lama hilang."
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Cerita Nenek",
+          "paragraphs": [
+            "Nenek Joko menutup wajahnya dengan kedua tangan. 'Dulu, setiap kali ada anak yang lahir tanpa ayah, kami membawanya ke sumur ini. Kami bilang anak itu dibawa ke kota. Kami tidak pernah menyebut namanya lagi.' Ia menangis. 'Aku masih kecil waktu itu. Aku hanya melihat. Aku tidak berani bicara.'",
+            "Joko memegang tangan neneknya. 'Sekarang aku akan bicara,' katanya. Ia mengambil tali, senter, dan sebilah pisau.",
+            "Nenek Joko mencoba menahannya, tetapi Joko sudah berjalan ke pintu. 'Kalau aku tidak kembali,' katanya, 'bilang ke warga untuk menutup sumur ini dengan batu, bukan papan.'"
+          ]
+        },
+        {
+          "number": 5,
+          "title": "Turun ke Dasar",
+          "paragraphs": [
+            "Joko turun perlahan, kakinya menapaki dinding batu yang licin. Air di bawahnya hitam dan dingin, tetapi ketika ia menyentuhnya, air itu tidak membasahi bajunya. Ia bisa bernapas, seperti berada di udara terbuka. Di kedalaman, dinding sumur terbuka menjadi gua kecil, dan di dalamnya, tulang-tulang kecil berserakan di lantai berlumut.",
+            "Seorang anak perempuan duduk di tengah gua, memeluk lututnya. Rambutnya panjang dan basah, dan gaunnya sudah pudar menjadi abu-abu.",
+            "Ia mengangkat kepala ketika Joko masuk. 'Kau datang,' katanya. 'Aku sudah lama memanggil. Tapi yang lain juga memanggil, dan mereka lebih kuat.'"
+          ]
+        },
+        {
+          "number": 6,
+          "title": "Anak yang Menunggu",
+          "paragraphs": [
+            "Wati menunjuk ke sudut-sudut gua. Di kegelapan, Joko melihat banyak pasang mata kecil, berkedip pelan. 'Mereka marah,' kata Wati. 'Mereka tidak pernah punya nama. Mereka tidak pernah dikubur. Mereka hanya ingin seseorang mengingat.' Joko mengangguk. 'Aku akan mengingat,' katanya. 'Semua dari kalian.'",
+            "Ia mengeluarkan buku catatan dari sakunya dan mulai menulis. 'Siapa namamu?' tanyanya kepada mata-mata di kegelapan.",
+            "Satu per satu, suara kecil menyebut nama: Wati, Slamet, Rini, Bayu, Lastri. Joko menulis semuanya, tangannya gemetar, tetapi ia tidak berhenti sampai tidak ada lagi suara yang menjawab."
+          ]
+        },
+        {
+          "number": 7,
+          "title": "Mengangkat Tulang",
+          "paragraphs": [
+            "Joko mengangkat tulang-tulang itu satu per satu ke permukaan, dibantu seutas tali dan keranjang. Warga yang tadinya menolak akhirnya ikut membantu ketika Nenek Joko berdiri di tepi sumur dan berkata, 'Kalau kalian tidak membantu, kalian sama seperti mereka yang dulu menenggelamkan anak-anak itu.'",
+            "Mereka menguburkan tulang-tulang itu di pemakaman desa, satu per satu, dengan nama yang ditulis Joko di papan kayu. Malam terakhir, Wati muncul di mimpi Joko.",
+            "'Terima kasih,' katanya. 'Sekarang aku bisa pergi. Mereka juga.' Joko terbangun dengan mata basah dan melihat langit di jendela sudah terang."
+          ]
+        },
+        {
+          "number": 8,
+          "title": "Sumur Kering",
+          "paragraphs": [
+            "Pagi berikutnya, sumur itu kering lagi. Warga berdiri di sekelilingnya, kecewa tetapi tidak ada yang berani mengeluh. Anak yang hilang ditemukan duduk di tepi sumur, basah dan bingung, tetapi hidup. Ia tidak ingat apa pun, hanya berkata, 'Ada anak perempuan yang menuntunku pulang.'",
+            "Joko menutup sumur itu dengan papan baru dan menanam bunga di atasnya. Setiap malam, ia duduk di dekatnya, bukan karena takut, tetapi karena ia berjanji akan menjaga.",
+            "Kadang-kadang, ketika angin berhembus, bunga-bunga itu bergoyang pelan, dan Joko merasa ada anak-anak yang bermain di sekitarnya, kali ini dengan tawa, bukan tangis."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hr-04",
+      "title": "Lift Lantai Tiga Belas",
+      "author": "Sekar Ayuningtyas",
+      "genre": "Horror",
+      "tagline": "Gedung itu punya dua belas lantai. Lift-nya punya tiga belas.",
+      "synopsis": "Seorang satpam malam di gedung perkantoran menemukan bahwa lift di gedungnya memiliki tombol lantai tiga belas yang tidak ada di denah. Setiap kali seseorang menekannya, mereka tidak pernah kembali dengan cara yang sama.",
+      "featured": false,
+      "accentIndex": 4,
+      "chapters": [
+        {
+          "number": 1,
+          "title": "Tombol yang Tidak Ada",
+          "paragraphs": [
+            "Rudi menatap tombol itu lama. Tulisannya samar, seperti digores dengan kuku, dan warnanya lebih gelap dari tombol lain. Ia mengeluarkan ponsel dan memotret panel itu. Di foto, tombol 13 terlihat jelas. Ia mengirim foto itu ke satpam senior, tetapi tidak ada balasan.",
+            "Pukul dua pagi, Rudi menyelesaikan patroli dan kembali ke pos. Ia membuka buku catatan serah terima. Di halaman terakhir, ada tulisan tangan yang bukan tulisannya: 'Jangan naik ke 13.",
+            "Kalau kau naik, kau harus diingat.' Rudi menatap tulisan itu, lalu menatap lift di ujung lobi. Pintu lift itu terbuka pelan, seolah memanggil."
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Tekanan Pertama",
+          "paragraphs": [
+            "Lorong di lantai 13 panjang dan sunyi. Lampu-lampu kuning di langit-langit berkedip pelan, dan udara berbau kapur dan kertas tua. Rudi berjalan pelan, senter di tangan, dan setiap langkahnya terdengar seperti dua langkah: miliknya, dan sesuatu yang mengikuti di belakang.",
+            "Di ujung lorong, pintu bertuliskan 'Ruang Arsip' itu setengah terbuka. Cahaya lampu meja bocor dari celahnya. Rudi mendorong pintu dan masuk.",
+            "Rak-rak penuh berkas menjulang sampai langit-langit, dan di meja, buku tamu itu terbuka. Nama terakhir di halaman itu: 'Rudi', dengan tanggal malam ini. Di bawahnya, tulisan kecil: 'Belum kembali.'"
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Ruang Arsip",
+          "paragraphs": [
+            "Rudi membalik halaman buku tamu. Nama-nama itu berasal dari tahun-tahun yang berbeda: 1998, 2004, 2011, 2019. Di sebelah setiap nama, ada tulisan 'Belum kembali', kecuali beberapa yang bertuliskan 'Kembali'. Nama-nama yang kembali itu ditulis dengan tinta yang lebih terang.",
+            "Ia mendengar suara langkah di lorong. Cepat-cepat ia menutup buku dan bersembunyi di balik rak. Seorang lelaki berpakaian rapi lewat, membawa tas kerja, berjalan menuju lift.",
+            "Wajahnya kosong, matanya menatap lurus ke depan. Rudi tidak mengenalnya, tetapi ia yakin lelaki itu bukan penghuni lantai 13. Lelaki itu baru saja tersesat."
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Kembali",
+          "paragraphs": [
+            "Rudi pulang dengan tangan gemetar. Ia duduk di dapur, menyalakan lampu, dan menatap jam. Pukul 03.00. Ia baru masuk lift pukul 01.00. Dua jam hilang, seperti dihapus dari hidupnya. Ia memeriksa ponselnya: tidak ada sinyal, dan baterainya turun dari 80 persen menjadi 12 persen.",
+            "Pagi berikutnya, ia bertanya kepada satpam senior. Lelaki itu menatapnya dengan wajah aneh. 'Lantai tiga belas? Gedung ini cuma dua belas lantai, Rudi.",
+            "Kau mimpi.' Rudi menunjukkan foto panel lift di ponselnya. Foto itu sudah tidak ada. Galeri ponselnya kosong, seperti baru diformat."
+          ]
+        },
+        {
+          "number": 5,
+          "title": "Yang Tidak Kembali",
+          "paragraphs": [
+            "Rudi memeriksa rekaman CCTV berulang kali. Karyawan itu masuk lift pukul 23.52, menekan tombol, lalu lift naik. Angka di layar: 12... 13. Pintu terbuka, karyawan itu keluar, dan pintu menutup. Lift turun kembali ke lobi. Pintunya terbuka. Kosong.",
+            "Rudi mencatat waktu itu di buku kecilnya. Ia juga mencatat nama karyawan itu: Pak Hendra, bagian keuangan.",
+            "Malam itu, ia duduk di pos dan menulis nama itu berulang kali di kertas, seperti orang yang takut lupa. 'Pak Hendra,' bisiknya. 'Pak Hendra. Bagian keuangan. Punya dua anak.'"
+          ]
+        },
+        {
+          "number": 6,
+          "title": "Buku Tamu",
+          "paragraphs": [
+            "Rudi kembali ke lantai 13 keesokan malamnya. Buku tamu itu masih di meja, dan nama Pak Hendra sudah tertulis di halaman terakhir, dengan tulisan 'Belum kembali'. Di halaman belakang buku, ada catatan: 'Lantai ini menyimpan orang yang tidak diingat. Kalau kau mau keluar, kau harus diingat oleh seseorang di lantai bawah.'",
+            "Rudi menutup buku dan menatap rak-rak arsip. Di salah satu rak, ada map dengan nama Pak Hendra. Ia membukanya: foto keluarga, salinan KTP, surat keterangan kerja.",
+            "Di belakang foto keluarga, ada tulisan tangan anak kecil: 'Untuk Ayah, semoga cepat pulang.' Rudi menyimpan foto itu di sakunya."
+          ]
+        },
+        {
+          "number": 7,
+          "title": "Diingat",
+          "paragraphs": [
+            "Rudi menelepon istri Pak Hendra. Perempuan itu menjawab dengan suara lelah. 'Suami saya hilang sejak dua hari lalu,' katanya. 'Polisi bilang mungkin ia pergi sendiri. Tapi ia tidak mungkin pergi. Anak-anak menunggunya.' Rudi menarik napas. 'Bu, saya butuh Ibu mengingat suami Ibu. Setiap hari. Sebut namanya dengan lantang. Jangan pernah lupa.'",
+            "Perempuan itu menangis, tetapi berjanji. Setiap pagi, ia menyebut nama suaminya di depan anak-anak, seperti doa. Setiap malam, ia menaruh foto suaminya di meja makan.",
+            "Seminggu kemudian, Pak Hendra muncul di lobi gedung, bingung, seperti baru bangun dari tidur panjang. Ia tidak ingat apa pun tentang lantai 13."
+          ]
+        },
+        {
+          "number": 8,
+          "title": "Tombol Hilang",
+          "paragraphs": [
+            "Rudi memeriksa panel lift keesokan harinya. Tombol 13 sudah tidak ada. Panelnya halus, seperti belum pernah tergores. Ia menatap pantulannya di pintu lift yang mengilap, dan untuk sesaat, ia melihat lorong panjang dengan lampu kuning di belakangnya. Ia berkedip, dan pantulan itu kembali normal.",
+            "Ia tidak pernah menceritakan apa yang terjadi kepada siapa pun. Tetapi setiap malam, ia berpatroli dengan membawa daftar nama karyawan, dan ia menyebut nama-nama itu satu per satu dengan lantang.",
+            "Gedung Wisma Cakra tetap punya dua belas lantai. Tetapi Rudi tahu, di suatu tempat di antara angka 12 dan 14, ada ruang yang menunggu untuk diingat."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hr-05",
+      "title": "Kebun yang Berbisik",
+      "author": "Bagas Prasetyo",
+      "genre": "Horror",
+      "tagline": "Tanaman di kebun itu tumbuh dari sesuatu yang tidak seharusnya dikubur.",
+      "synopsis": "Seorang ahli botani mewarisi kebun milik neneknya di desa terpencil. Ia menemukan tanaman-tanaman aneh yang berbisik di malam hari, dan akar-akarnya tumbuh dari kuburan yang tidak tercatat.",
+      "featured": false,
+      "accentIndex": 1,
+      "chapters": [
+        {
+          "number": 1,
+          "title": "Kebun Warisan",
+          "paragraphs": [
+            "Dimas berjalan di antara bedeng-bedeng tanaman, menyentuh daun-daun yang terasa hangat. Tanah di kebun itu gembur dan gelap, seperti baru saja dibajak. Di sudut, ada pohon yang batangnya sebesar paha orang dewasa, dengan buah-buah merah tua yang menggantung rendah. Ia memetik satu dan membelahnya. Di dalamnya, bijinya hitam dan berdenyut pelan.",
+            "Ia membuang buah itu dan mengusap tangannya di celana. Malam itu, ia tidur di kamar neneknya, di bawah selimut yang berbau kapur dan kayu.",
+            "Sebelum tidur, ia menutup jendela rapat-rapat. Tetapi suara bisikan itu tetap masuk, pelan, seperti air yang merembes lewat celah dinding."
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Bisikan",
+          "paragraphs": [
+            "Dimas berdiri di jendela, menatap kebun yang gelap. Bisikan itu sekarang terdengar seperti kata-kata: 'Keluarkan...' 'Kami sesak...' 'Tanahnya berat...' Ia menutup jendela dan menarik tirai. Tetapi suara itu tetap ada, seperti datang dari dalam kepalanya sendiri.",
+            "Pagi harinya, ia memeriksa tanah di sekitar tanaman-tanaman itu. Di kedalaman setengah meter, ia menemukan lapisan tanah yang berbeda: lebih hitam, lebih lembap, dan berbau manis.",
+            "Di dalamnya, ada potongan kain, kancing, dan sebuah cincin perak yang masih utuh. Dimas menatap cincin itu lama. Di bagian dalamnya terukir nama: 'Siti'."
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Akar yang Salah",
+          "paragraphs": [
+            "Dimas menggali lebih dalam dan lebih luas. Setiap cangkul membuka lapisan tanah yang penuh dengan sisa-sisa manusia: tulang, gigi, potongan pakaian. Ia mengumpulkannya di atas terpal dan menutup mulutnya dengan tangan. Kebun itu bukan kebun. Itu kuburan.",
+            "Ia duduk di tanah, menatap tumpukan tulang itu. Bisikan di sekitarnya semakin keras, seperti orang-orang yang berbicara bersamaan.",
+            "'Kami tidak bisa pergi,' kata salah satu suara, lebih jelas dari yang lain. 'Akar-akar itu menahan kami. Cabut akarnya, dan kami bisa pergi.'"
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Kuburan Tanpa Nama",
+          "paragraphs": [
+            "Dimas membaca buku harian neneknya sampai larut malam. Halaman-halamannya penuh catatan tentang tanaman, cuaca, dan nama-nama orang. 'Tahun 1972. Desa tidak punya pemakaman. Kami mengubur mereka di kebun. Tanaman tumbuh subur. Mereka tidak pernah benar-benar pergi.'",
+            "Di halaman berikutnya: 'Aku menanam bunga merah di atas setiap kuburan. Bunga itu tumbuh dari mereka. Setiap malam, mereka berbisik. Aku tidak bisa mendengarkan lagi.",
+            "Aku akan pergi dari desa ini.' Dimas menutup buku itu. Neneknya pergi dari desa, meninggalkan kebun ini, dan tidak pernah kembali. Sekarang ia mengerti kenapa."
+          ]
+        },
+        {
+          "number": 5,
+          "title": "Yang Berbisik",
+          "paragraphs": [
+            "Dimas duduk di tengah kebun dengan lampu minyak di sampingnya. Bisikan itu sekarang jelas: 'Keluarkan kami...' 'Kami tidak bisa bergerak...' 'Tolong...' Ia menatap tanaman-tanaman di sekelilingnya. Batang-batang itu berdenyut pelan, seperti nadi, dan daun-daunnya bergoyang tanpa angin.",
+            "Ia menyentuh salah satu batang. Di bawah kulit kayunya, ia merasakan sesuatu yang hangat dan berdenyut. 'Aku akan mengeluarkan kalian,' katanya.",
+            "Bisikan itu berhenti sejenak, lalu terdengar suara seperti helaan napas panjang, banyak orang yang menghela napas bersamaan."
+          ]
+        },
+        {
+          "number": 6,
+          "title": "Mencabut",
+          "paragraphs": [
+            "Dimas mulai mencabut tanaman satu per satu. Setiap akar yang tercabut mengeluarkan suara napas panjang, seperti orang yang akhirnya bisa bernapas. Ia bekerja sepanjang malam, tangannya lecet, punggungnya pegal, tetapi ia tidak berhenti. Ketika matahari terbit, kebun itu sudah kosong, hanya tanah gembur dan tulang-tulang yang ia kumpulkan di satu sudut.",
+            "Bisikan itu berhenti. Untuk pertama kalinya, kebun itu sunyi. Dimas duduk di tanah, menatap tumpukan tulang itu, dan menangis tanpa suara.",
+            "Ia tidak tahu siapa mereka, tetapi ia merasa seperti baru saja membebaskan banyak orang dari penjara yang panjang."
+          ]
+        },
+        {
+          "number": 7,
+          "title": "Pemakaman",
+          "paragraphs": [
+            "Dimas menguburkan tulang-tulang itu di pemakaman desa, dengan upacara sederhana. Warga desa datang, meskipun tidak ada yang mengaku kenal. Seorang perempuan tua menangis di depan kuburan. 'Itu kakakku,' katanya. 'Ia hilang tahun 1972. Kami bilang ia merantau.'",
+            "Dimas meletakkan bunga di atas kuburan itu. Bunga biasa, bukan bunga merah tua dari kebun. 'Maafkan kami,' katanya kepada kuburan-kuburan itu.",
+            "'Kalian tidak akan dilupakan lagi.' Perempuan tua itu memegang tangannya. 'Terima kasih,' katanya. 'Aku sudah menunggu lima puluh tahun untuk mengucapkan itu.'"
+          ]
+        },
+        {
+          "number": 8,
+          "title": "Kebun Baru",
+          "paragraphs": [
+            "Dimas menanam sayuran di kebun itu. Tomat, cabai, kangkung. Tanaman biasa yang tidak berbisik. Setiap malam, ia duduk di teras dan menatap kebunnya. Tidak ada suara, hanya angin dan jangkrik. Ia mulai tidur nyenyak lagi.",
+            "Suatu malam, ia melihat satu tunas kecil tumbuh di sudut kebun. Daunnya hijau gelap, bunganya merah tua. Dimas menatapnya lama, lalu mencabutnya dengan hati-hati. 'Tidak lagi,' katanya.",
+            "'Kalian sudah bebas.' Ia menanam bunga putih di tempat itu, dan bunga itu tumbuh dengan tenang, tanpa bisikan, tanpa denyut, hanya bunga biasa yang mekar setiap pagi."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hr-06",
+      "title": "Rekaman Terakhir",
+      "author": "Aksara Wening",
+      "genre": "Horror",
+      "tagline": "Kamera itu merekam sesuatu yang tidak terlihat oleh mata.",
+      "synopsis": "Seorang mahasiswa film menemukan kamera tua di pasar loak. Setiap kali ia merekam, ada sosok yang muncul di rekaman tetapi tidak terlihat di dunia nyata. Sosok itu semakin dekat di setiap rekaman.",
+      "featured": false,
+      "accentIndex": 2,
+      "chapters": [
+        {
+          "number": 1,
+          "title": "Kamera Loak",
+          "paragraphs": [
+            "Rafi membawa kamera itu ke kamarnya dan meletakkannya di meja. Kamera itu berat, terbuat dari logam hitam dengan lensa besar yang menatap seperti mata. Ia menyalakannya, dan layar kecil di sampingnya menyala dengan warna hijau pucat. Di layar itu, ada tulisan: 'REC 00:00:00'.",
+            "Ia merekam kamarnya selama satu menit: meja, rak buku, tempat tidur, jendela. Ketika ia memutar ulang, semuanya normal. Ia tersenyum dan meletakkan kamera itu di rak.",
+            "Malam itu, ia tidur nyenyak, tidak tahu bahwa kamera itu masih menyala, merekam kegelapan, dan sesuatu di dalam kegelapan itu mulai bergerak."
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Sosok di Rekaman",
+          "paragraphs": [
+            "Rafi memutar ulang rekaman itu berulang kali. Perempuan itu berdiri di dekat pintu, membelakanginya, rambut panjangnya jatuh sampai pinggang. Bajunya putih, seperti gaun tidur. Rafi menoleh ke pintu. Tidak ada siapa-siapa. Ia menyalakan lampu, memeriksa seluruh kamar, bahkan membuka lemari. Kosong.",
+            "Ia duduk di depan kamera, menatap layar. 'Siapa kau?' tanyanya. Kamera itu tidak menjawab.",
+            "Tetapi di layar, perempuan itu menoleh sedikit, seperti mendengar. Rafi mematikan kamera dengan tangan gemetar. Malam itu, ia tidur dengan lampu menyala."
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Semakin Dekat",
+          "paragraphs": [
+            "Rafi mencoba menghapus rekaman itu, tetapi file-nya kembali muncul. Ia mencoba mematikan kamera, tetapi kamera itu menyala sendiri setiap malam, tepat pukul dua pagi. Ia mencoba membuangnya ke lemari, tetapi pagi berikutnya kamera itu ada di meja, lensanya menatapnya.",
+            "Setiap malam, perempuan itu semakin dekat. Malam kelima, ia berdiri di samping meja Rafi, wajahnya masih buram. Malam keenam, ia duduk di tepi tempat tidur, menatap Rafi yang berpura-pura tidur.",
+            "Rafi merasakan hawa dingin di sampingnya, dan untuk sesaat, ia mendengar suara perempuan itu berbisik, 'Aku hanya ingin dilihat.'"
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Pemilik Sebelumnya",
+          "paragraphs": [
+            "Rafi mencari informasi tentang kamera itu di forum-film lama. Ia menemukan satu postingan yang diunggah lima tahun lalu: 'Aku beli kamera ini dari temanku. Dia bilang dia merekam sesuatu. Sejak itu dia tidak pernah keluar kamar. Ada yang tahu cara mematikan kamera ini?' Tidak ada balasan. Akun pengunggahnya sudah tidak aktif.",
+            "Rafi mengirim pesan pribadi ke akun itu. Tidak ada jawaban. Ia mencari nama akun itu di media sosial lain, dan menemukan sebuah akun yang sudah lama tidak diperbarui.",
+            "Foto profilnya adalah potret seorang lelaki muda dengan kamera di lehernya. Di bio-nya tertulis: 'Jangan merekam sendirian.'"
+          ]
+        },
+        {
+          "number": 5,
+          "title": "Rekaman yang Tidak Dibuat",
+          "paragraphs": [
+            "Suatu pagi, Rafi menemukan file baru di kamera. Ia tidak merekam apa pun semalam. Ia memutarnya. Rekaman itu menunjukkan kamarnya, dari sudut yang sama, tetapi Rafi sedang tidur di tempat tidur. Perempuan itu duduk di sampingnya, menatapnya. Di akhir rekaman, perempuan itu menoleh ke kamera dan tersenyum.",
+            "Untuk pertama kalinya, wajahnya terlihat jelas. Itu wajah Rafi sendiri, tetapi lebih tua dan pucat, dengan mata yang lelah dan senyum yang tidak pernah ia buat.",
+            "Rafi menjatuhkan kamera itu. Ia menatap pantulannya di cermin. Wajahnya masih muda. Tetapi ia merasa ada sesuatu di dalam dirinya yang sudah menua."
+          ]
+        },
+        {
+          "number": 6,
+          "title": "Wajah yang Sama",
+          "paragraphs": [
+            "Rafi menyadari sesuatu: kamera itu tidak merekam hantu. Ia merekam versi lain dari dirinya, versi yang tinggal di dalam kamera, menunggu untuk keluar. Setiap rekaman membuat versi itu semakin dekat. Dan setiap malam, ia semakin dekat untuk menggantikan Rafi.",
+            "Ia mencoba menghancurkan kamera itu dengan palu. Palu itu memantul, seperti menghantam batu. Ia mencoba membakarnya, tetapi api tidak menyentuh logamnya.",
+            "Ia mencoba menguburnya di halaman, tetapi pagi berikutnya kamera itu ada di meja, bersih, seperti baru dicuci."
+          ]
+        },
+        {
+          "number": 7,
+          "title": "Menghancurkan Kamera",
+          "paragraphs": [
+            "Rafi membawa kamera itu ke sungai dan melemparkannya ke air yang dalam. Kamera itu tenggelam, dan gelembung-gelembung naik ke permukaan lalu hilang. Rafi merasa lega. Ia pulang dan tidur nyenyak untuk pertama kalinya dalam seminggu.",
+            "Pagi berikutnya, kamera itu ada di meja kamarnya. Kering, utuh, dan lensanya menatapnya seperti mata. Di layar kecilnya, ada tulisan: 'Kau tidak bisa membuangku.",
+            "Aku adalah kau.' Rafi duduk di depan kamera itu lama sekali, menatap lensanya, dan untuk pertama kalinya, ia merasa tidak takut. Ia merasa lelah."
+          ]
+        },
+        {
+          "number": 8,
+          "title": "Rekaman Terakhir",
+          "paragraphs": [
+            "Rafi duduk di depan kamera. 'Apa yang kau inginkan?' tanyanya. Kamera itu menyala sendiri. Di layarnya, perempuan itu tersenyum. 'Aku hanya ingin keluar,' katanya. 'Kau sudah merekam cukup banyak. Sekarang giliranku.'",
+            "Rafi mengangguk pelan. 'Baik,' katanya. 'Tapi janji satu hal. Jangan merekam orang lain.' Perempuan itu menatapnya lama, lalu mengangguk. Layar kamera berkedip, dan Rafi merasakan dirinya ditarik ke dalam, seperti jatuh ke dalam air.",
+            "Rekaman terakhir yang ditemukan di kamera itu menunjukkan kamar Rafi yang kosong. Di meja, ada seorang lelaki tua yang menatap kamera dengan wajah lelah. Ia mengangkat tangan dan melambai. Lalu rekaman berhenti."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hr-07",
+      "title": "Tamu yang Tidak Diundang",
+      "author": "Nara Sastrawijaya",
+      "genre": "Horror",
+      "tagline": "Setiap pesta punya satu kursi lebih.",
+      "synopsis": "Sebuah keluarga mengadakan pesta ulang tahun di rumah tua mereka. Ketika mereka menghitung tamu, jumlahnya selalu lebih satu. Tidak ada yang tahu siapa tamu tambahan itu, sampai ia mulai memilih siapa yang akan pulang.",
+      "featured": false,
+      "accentIndex": 5,
+      "chapters": [
+        {
+          "number": 1,
+          "title": "Pesta Ulang Tahun",
+          "paragraphs": [
+            "Sinta berdiri di dapur, menghitung piring kotor. Dua puluh dua. Ia menghitung lagi. Dua puluh dua. Ia menatap tumpukan piring itu, lalu menatap meja makan yang sudah kosong. Di sudut ruang makan, kursi tambahan itu masih ada, dengan bekas dudukan di bantalnya.",
+            "Ia memanggil suaminya. 'Kursi apa?' tanya suaminya, menatap sudut itu dengan bingung. 'Aku tidak lihat kursi tambahan.' Sinta menoleh ke sudut itu.",
+            "Kursinya masih ada, jelas, dengan sandaran kayu berukir. Ia menggosok matanya. Kursi itu tetap di sana. 'Mungkin aku yang lelah,' katanya, tetapi ia tidak percaya pada ucapannya sendiri."
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Kursi Kosong",
+          "paragraphs": [
+            "Sinta membuka buku kecil itu. Daftar nama tamu pesta ditulis dengan rapi, dan di bagian bawah, namanya sendiri: 'Sinta', dengan tanda centang. Di halaman berikutnya, ada daftar nama lain dengan tanggal-tanggal lama. Beberapa nama sudah dicoret, beberapa belum.",
+            "Ia membalik halaman demi halaman. Nama-nama yang dicoret adalah anggota keluarga yang menghilang: paman, bibi, sepupu. Semuanya hilang setelah pesta.",
+            "Di halaman terakhir, ada catatan: 'Tamu itu memilih yang paling bahagia. Ia ingin merasakan kebahagiaan itu.' Sinta menutup buku itu dan menatap Lala yang sedang tidur di kamarnya."
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Yang Menghitung",
+          "paragraphs": [
+            "Sinta bertanya kepada ibu mertuanya. Perempuan tua itu menatap buku di tangan Sinta dengan wajah pucat. 'Itu buku tamu keluarga. Setiap pesta, ada satu tamu yang tidak diundang. Ia memilih satu orang untuk dibawa pulang.'",
+            "'Dibawa pulang ke mana?' Ibu mertua menggeleng. 'Tidak ada yang tahu. Yang pergi tidak pernah kembali. Tapi mereka tidak mati. Mereka hanya... tidak ada.' Sinta menatap Lala yang sedang bermain di halaman.",
+            "'Kenapa aku tidak pernah tahu?' Ibu mertua menunduk. 'Karena kami sudah berjanji tidak membicarakannya. Tapi sekarang kau sudah menemukan bukunya.'"
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Tamu Sebelumnya",
+          "paragraphs": [
+            "Sinta memeriksa buku itu lagi. Nama-nama yang dicoret adalah anggota keluarga yang menghilang. Di halaman terakhir, ada catatan: 'Tamu itu memilih yang paling bahagia. Ia ingin merasakan kebahagiaan itu.'",
+            "Sinta menatap Lala, yang sedang tidur nyenyak di kamarnya. Anak itu tersenyum dalam tidurnya, seperti baru saja bermimpi indah.",
+            "Sinta menutup pintu kamar Lala dengan pelan, lalu duduk di lantai lorong, memegang buku itu. 'Jangan ambil anakku,' bisiknya. 'Ambil aku.'"
+          ]
+        },
+        {
+          "number": 5,
+          "title": "Nama yang Dicoret",
+          "paragraphs": [
+            "Tujuh malam setelah pesta, Sinta terbangun karena suara kursi bergeser di ruang makan. Ia turun dan melihat kursi tambahan itu sudah ditarik keluar. Di atasnya, ada sosok yang tidak jelas, seperti bayangan yang duduk. Sosok itu menoleh ke arahnya. 'Aku memilih,' katanya. Suaranya seperti suara banyak orang berbicara bersamaan.",
+            "Sinta berdiri di depan sosok itu. 'Jangan ambil anakku,' katanya. 'Ambil aku.' Sosok itu terdiam. 'Kau tidak bahagia,' katanya.",
+            "'Aku hanya mengambil yang bahagia.' Sinta menelan ludah. 'Kalau begitu aku akan membuat diriku bahagia,' katanya. 'Aku akan bahagia setiap hari, sampai kau tidak bisa membedakan.'"
+          ]
+        },
+        {
+          "number": 6,
+          "title": "Malam Ketujuh",
+          "paragraphs": [
+            "Sosok itu menatap Sinta lama. 'Kau tidak bisa berpura-pura bahagia selamanya,' katanya. 'Aku bisa,' kata Sinta. 'Aku punya anak. Aku punya alasan untuk bahagia setiap hari.' Sosok itu terdiam, lalu perlahan memudar, seperti asap yang tertiup angin.",
+            "Sinta berdiri di ruang makan sampai pagi. Ketika Lala turun untuk sarapan, Sinta tersenyum dan menyiapkan pancake.",
+            "'Ibu senang sekali hari ini,' kata Lala. Sinta mengangguk. 'Ibu selalu senang,' katanya. Dan untuk pertama kalinya, ia merasa senyum itu bukan pura-pura."
+          ]
+        },
+        {
+          "number": 7,
+          "title": "Memilih",
+          "paragraphs": [
+            "Sinta mengadakan pesta lagi, tetapi kali ini ia tidak mengundang siapa pun. Ia duduk di ruang makan bersama Lala, makan kue, dan tertawa. Kursi tambahan itu tetap kosong. Tidak ada sosok yang duduk di sana. Buku tamu itu hilang dari laci.",
+            "Sejak hari itu, Sinta selalu tersenyum. Tetangga menganggapnya aneh, tetapi Lala tidak peduli. Ibunya bahagia, dan itu cukup.",
+            "Suatu malam, Lala bertanya, 'Bu, kenapa kita tidak pernah mengadakan pesta besar lagi?' Sinta mengusap rambut anaknya. 'Karena pesta kecil lebih menyenangkan,' katanya. 'Dan karena Ibu tidak ingin ada tamu yang tidak diundang.'"
+          ]
+        },
+        {
+          "number": 8,
+          "title": "Pesta Terakhir",
+          "paragraphs": [
+            "Bertahun-tahun kemudian, Lala tumbuh menjadi perempuan dewasa. Ia menemukan buku tamu itu di loteng, tersembunyi di dalam kotak mainan lamanya. Di halaman terakhir, ada tulisan baru: 'Tamu itu tidak pernah kembali. Ia tidak menemukan siapa pun yang cukup bahagia untuk diambil.'",
+            "Lala membawa buku itu kepada ibunya. Sinta membacanya, lalu tersenyum. 'Aku sudah bilang,' katanya. 'Kebahagiaan itu bukan sesuatu yang bisa dicuri.",
+            "Ia harus dibuat sendiri, setiap hari.' Ia menutup buku itu dan meletakkannya di rak, di antara album foto keluarga. Di luar, matahari bersinar terang, dan Sinta menyiapkan teh untuk mereka berdua."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hr-08",
+      "title": "Jembatan Kabut",
+      "author": "Rendra Mahesa",
+      "genre": "Horror",
+      "tagline": "Jembatan itu hanya muncul saat kabut. Dan tidak semua yang menyeberang sampai.",
+      "synopsis": "Di sebuah kota kecil, ada jembatan tua yang hanya terlihat saat kabut tebal. Warga percaya jembatan itu menghubungkan dunia hidup dan mati. Seorang pemuda yang kehilangan kakaknya memutuskan untuk menyeberang dan membawanya kembali.",
+      "featured": false,
+      "accentIndex": 1,
+      "chapters": [
+        {
+          "number": 1,
+          "title": "Jembatan yang Muncul",
+          "paragraphs": [
+            "Adit berdiri di tepi sungai, menatap jembatan yang muncul perlahan dari dalam kabut. Jembatan itu terbuat dari kayu yang sudah lapuk, dengan tali-tali yang menggantung. Di ujungnya, kabut menelan segalanya. Ia ingat kata-kata orang tua: 'Jangan pernah menyeberang. Kau tidak akan kembali.'",
+            "Tetapi ia juga ingat wajah kakaknya, Rina, yang tersenyum di foto-foto di ruang tamu.",
+            "Ia ingat cara Rina memanggil namanya, cara Rina menyisihkan makanan untuknya, cara Rina menangis ketika ia jatuh dari sepeda. 'Aku akan kembali,' katanya kepada sungai. 'Aku akan membawanya pulang.'"
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Kabut Pertama",
+          "paragraphs": [
+            "Adit melangkah ke jembatan. Kayunya berderit, tetapi menahan beratnya. Ia berjalan pelan, satu langkah demi satu langkah, dan setiap langkah terasa seperti menekan sesuatu yang lembut di bawah kakinya. Di tengah jembatan, kabut mulai menebal, dan suara sungai di bawahnya menghilang.",
+            "Ia melihat orang-orang berjalan ke arah yang sama. Mereka tidak menoleh, tidak berbicara. Wajah mereka kosong. Seorang perempuan tua berjalan di sampingnya. 'Kau masih hidup,' katanya.",
+            "'Kenapa kau ke sini?' 'Aku mencari kakakku,' kata Adit. Perempuan itu menggeleng. 'Yang sudah menyeberang tidak bisa kembali. Mereka sudah menjadi bagian dari kabut.'"
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Orang-orang di Jembatan",
+          "paragraphs": [
+            "Adit sampai di ujung jembatan. Di depan, ada kota yang mirip kotanya, tetapi sunyi dan berwarna abu-abu. Orang-orang berjalan tanpa tujuan, seperti bayangan. Di antara mereka, Adit melihat sosok yang ia kenal: Rina, duduk di bangku taman, menatap kosong.",
+            "Adit berlari ke arahnya. 'Kak!' Rina menoleh. Matanya kosong, tetapi ada sesuatu di dalamnya yang mengenali Adit.",
+            "Ia mengangkat tangan, pelan, seperti orang yang baru belajar menggerakkan tubuhnya. 'Adit?' katanya. Suaranya seperti bisikan. 'Kau... di sini?' Adit memegang tangannya. Dingin, tetapi nyata."
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Ujung Jembatan",
+          "paragraphs": [
+            "Adit menggandeng tangan Rina. 'Ayo pulang,' katanya. Rina mengikuti, tetapi langkahnya lambat, seperti orang yang berat meninggalkan sesuatu. Di tengah jembatan, kabut mulai menebal. Suara bisikan terdengar dari segala arah: 'Kembalikan... kembalikan...'",
+            "Adit menggenggam tangan Rina lebih kuat. 'Jangan lepas,' katanya. 'Aku bawa kau pulang.' Rina menatapnya.",
+            "'Aku tidak bisa,' katanya. 'Aku sudah menjadi bagian dari kabut.' Adit menggeleng. 'Kau masih Rina. Kau masih kakakku. Ayo.'"
+          ]
+        },
+        {
+          "number": 5,
+          "title": "Membawa Pulang",
+          "paragraphs": [
+            "Ketika mereka hampir sampai di tepi, kabut menutup jembatan di depan mereka. Seorang sosok tinggi berdiri di sana, terbuat dari kabut. 'Kau membawa sesuatu yang bukan milikmu,' katanya. 'Kalau kau ingin membawanya, kau harus memberi sesuatu sebagai gantinya.'",
+            "'Apa?' tanya Adit. Sosok itu menunjuk ke dadanya. 'Kenanganmu tentang dia. Kalau kau membawanya pulang, kau tidak akan ingat siapa dia.' Adit menatap Rina.",
+            "Wajah kakaknya masih sama, tetapi matanya mulai menunjukkan tanda-tanda kehidupan. 'Kalau aku tidak ingat siapa dia, apa artinya membawanya pulang?' tanyanya."
+          ]
+        },
+        {
+          "number": 6,
+          "title": "Harga Menyeberang",
+          "paragraphs": [
+            "Sosok itu mengangkat bahu. 'Kau akan punya seseorang di rumah. Kau tidak akan tahu siapa.' Adit terdiam lama. Ia menatap Rina, lalu menatap jembatan di belakangnya, lalu menatap kota abu-abu di kejauhan. 'Aku tidak bisa,' katanya. 'Aku ingin mengingatnya.'",
+            "Ia melepaskan tangan Rina. Rina menatapnya, dan untuk sesaat, ada kesedihan di matanya. 'Terima kasih sudah datang,' katanya.",
+            "'Aku tidak ingin kau melupakanku.' Adit menangis. 'Aku tidak akan pernah melupakanmu,' katanya. 'Aku akan mengingatmu setiap hari.'"
+          ]
+        },
+        {
+          "number": 7,
+          "title": "Pilihan Adit",
+          "paragraphs": [
+            "Adit berjalan kembali ke tepi sungai sendirian. Kabut menutup jembatan di belakangnya, dan ketika ia menoleh, jembatan itu sudah tidak ada. Ia pulang dengan air mata di pipi. Ia ingat Rina: tawanya, suaranya, cara ia memanggil nama Adit. Itu lebih berharga daripada membawanya pulang tanpa ingatan.",
+            "Sejak malam itu, Adit tidak pernah menyeberang lagi. Tetapi setiap kali kabut turun, ia duduk di tepi sungai dan berbicara kepada kabut, seolah Rina masih mendengarkan.",
+            "Ia bercerita tentang sekolahnya, tentang pekerjaannya, tentang keluarganya. Kadang-kadang, ia merasa kabut itu bergerak pelan, seperti menjawab."
+          ]
+        },
+        {
+          "number": 8,
+          "title": "Kembali Sendiri",
+          "paragraphs": [
+            "Bertahun-tahun kemudian, Adit menikah dan memiliki anak. Ia menamai anaknya Rina. Setiap kali kabut turun, ia membawa anaknya ke tepi sungai dan bercerita tentang bibi yang baik hati, yang suka tertawa dan selalu menyisihkan makanan untuk adiknya.",
+            "Anak itu menatap kabut dengan mata besar. 'Bibi ada di sana?' tanyanya. Adit mengangguk. 'Bibi ada di mana-mana,' katanya.",
+            "'Di kabut, di sungai, di hatimu.' Anak itu tersenyum dan melambai ke arah kabut. Adit melambai juga, dan untuk sesaat, ia merasa kabut itu melambai balik."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hr-09",
+      "title": "Boneka dari Pasar Malam",
+      "author": "Sekar Ayuningtyas",
+      "genre": "Horror",
+      "tagline": "Boneka itu tidak suka ditinggalkan.",
+      "synopsis": "Seorang gadis membeli boneka tua di pasar malam. Sejak saat itu, boneka itu selalu berpindah tempat, dan setiap malam ia mendengar suara anak kecil menangis di kamarnya. Ia harus mengembalikan boneka itu sebelum ia sendiri yang dijadikan boneka.",
+      "featured": false,
+      "accentIndex": 0,
+      "chapters": [
+        {
+          "number": 1,
+          "title": "Boneka di Pasar Malam",
+          "paragraphs": [
+            "Mila membawa boneka itu pulang dan meletakkannya di meja belajarnya. Boneka itu duduk di sana, menatapnya dengan mata kancing hitam yang mengkilap. Mila tersenyum dan mengelus rambut boneka itu. 'Kau teman baruku,' katanya. 'Namaku Mila.'",
+            "Malam itu, Mila tidur nyenyak. Pagi berikutnya, boneka itu ada di kursi dekat jendela, menghadap ke luar. Mila mengira ibunya yang memindahkan.",
+            "'Aku tidak menyentuhnya,' kata ibunya. Mila menaruhnya kembali di meja. Pagi berikutnya, boneka itu ada di atas tempat tidurnya, menatapnya dengan mata kancing yang mengkilap."
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Berpindah Tempat",
+          "paragraphs": [
+            "Mila mulai merasa tidak nyaman. Ia menaruh boneka itu di rak paling atas, di tempat yang tidak bisa dijangkau siapa pun. Pagi berikutnya, boneka itu ada di lantai, di samping tempat tidurnya, seperti baru saja turun sendiri.",
+            "Malam itu, Mila terbangun karena suara anak kecil menangis. Suara itu datang dari sudut kamar, tempat boneka itu duduk. Mila menyalakan lampu. Boneka itu diam, menatapnya.",
+            "Tetapi suara tangis itu terus terdengar, pelan dan sedih. 'Siapa kau?' bisik Mila. Suara itu berhenti. Lalu terdengar bisikan: 'Aku dulu seperti kau.'"
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Suara Menangis",
+          "paragraphs": [
+            "Mila bermimpi tentang seorang gadis bernama Sari, yang tinggal di rumah tua dan suka bermain boneka. Suatu hari, Sari sakit dan meninggal. Boneka kesayangannya ditaruh di peti bersama tubuhnya. Tetapi boneka itu tidak ikut terkubur. Ia kembali ke pasar malam, menunggu anak lain untuk diajak bermain.",
+            "Mila terbangun dengan keringat dingin. Boneka itu ada di sampingnya, dan untuk sesaat, ia melihat wajah gadis kecil di mata kancingnya.",
+            "'Kau Sari?' bisik Mila. Boneka itu tidak menjawab, tetapi kepalanya bergerak sedikit, seperti mengangguk."
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Cerita Boneka",
+          "paragraphs": [
+            "Sejak malam itu, boneka itu mulai bergerak lebih sering. Mila menemukannya di lantai, di rak, di bawah meja. Kadang ia mendengar suara tawa anak kecil. Mila mulai takut. Ia mencoba membuang boneka itu ke tempat sampah, tetapi keesokan paginya boneka itu sudah ada di kamarnya lagi.",
+            "Ia mencoba membakarnya, tetapi api tidak mau menyentuh kainnya. Boneka itu hanya menatapnya dengan mata kancing yang dingin.",
+            "Mila duduk di lantai kamar, memeluk lututnya, dan menangis. 'Aku tidak mau jadi boneka,' katanya. Boneka itu menatapnya, dan untuk sesaat, Mila melihat kesedihan di mata kancing itu."
+          ]
+        },
+        {
+          "number": 5,
+          "title": "Teman Bermain",
+          "paragraphs": [
+            "Mila membawa boneka itu kembali ke pasar malam. Kios itu masih ada, tetapi penjualnya sudah berbeda: seorang perempuan tua dengan rambut putih. 'Kau membawa boneka Sari,' katanya. 'Ia sudah memilihmu.'",
+            "'Aku tidak mau,' kata Mila. Perempuan tua itu menggeleng. 'Kalau kau tidak mau, kau harus memberinya teman lain.",
+            "Atau kau sendiri yang akan menjadi boneka.' Mila menatap boneka di tangannya. 'Kenapa ia memilihku?' Perempuan tua itu tersenyum. 'Karena kau anak yang manis. Ia suka anak yang manis.'"
+          ]
+        },
+        {
+          "number": 6,
+          "title": "Kembali ke Pasar",
+          "paragraphs": [
+            "Mila menatap boneka itu. Ia ingat mimpi tentang Sari, gadis yang kesepian dan sakit. Ia merasa kasihan. 'Aku tidak akan memberimu teman,' kata Mila. 'Tapi aku akan bermain denganmu. Setiap hari. Sampai kau tidak kesepian lagi.'",
+            "Boneka itu terdiam. Lalu, perlahan, matanya berkedip. Untuk pertama kalinya, ia terlihat seperti boneka biasa. Perempuan tua itu menatap Mila lama, lalu mengangguk.",
+            "'Kau anak yang berani,' katanya. 'Mungkin itu yang dibutuhkan Sari. Bukan teman. Tapi seseorang yang mau tinggal.'"
+          ]
+        },
+        {
+          "number": 7,
+          "title": "Pilihan Mila",
+          "paragraphs": [
+            "Mila membawa boneka itu pulang. Ia menaruhnya di rak kamar, di tempat yang bisa ia lihat setiap hari. Setiap malam, ia berbicara kepada boneka itu, bercerita tentang sekolah, tentang teman-temannya, tentang mimpinya. Boneka itu tidak pernah bergerak lagi.",
+            "Suatu pagi, Mila menemukan boneka itu sudah tidak ada di rak.",
+            "Di tempatnya, ada sehelai kain merah tua dan sebuah catatan kecil: 'Terima kasih sudah bermain denganku.' Mila membaca catatan itu dan tersenyum. Ia melipat kain itu dan menyimpannya di kotak perhiasannya."
+          ]
+        },
+        {
+          "number": 8,
+          "title": "Boneka yang Tenang",
+          "paragraphs": [
+            "Bertahun-tahun kemudian, Mila tumbuh menjadi perempuan dewasa. Ia membuka kotak perhiasannya dan menemukan kain merah tua itu. Ia tersenyum dan menceritakan kisah boneka Sari kepada anaknya. 'Jadi boneka itu pergi?' tanya anaknya. Mila mengangguk. 'Ia pergi karena sudah tidak kesepian lagi.'",
+            "Anak itu menatap kain merah tua di tangan ibunya. 'Aku juga tidak akan kesepian,' katanya. 'Karena aku punya Ibu.' Mila memeluk anaknya.",
+            "Di luar, angin berhembus pelan, dan untuk sesaat, Mila merasa ada anak perempuan kecil yang tersenyum di kejauhan, bermain dengan bonekanya, akhirnya bahagia."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hr-10",
+      "title": "Malam Terakhir di Asrama",
+      "author": "Bagas Prasetyo",
+      "genre": "Horror",
+      "tagline": "Asrama itu ditutup karena suatu alasan.",
+      "synopsis": "Asrama tua akan ditutup akhir bulan. Seorang mahasiswa yang tinggal sendirian di sana mulai mendengar suara dari kamar-kamar kosong. Ia menemukan bahwa asrama itu menyimpan rahasia tentang penghuni yang tidak pernah keluar.",
+      "featured": false,
+      "accentIndex": 2,
+      "chapters": [
+        {
+          "number": 1,
+          "title": "Asrama yang Akan Ditutup",
+          "paragraphs": [
+            "Bima duduk di kamar 12, menatap langit-langit. Asrama itu sunyi, terlalu sunyi untuk sebuah bangunan yang dulu penuh mahasiswa. Ia mendengar suara pintu terbuka di lantai bawah, lalu langkah kaki di lorong. Ia mengira itu angin. Malam kedua, ia mendengar suara langkah kaki di lorong, lebih dekat.",
+            "Ia membuka pintu kamarnya dan mengintip ke lorong. Lorong itu kosong, diterangi lampu neon yang berkedip pelan.",
+            "Di ujung lorong, pintu kamar 7 terbuka sedikit, dan cahaya keluar dari celahnya. Bima menutup pintunya dan menguncinya. Malam itu, ia tidur dengan lampu menyala."
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Kamar Kosong",
+          "paragraphs": [
+            "Bima memeriksa kamar-kamar kosong. Semuanya berdebu, kecuali satu: kamar 7. Tempat tidurnya rapi, meja belajarnya bersih, dan ada buku terbuka di atasnya. Buku itu berisi catatan harian. Tulisan tangan seorang mahasiswa bernama Andi. Halaman terakhir bertanggal dua tahun lalu: 'Malam ini aku akan pergi. Aku tidak akan kembali.'",
+            "Bima menutup buku itu. Di halaman belakang, ada tulisan lain: 'Kalau kau membaca ini, jangan tinggal di kamar 12.' Bima menatap pintu kamarnya.",
+            "Kenapa kamar 12? Ia tinggal di sana sudah seminggu, dan tidak terjadi apa-apa. Ia menaruh buku itu kembali di meja dan keluar dari kamar 7."
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Kamar 12",
+          "paragraphs": [
+            "Malam itu, Bima terbangun karena suara ketukan di pintu. Tok, tok, tok. Pelan, tetapi jelas. Ia membuka pintu. Lorong kosong. Di ujung lorong, pintu kamar 7 terbuka sedikit, dan cahaya keluar dari celahnya.",
+            "Bima berjalan ke kamar 7. Di dalam, seorang pemuda duduk di meja, menulis. Ia menoleh saat Bima masuk. 'Kau penghuni baru?' tanyanya. 'Aku Andi.",
+            "Aku tinggal di sini sejak lama.' Bima mengerutkan dahi. 'Bukankah kau sudah pergi?' Andi tersenyum. 'Aku pergi, tapi aku tidak bisa keluar. Asrama ini tidak mengizinkan.'"
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Penghuni Lama",
+          "paragraphs": [
+            "Andi menjelaskan: asrama itu dibangun di atas tanah bekas rumah sakit. Setiap penghuni yang meninggal di sana tidak bisa pergi. Mereka terjebak di kamar masing-masing. 'Kamar 12 adalah kamar terakhir. Penghuninya paling baru. Kalau kau tinggal terlalu lama, kau akan seperti kami.'",
+            "Bima mundur. 'Aku akan pergi besok.' Andi menggeleng. 'Kau sudah tinggal seminggu. Kau sudah terikat.' Bima menatap tangannya.",
+            "Ia merasa ada sesuatu yang menempel di kulitnya, seperti benang halus yang tidak terlihat. Ia menggosoknya, tetapi benang itu tetap ada."
+          ]
+        },
+        {
+          "number": 5,
+          "title": "Yang Tidak Bisa Keluar",
+          "paragraphs": [
+            "Pagi berikutnya, Bima mencoba keluar. Pintu utama asrama terkunci dari luar. Jendela-jendelanya tidak bisa dibuka. Ia mencoba menelepon, tetapi tidak ada sinyal. Ia mencoba berteriak, tetapi tidak ada yang mendengar.",
+            "Di lorong, pintu-pintu kamar mulai terbuka satu per satu. Penghuni-penghuni lama berdiri di ambang, menatapnya dengan wajah kosong.",
+            "Bima menghitung mereka: satu, dua, tiga... sepuluh. Sepuluh orang, termasuk Andi. Mereka tidak bergerak, hanya menatap. Bima mundur ke kamar 12 dan mengunci pintunya."
+          ]
+        },
+        {
+          "number": 6,
+          "title": "Pintu Terkunci",
+          "paragraphs": [
+            "Bima kembali ke kamar 12. Di meja, ada buku catatan baru, kosong. Di sampulnya tertulis namanya: 'Bima'. Ia membuka halaman pertama. Tulisan tangan sendiri, tetapi belum ia tulis: 'Aku tinggal di sini. Aku tidak bisa keluar.'",
+            "Bima menutup buku itu. Ia duduk di tempat tidur dan menatap jendela. Di luar, pagi cerah, tetapi ia tidak bisa meraihnya. Ia mendengar suara ketukan di pintu.",
+            "Tok, tok, tok. Pelan, tetapi jelas. Ia tidak membukanya. Ketukan itu berhenti, lalu terdengar suara Andi dari balik pintu: 'Kami hanya ingin teman bicara.'"
+          ]
+        },
+        {
+          "number": 7,
+          "title": "Kamar 12",
+          "paragraphs": [
+            "Bima membuka pintu. Andi berdiri di sana, tersenyum. 'Aku dulu seperti kau,' katanya. 'Aku marah, aku takut, aku mencoba keluar. Tapi akhirnya aku mengerti: kita tidak bisa keluar. Kita hanya bisa menunggu.' Bima menatapnya. 'Menunggu apa?' Andi mengangkat bahu. 'Seseorang yang mau mendengarkan.'",
+            "Bima duduk di ambang pintu. Andi duduk di sampingnya. Mereka berbicara sampai pagi: tentang keluarga, tentang impian, tentang hal-hal yang mereka rindukan.",
+            "Untuk pertama kalinya sejak seminggu terakhir, Bima merasa tidak sendirian. Ketika matahari terbit, ia tidak lagi merasa terkurung. Ia merasa... ditemani."
+          ]
+        },
+        {
+          "number": 8,
+          "title": "Penghuni Baru",
+          "paragraphs": [
+            "Setahun kemudian, seorang mahasiswa baru pindah ke asrama itu. Ia membuka pintu kamar 12 dan menemukan buku catatan di meja. Di halaman pertama, ada tulisan: 'Kalau kau membaca ini, jangan tinggal di kamar 12.'",
+            "Mahasiswa itu mengangkat bahu dan menaruh tasnya. Di sudut kamar, Bima berdiri, menatapnya tanpa suara. Ia sudah mencoba memperingatkan. Sekarang ia hanya bisa menunggu.",
+            "Tetapi kali ini, ia tidak menunggu sendirian. Andi berdiri di sampingnya, dan di lorong, penghuni-penghuni lain menunggu bersama. Mereka menunggu seseorang yang mau mendengarkan."
+          ]
+        }
+      ]
+    }
+  ]
+}

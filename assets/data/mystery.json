@@ -1,0 +1,845 @@
+{
+  "genre": "Mystery",
+  "stories": [
+    {
+      "id": "my-01",
+      "title": "Surat dari Tahun 1927",
+      "author": "Aksara Wening",
+      "genre": "Mystery",
+      "tagline": "Surat itu ditulis untuk seseorang yang belum lahir.",
+      "synopsis": "Seorang arsiparis menemukan surat tua di balik lukisan yang menyebut namanya sendiri, padahal surat itu ditulis tahun 1927. Ia mulai menyelidiki dan menemukan rahasia keluarga yang terkubur selama hampir satu abad.",
+      "featured": true,
+      "accentIndex": 3,
+      "chapters": [
+        {
+          "number": 1,
+          "title": "Lukisan Tua",
+          "paragraphs": [
+            "Rani sudah tiga tahun bekerja di ruang restorasi museum kota, sebuah ruangan sempit di lantai bawah yang berbau minyak kayu dan kapur. Tugasnya sederhana: membersihkan, menambal, dan menjaga lukisan-lukisan tua agar tidak membusuk dimakan waktu. Sore itu, ia menurunkan sebuah potret perempuan dari rak besi, kanvasnya retak di beberapa sudut, dan bingkainya berdebu tebal.",
+            "Ia membersihkan kanvas dengan kapas dan cairan khusus, perlahan, seperti mengusap luka lama. Ketika sampai di bagian belakang, ujung jarinya menyentuh sesuatu yang keras di sela rangka kayu.",
+            "Sebuah amplop kecil, kuning dan rapuh, terselip di sana. Di depannya, dengan tinta yang sudah memudar, tertulis satu nama: 'Untuk Rani.'"
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Isi Surat",
+          "paragraphs": [
+            "Rani duduk di kursi lipat, memegang amplop itu dengan kedua tangan. Ia membukanya hati-hati, takut kertasnya robek. Di dalamnya ada selembar surat, dilipat tiga kali, dengan tulisan tangan yang rapi dan miring. Tanggal di sudut kanan atas: 12 Agustus 1927.",
+            "'Kepada Rani yang belum lahir,' demikian bunyi baris pertama. Rani membaca ulang kalimat itu tiga kali. Ia merasa dingin menjalar dari tengkuk.",
+            "Surat itu menyebut sebuah rumah di Jalan Kenanga, sebuah kunci yang tersembunyi di bawah batu ketiga dari pintu depan, dan sebuah rahasia yang, kata penulisnya, 'tidak boleh ikut terkubur bersamaku.'"
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Rumah di Jalan Kenanga",
+          "paragraphs": [
+            "Keesokan paginya, Rani mencari Jalan Kenanga di peta kota. Jalan itu ada, di kawasan tua yang hampir dilupakan orang. Rumahnya masih berdiri: dindingnya mengelupas, pagarnya miring, dan pohon-pohon di halamannya tumbuh liar menutupi jendela. Tidak ada nama di kotak surat, hanya sarang laba-laba.",
+            "Ia menyingkirkan batu ketiga dari pintu depan, dan di bawahnya, terbungkus kain lusuh, ada kunci besi berkarat. Kunci itu membuka lemari tua di ruang belakang, yang pintunya tertutup rapat oleh akar tanaman.",
+            "Di dalam lemari, Rani menemukan buku harian bersampul kulit dan setumpuk foto keluarga yang warnanya sudah pudar menjadi cokelat."
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Rahasia Keluarga",
+          "paragraphs": [
+            "Rani membawa buku harian itu pulang dan membacanya sampai tengah malam. Halaman-halamannya menceritakan seorang lelaki yang menghilang pada tahun 1927, kakek buyutnya sendiri. Menurut catatan itu, ia tidak pergi meninggalkan keluarga. Ia dibunuh, dan pembunuhnya adalah seseorang yang duduk di meja makan yang sama.",
+            "Di halaman terakhir, ada satu nama yang ditulis dengan tekanan pena yang dalam, hampir merobek kertas: 'Surya.' Rani menatap nama itu lama.",
+            "Surya adalah nama kakeknya, lelaki tua yang masih hidup, yang setiap Lebaran mengiriminya amplop berisi uang dan pesan singkat: 'Jaga kesehatan, cucuku.'"
+          ]
+        },
+        {
+          "number": 5,
+          "title": "Kakek",
+          "paragraphs": [
+            "Rani menempuh perjalanan empat jam ke kota tempat kakeknya tinggal. Lelaki tua itu membuka pintu dengan tongkat di tangan, dan ketika melihat buku harian di tangan Rani, wajahnya berubah pucat. Ia duduk perlahan di kursi goyang, menatap buku itu seperti menatap hantu.",
+            "'Aku tidak membunuhnya,' katanya akhirnya, suaranya serak. 'Aku hanya... menyembunyikan tubuhnya.' Ia menceritakan bahwa kakek buyut Rani meninggal karena sakit, tetapi keluarganya menuduh Surya yang masih muda.",
+            "'Aku takut. Aku panik. Aku masih dua puluh tahun.' Rani menatap kakeknya lama. 'Kenapa kau tidak melapor?' Kakeknya menunduk. 'Aku takut. Dan setelah itu, aku terlalu malu untuk mengaku.'"
+          ]
+        },
+        {
+          "number": 6,
+          "title": "Makam yang Hilang",
+          "paragraphs": [
+            "Kakek Rani membawanya ke belakang rumah lama, ke bawah pohon mangga yang batangnya sudah sebesar drum. Tanah di sana tampak lebih gelap dan lebih gembur daripada sekitarnya. Kakeknya menunjuk dengan tongkatnya, lalu duduk di bangku batu, tidak sanggup menggali.",
+            "Rani menggali sendiri, pelan-pelan, sampai sekopnya membentur sesuatu yang keras. Tulang-tulang, terbungkus kain yang sudah membusuk, dan sebuah cincin keluarga yang masih berkilau tipis di antara tanah.",
+            "Kakeknya menangis tanpa suara, bahunya bergetar. 'Maafkan aku,' katanya. 'Aku seharusnya berani.'"
+          ]
+        },
+        {
+          "number": 7,
+          "title": "Kebenaran",
+          "paragraphs": [
+            "Rani melapor ke pihak berwenang. Mereka memeriksa tulang itu dan memastikan, melalui cincin dan catatan medis lama, bahwa itu memang kakek buyutnya. Kasus itu dibuka kembali setelah hampir seratus tahun, dan nama Surya tercatat di berkas sebagai saksi yang menyembunyikan jasad.",
+            "Kakek Rani diadili, tetapi karena usianya dan karena ia tidak membunuh, ia hanya mendapat hukuman ringan. Di ruang sidang, Rani berdiri di sampingnya.",
+            "'Kau sudah menyimpan rahasia ini terlalu lama,' katanya. 'Sekarang kita bisa berdamai.' Kakeknya mengangguk, air matanya jatuh ke lantai ubin."
+          ]
+        },
+        {
+          "number": 8,
+          "title": "Surat Terakhir",
+          "paragraphs": [
+            "Seminggu setelah sidang, Rani membersihkan buku harian itu sekali lagi. Di sampul belakang, ia merasakan ada sesuatu yang tebal di balik lapisan kulit. Ia membuka jahitannya dengan hati-hati, dan menemukan satu surat lagi, dilipat sangat kecil, ditulis oleh nenek buyutnya.",
+            "'Terima kasih sudah menemukan kebenaran,' demikian bunyinya. 'Aku menulis surat ini karena aku tahu kau akan menjadi orang yang berani.' Rani menyimpan surat itu di dompetnya.",
+            "Setiap kali ia merasa ragu, ia membacanya lagi, dan ia tahu ia adalah bagian dari rantai panjang perempuan yang berani."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "my-02",
+      "title": "Jam yang Berhenti di 3:17",
+      "author": "Nara Sastrawijaya",
+      "genre": "Mystery",
+      "tagline": "Setiap malam, jam itu berhenti di waktu yang sama.",
+      "synopsis": "Sebuah jam antik di rumah tua berhenti di pukul 3:17 setiap malam. Seorang pemuda yang mewarisi rumah itu menemukan bahwa jam itu menunjuk pada saat sebuah kejahatan terjadi, dan ia harus memecahkan misteri yang sudah berusia lima puluh tahun.",
+      "featured": false,
+      "accentIndex": 3,
+      "chapters": [
+        {
+          "number": 1,
+          "title": "Jam Antik",
+          "paragraphs": [
+            "Dimas mewarisi rumah neneknya di desa, sebuah rumah kayu dengan teras luas dan dapur yang masih berbau asap kayu. Di ruang tamu, di dinding yang menghadap pintu, tergantung sebuah jam dinding antik berukuran besar, dengan bandul kuningan dan angka Romawi yang sudah aus.",
+            "Jam itu berdetak teratur, seperti jantung yang sabar. Tetapi setiap malam, tepat pukul 3:17, ia berhenti. Jarum detiknya membeku, bandulnya diam, dan seluruh rumah terasa ikut menahan napas.",
+            "Beberapa menit kemudian, jam itu berdetak lagi, seolah tidak pernah terjadi apa-apa. Dimas membawanya ke tukang reparasi. 'Jam ini tidak rusak,' kata tukang itu, menggaruk dagunya. 'Ia hanya... berhenti.'"
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Malam Pertama",
+          "paragraphs": [
+            "Dimas memutuskan begadang. Ia duduk di sofa dengan selimut dan termos kopi, menatap jam itu tanpa berkedip. Pukul 3:16, ia menegang. Pukul 3:17, jam berhenti. Udara di ruangan tiba-tiba terasa dingin, seperti ada jendela yang dibuka di belakangnya.",
+            "Lalu ia mendengar suara berbisik dari arah dapur. Bukan suara yang jelas, hanya desiran kata-kata yang tidak bisa ditangkap. Dimas menyalakan lampu dan berjalan ke dapur.",
+            "Tidak ada siapa-siapa. Tetapi di meja, ada secangkir kopi yang masih hangat, dengan uap tipis yang naik perlahan. Ia menatap cangkir itu lama, lalu menoleh ke jam. Jarumnya sudah berdetak lagi."
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Cerita Warga",
+          "paragraphs": [
+            "Pagi harinya, Dimas berkeliling desa dan bertanya tentang neneknya. Seorang perempuan tua yang sedang menjemur padi berhenti, mengusap tangannya di kain, dan berkata, 'Nenekmu dulu punya teman, namanya Pak Tono. Ia menghilang lima puluh tahun lalu. Orang-orang bilang ia pergi ke kota, tapi tidak ada yang pernah melihatnya lagi.'",
+            "'Malam itu,' lanjutnya, 'jam di rumah nenekmu berhenti di 3:17. Sejak itu, jam itu selalu berhenti di waktu yang sama.' Dimas menatap jam di pergelangan tangannya sendiri.",
+            "Ia mulai curiga. Apa yang sebenarnya terjadi pada pukul 3:17, lima puluh tahun lalu?"
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Buku Harian Nenek",
+          "paragraphs": [
+            "Dimas mencari buku harian neneknya. Ia menemukannya di loteng, di dalam peti kayu yang terkunci dengan gembok kecil, di bawah tumpukan kain sarung. Halaman-halamannya ditulis dengan huruf yang rapi dan miring, seperti tulisan orang yang terbiasa menulis cepat.",
+            "Halaman terakhir bertanggal malam ketika Pak Tono menghilang: 'Ia datang lagi malam ini. Aku takut.",
+            "Aku harus melakukan sesuatu.' Di halaman berikutnya, tulisannya berbeda, lebih besar dan lebih goyah: 'Aku sudah melakukannya. Sekarang ia tidak akan kembali.' Dimas menutup buku itu. Tangannya dingin."
+          ]
+        },
+        {
+          "number": 5,
+          "title": "Tulang di Sumur",
+          "paragraphs": [
+            "Dimas menemukan sumur tua di belakang rumah, tertutup papan dan ditumbuhi rumput liar. Ia mengintip ke dalam, dan di dasar yang gelap, ada sesuatu yang berkilau, seperti logam yang menangkap cahaya. Ia memanggil beberapa warga untuk membantu menguras sumur.",
+            "Mereka menemukan tulang-tulang manusia, terbungkus kain yang sudah membusuk, dan sebuah jam saku yang berhenti di 3:17.",
+            "Dimas memegang jam saku itu dengan tangan gemetar. Ia tahu siapa pemiliknya. Di bagian belakangnya, terukir inisial: 'T.'"
+          ]
+        },
+        {
+          "number": 6,
+          "title": "Pengakuan Nenek",
+          "paragraphs": [
+            "Malam itu, Dimas membaca buku harian neneknya sekali lagi, sampai ke halaman-halaman yang belum ia buka. Di antara dua halaman yang lengket, ada surat yang terlipat rapi. 'Pak Tono mencoba menyakitiku,' tulis neneknya. 'Aku membela diri. Aku tidak bermaksud membunuhnya.'",
+            "'Aku menguburnya di sumur. Aku tidak pernah memberitahu siapa pun. Aku minta maaf.' Dimas duduk di lantai, memegang surat itu. Neneknya sudah meninggal sepuluh tahun lalu.",
+            "Tidak ada yang bisa diadili. Ia menatap jam dinding di ruang tamu, yang berdetak tenang, dan merasa seperti baru saja mengenal neneknya untuk pertama kali."
+          ]
+        },
+        {
+          "number": 7,
+          "title": "Kebenaran",
+          "paragraphs": [
+            "Dimas melapor ke polisi. Mereka memeriksa tulang itu dan memastikan, melalui catatan gigi dan jam saku, bahwa itu adalah Pak Tono. Keluarga Pak Tono, yang masih tinggal di desa sebelah, datang ke rumah Dimas. Mereka menangis, tetapi juga berterima kasih.",
+            "'Kami sudah menunggu lima puluh tahun,' kata anak Pak Tono, yang sudah beruban. Dimas menyerahkan jam saku itu kepada mereka.",
+            "'Ini miliknya,' katanya. Perempuan itu menerimanya dengan kedua tangan, seperti menerima sesuatu yang suci."
+          ]
+        },
+        {
+          "number": 8,
+          "title": "Jam yang Berdetak",
+          "paragraphs": [
+            "Setelah pemakaman Pak Tono, jam dinding di rumah Dimas tidak pernah berhenti lagi. Ia berdetak teratur, seperti jantung yang tenang. Dimas tetap tinggal di rumah itu, merawat jam itu, membersihkannya setiap minggu dengan kain lembut.",
+            "Suatu malam, ia terbangun dan melihat jam menunjukkan pukul 3:17. Ia menunggu, tetapi jam itu terus berdetak. Ia tersenyum.",
+            "'Sudah selesai,' katanya. Jam itu berdetak, seolah menjawab. Di luar, angin desa bertiup pelan, dan rumah itu terasa lebih hangat dari sebelumnya."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "my-03",
+      "title": "Perpustakaan Tanpa Pintu",
+      "author": "Rendra Mahesa",
+      "genre": "Mystery",
+      "tagline": "Buku-buku itu menunggu pembaca yang tepat.",
+      "synopsis": "Seorang mahasiswa menemukan perpustakaan tua yang tidak punya pintu, hanya jendela. Di dalamnya, ada buku-buku yang tidak tercatat di katalog mana pun, dan setiap buku berisi cerita tentang seseorang yang belum meninggal.",
+      "featured": false,
+      "accentIndex": 4,
+      "chapters": [
+        {
+          "number": 1,
+          "title": "Perpustakaan Aneh",
+          "paragraphs": [
+            "Arif tersesat di gang belakang kampus, di antara tembok-tembok yang ditumbuhi lumut dan jemuran yang melintang di atas kepala. Di ujung gang, ia melihat bangunan tua dengan tulisan 'Perpustakaan' di atas pintunya, huruf-hurufnya sudah pudar. Tetapi tidak ada pintu. Hanya jendela tinggi yang terbuka, seperti mulut yang menganga.",
+            "Arif memanjat jendela itu, dan ketika kakinya menyentuh lantai, ia tertegun. Rak-rak buku menjulang sampai langit-langit, berjajar rapat tanpa celah.",
+            "Tidak ada pustakawan, tidak ada meja baca, tidak ada lampu. Hanya buku, ribuan buku, dan debu yang menari di berkas cahaya dari jendela."
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Buku Tanpa Judul",
+          "paragraphs": [
+            "Arif mengambil satu buku dari rak terdekat. Sampulnya kosong, tanpa judul, tanpa nama penulis. Ia membukanya. Halaman pertama berisi nama: 'Siti Aminah, lahir 1990.' Halaman berikutnya berisi cerita tentang hidup Siti, dari hari kelahirannya sampai hari ini.",
+            "Arif terkejut. Siti adalah teman sekelasnya, gadis yang duduk di bangku sebelahnya dan selalu meminjam pulpennya.",
+            "Buku itu menceritakan hal-hal yang belum terjadi: Siti akan lulus dengan nilai bagus, Siti akan diterima di perusahaan impiannya. Arif membalik halaman demi halaman, tangannya gemetar."
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Membaca Masa Depan",
+          "paragraphs": [
+            "Di halaman terakhir, tertulis satu kalimat yang membuat Arif menutup buku itu dengan keras: 'Siti akan meninggal pada 17 Maret, kecelakaan sepeda motor.' Tanggal itu tinggal seminggu lagi. Arif menatap buku itu lama, lalu memasukkannya kembali ke rak dengan tangan gemetar.",
+            "Keesokan harinya, ia mencoba memberi tahu Siti. 'Kau harus hati-hati naik motor,' katanya. Siti hanya tertawa.",
+            "'Kau mimpi apa semalam?' Arif tidak bisa menjelaskan. Ia tidak bisa mengatakan bahwa ia membaca buku tentang hidupnya di perpustakaan tanpa pintu."
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Mengubah Takdir",
+          "paragraphs": [
+            "Arif memutuskan untuk mencegah kecelakaan itu. Pada tanggal 17 Maret, ia mengikuti Siti ke mana pun ia pergi. Siti kesal. 'Kau kenapa sih, ngikutin aku terus?' Arif tidak menjawab. Ia hanya mengawasi, menghitung setiap langkah, setiap persimpangan.",
+            "Sore itu, Siti hendak menyeberang jalan. Sebuah motor melaju kencang dari arah kiri, tidak terlihat karena tertutup truk.",
+            "Arif menarik tangan Siti, dan motor itu lewat tanpa menyentuh. Siti berdiri di trotoar, terkejut, menatap Arif. 'Kau...' Arif menghela napas. 'Sekarang kau aman.'"
+          ]
+        },
+        {
+          "number": 5,
+          "title": "Buku yang Berubah",
+          "paragraphs": [
+            "Arif kembali ke perpustakaan. Ia membuka buku Siti, dan halaman terakhir sudah berubah: 'Siti akan hidup panjang. Ia akan menjadi guru.' Arif tersenyum, merasa lega. Ia berhasil. Tetapi ketika ia menoleh, ia melihat rak baru yang belum pernah ada sebelumnya, di dekat jendela.",
+            "Di rak itu, ada satu buku dengan namanya sendiri: 'Arif Pratama.' Arif menatapnya lama.",
+            "Ia tidak ingin membukanya. Tetapi tangannya bergerak sendiri, mengambil buku itu, dan membuka halaman pertama."
+          ]
+        },
+        {
+          "number": 6,
+          "title": "Buku Arif",
+          "paragraphs": [
+            "Halaman pertama: 'Arif Pratama, lahir 2001.' Halaman berikutnya menceritakan hidupnya, dari masa kecil sampai hari ini, termasuk hari ketika ia menarik tangan Siti di persimpangan. Arif membaca cepat, sampai ke halaman terakhir.",
+            "Halaman terakhir: 'Arif akan meninggal pada 24 Maret, karena mencoba mengubah takdir orang lain.' Arif menutup buku itu. Tanggal itu besok.",
+            "Ia duduk di lantai perpustakaan, menatap rak-rak yang menjulang, dan merasa seperti sedang dikepung oleh buku-buku yang menunggu."
+          ]
+        },
+        {
+          "number": 7,
+          "title": "Pilihan",
+          "paragraphs": [
+            "Arif duduk di perpustakaan semalaman. Ia bisa menghindari kematiannya dengan tidak keluar rumah besok. Ia bisa tinggal di kamar, mengunci pintu, dan menunggu tanggal 25 Maret datang. Itu pilihan yang mudah. Itu pilihan yang aman.",
+            "Tetapi ia ingat Siti. Jika ia tidak menolong Siti, gadis itu akan mati. Jika ia menolong, ia yang mati.",
+            "Arif menatap buku itu lama, lalu meletakkannya kembali di rak. 'Aku sudah memilih,' katanya. Ia berjalan keluar perpustakaan, menutup jendela di belakangnya."
+          ]
+        },
+        {
+          "number": 8,
+          "title": "Halaman Terakhir",
+          "paragraphs": [
+            "Besoknya, Arif keluar rumah seperti biasa. Ia tidak menghindar. Ia hanya menjalani hari dengan tenang, menyapa tetangga, membeli kopi di warung, dan menatap langit yang cerah. Sore itu, ia melihat Siti hendak menyeberang. Sebuah motor melaju. Arif menarik tangan Siti, dan motor itu lewat.",
+            "Arif berdiri di trotoar, terkejut. Ia masih hidup. Ia kembali ke perpustakaan dan membuka bukunya. Halaman terakhir telah berubah: 'Arif akan hidup.",
+            "Ia akan menjadi penulis.' Di bawahnya, ada satu kalimat lagi, ditulis dengan tinta yang masih basah: 'Terima kasih sudah memilih dengan benar.'"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "my-04",
+      "title": "Kode di Balik Lukisan",
+      "author": "Sekar Ayuningtyas",
+      "genre": "Mystery",
+      "tagline": "Setiap goresan menyimpan pesan.",
+      "synopsis": "Seorang kurator seni menemukan kode tersembunyi di balik lukisan-lukisan seorang pelukis yang hilang misterius. Kode itu menuntunnya pada sebuah ruang rahasia yang menyimpan kebenaran tentang hilangnya pelukis tersebut.",
+      "featured": false,
+      "accentIndex": 3,
+      "chapters": [
+        {
+          "number": 1,
+          "title": "Lukisan Terakhir",
+          "paragraphs": [
+            "Lukisan-lukisan Bagas Aditya dipamerkan di galeri kota, tiga tahun setelah pelukis itu menghilang tanpa jejak. Puluhan karya yang belum pernah dipamerkan, semuanya gelap dan penuh bayangan, seperti potongan mimpi yang tidak selesai. Maya, kurator galeri, ditugaskan merapikan dan menata lukisan-lukisan itu.",
+            "Saat membersihkan salah satu lukisan, Maya memperhatikan sesuatu yang aneh: setiap lukisan memiliki goresan kecil di sudut kanan bawah.",
+            "Goresan itu bukan tanda tangan. Bentuknya seperti titik dan garis yang disengaja, seperti kode. Maya memotretnya dan memperbesarnya di layar komputer."
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Goresan Aneh",
+          "paragraphs": [
+            "Maya mencoba mencocokkan pola itu dengan berbagai sandi. Ia mencoba sandi Caesar, sandi angka, sampai akhirnya ia menemukan pola yang cocok: sandi Morse. Titik dan garis itu, jika dibaca dengan benar, membentuk huruf-huruf.",
+            "Goresan di lukisan pertama berbunyi: 'Di mana cahaya jatuh.' Maya menatap kalimat itu lama.",
+            "Ia menoleh ke lukisan-lukisan lain di dinding, mencari yang menggambarkan cahaya. Ada satu: lukisan jendela dengan sinar matahari masuk, menerangi lantai kayu yang berdebu."
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Petunjuk Pertama",
+          "paragraphs": [
+            "Maya memeriksa lukisan jendela itu. Di sudut kanan bawah, kode Morse berbunyi: 'Di bawah bingkai.' Ia membongkar bingkai lukisan itu dengan hati-hati, melepas paku-paku kecil di belakang kanvas. Di belakang kanvas, ada kertas kecil yang terlipat rapi.",
+            "Kertas itu berisi satu kalimat: 'Ruang rahasia ada di balik dinding utara.' Maya menatap kertas itu, lalu menatap lukisan-lukisan lain.",
+            "Ia merasa seperti sedang membaca peta yang ditinggalkan seseorang yang tidak ingin ditemukan, tetapi juga tidak ingin dilupakan."
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Dinding Utara",
+          "paragraphs": [
+            "Maya pergi ke studio lama Bagas, yang sekarang kosong dan berdebu. Dinding utara studio itu dipenuhi rak lukisan, berjajar dari lantai sampai langit-langit. Maya memindahkan rak-rak itu satu per satu, batuk-batuk karena debu, sampai ia menemukan pintu tersembunyi di baliknya.",
+            "Di balik pintu itu, ada ruang kecil dengan meja, kursi, dan tumpukan surat. Di meja, ada buku catatan bersampul hitam.",
+            "Halaman pertama: 'Jika kau membaca ini, berarti aku sudah tidak ada.' Maya duduk di kursi itu, dan kursi itu berderit seperti mengeluh."
+          ]
+        },
+        {
+          "number": 5,
+          "title": "Pengakuan Pelukis",
+          "paragraphs": [
+            "Buku catatan itu berisi pengakuan Bagas: ia meniru lukisan pelukis lain dan menjualnya sebagai karyanya sendiri. Ia menulis tentang malam-malam yang ia habiskan menyalin goresan orang lain, tentang rasa bersalah yang tumbuh seperti akar di dadanya.",
+            "Halaman terakhir: 'Aku akan pergi. Aku tidak bisa hidup dengan kebohongan ini. Aku minta maaf.' Maya menutup buku itu.",
+            "Ia menatap lukisan-lukisan di dinding ruang kecil itu, yang semuanya belum selesai, dan merasa seperti sedang melihat seseorang yang tenggelam dalam karyanya sendiri."
+          ]
+        },
+        {
+          "number": 6,
+          "title": "Pelukis yang Hilang",
+          "paragraphs": [
+            "Maya mencari keberadaan Bagas. Ia menemukan bahwa pelukis itu tinggal di desa terpencil, hidup sederhana sebagai petani, dengan tangan yang sudah kapalan dan wajah yang sudah tua. Maya mendatanginya. Lelaki tua itu terkejut melihatnya, sekopnya jatuh ke tanah.",
+            "'Kau menemukan ruang itu?' tanyanya. Maya mengangguk. 'Aku menemukan pengakuanmu. Kenapa kau tidak melapor?' Bagas menunduk, menatap tanah yang baru ia cangkul.",
+            "'Aku takut,' katanya. 'Aku takut kehilangan satu-satunya hal yang membuatku merasa berharga.'"
+          ]
+        },
+        {
+          "number": 7,
+          "title": "Kebenaran",
+          "paragraphs": [
+            "Maya membujuk Bagas untuk mengaku. Ia membantu Bagas menulis surat pengakuan, duduk di dapur sederhana itu sampai tengah malam, dan menyerahkannya ke galeri. Galeri menarik semua lukisan Bagas dari pameran. Beberapa kolektor marah, tetapi banyak yang menghargai kejujurannya.",
+            "Bagas kembali ke kota, bukan sebagai pelukis terkenal, tetapi sebagai orang yang jujur. Ia tidak lagi menjual lukisan.",
+            "Ia hanya melukis untuk dirinya sendiri, di sudut studio kecil yang ia sewa, dan setiap malam ia tidur nyenyak."
+          ]
+        },
+        {
+          "number": 8,
+          "title": "Lukisan Baru",
+          "paragraphs": [
+            "Setahun kemudian, Bagas mengadakan pameran kecil di sebuah kafe. Lukisan-lukisannya kali ini bukan tiruan. Mereka adalah karyanya sendiri: potret-potret orang biasa, tangan yang bekerja, wajah yang lelah, dan cahaya yang jatuh di lantai kayu.",
+            "Di sudut kanan bawah setiap lukisan, ada goresan kecil. Maya tersenyum. Ia tahu itu kode Morse.",
+            "Kali ini, kodenya berbunyi: 'Terima kasih.' Maya membeli satu lukisan, yang paling kecil, dan menggantungnya di ruang kerjanya, di samping foto Bagas yang sedang tersenyum."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "my-05",
+      "title": "Penghuni Lantai Dua",
+      "author": "Bagas Prasetyo",
+      "genre": "Mystery",
+      "tagline": "Tidak ada yang pernah melihatnya, tetapi semua mendengar langkahnya.",
+      "synopsis": "Di sebuah kos-kosan, penghuni lantai dua selalu mendengar langkah kaki di atas mereka, padahal kos itu hanya punya dua lantai. Seorang mahasiswa baru memutuskan untuk menyelidiki dan menemukan rahasia yang tersembunyi di atap.",
+      "featured": false,
+      "accentIndex": 2,
+      "chapters": [
+        {
+          "number": 1,
+          "title": "Langkah di Atas",
+          "paragraphs": [
+            "Kos Melati punya dua lantai, dindingnya dicat hijau muda, dan kamar Bima ada di lantai dua, paling ujung, dekat tangga darurat. Malam pertama, ia mendengar langkah kaki di atasnya. Pelan, teratur, seperti seseorang berjalan bolak-balik dari ujung ke ujung.",
+            "Bima mengira itu penghuni lantai tiga. Tetapi ketika ia bertanya kepada pemilik kos, perempuan tua itu menggeleng. 'Tidak ada lantai tiga, Nak.",
+            "Atapnya datar.' Bima menatap langit-langit kamarnya. Langkah itu masih terdengar, pelan dan teratur, seperti jam yang tidak mau berhenti."
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Penghuni Lain",
+          "paragraphs": [
+            "Bima bertanya kepada penghuni lain. Mereka semua mendengar langkah itu. 'Sudah lama,' kata seorang mahasiswa yang tinggal di kamar sebelah. 'Kami sudah terbiasa. Kadang-kadang kami menghitungnya, seperti menghitung domba.' Seorang penghuni lain menambahkan, 'Dulu ada mahasiswa yang tinggal di kamar paling ujung. Ia menghilang. Sejak itu, langkah itu muncul.'",
+            "Bima penasaran. Ia memutuskan untuk memeriksa atap. Ia naik melalui tangga darurat, membuka pintu besi yang berderit, dan keluar ke atap yang datar, ditutupi seng, dan panas oleh matahari.",
+            "Tidak ada apa-apa di sana, kecuali beberapa pot bunga mati dan sebuah pintu kecil di sudut atap, tertutup papan."
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Atap",
+          "paragraphs": [
+            "Bima membuka papan itu dengan susah payah. Di baliknya, ada ruang sempit, gelap, dan berbau apek. Ia menyalakan senter ponselnya. Di dalam, ada kasur tipis, tumpukan buku, dan sebuah buku harian yang tergeletak di lantai, sampulnya berdebu.",
+            "Bima membuka buku harian itu. Halaman pertama berisi nama: 'Andi.' Ia membaca beberapa halaman, dan perlahan, ia mulai memahami: Andi adalah mahasiswa yang menghilang lima tahun lalu.",
+            "Ia tidak pergi ke kota lain. Ia tidak pulang ke kampungnya. Ia ada di sini, di ruang sempit ini, di atas kamar Bima."
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Buku Harian",
+          "paragraphs": [
+            "Halaman terakhir buku harian itu ditulis dengan huruf yang goyah: 'Aku tidak bisa keluar. Pemilik kos mengunciku di sini. Ia bilang aku tidak boleh pergi karena aku tahu rahasianya.' Bima membaca ulang kalimat itu. Pemilik kos? Pak Joko?",
+            "Bima menatap ruang sempit itu. Kasur tipis, buku-buku, dan sebuah jendela kecil yang tertutup papan.",
+            "Ia membayangkan Andi duduk di sini, bertahun-tahun, menunggu seseorang membuka papan itu. Ia merasa dingin, dan bukan karena angin atap."
+          ]
+        },
+        {
+          "number": 5,
+          "title": "Rahasia Pak Joko",
+          "paragraphs": [
+            "Bima menyelidiki Pak Joko. Ia menemukan bahwa Pak Joko pernah terlibat dalam kasus penipuan tanah, lima tahun lalu, di desa sebelah. Andi adalah saksi yang melihat Pak Joko memalsukan dokumen. Pak Joko mengurungnya di atap agar tidak melapor.",
+            "Bima menemukan bukti di kamar Pak Joko, ketika lelaki itu pergi ke pasar: dokumen palsu, kunci ruang atap, dan sebuah foto lama Andi yang terselip di laci.",
+            "Bima memotret semuanya dengan ponselnya, tangannya gemetar, lalu bergegas keluar sebelum Pak Joko kembali."
+          ]
+        },
+        {
+          "number": 6,
+          "title": "Melapor",
+          "paragraphs": [
+            "Bima melapor ke polisi. Mereka menggeledah kos dan menemukan bukti yang cukup untuk menangkap Pak Joko. Lelaki itu mengaku. 'Aku tidak bermaksud menyakitinya,' katanya. 'Aku hanya ingin ia diam. Aku memberinya makan. Aku tidak pernah memukulnya.'",
+            "Polisi mencari Andi. Ia ditemukan di rumah saudaranya di kota lain, masih hidup, tetapi trauma. Ia tidak berbicara selama berhari-hari.",
+            "Ketika akhirnya ia berbicara, ia hanya berkata, 'Aku tidak pernah berhenti mendengar langkah kaki di atas kepalaku.'"
+          ]
+        },
+        {
+          "number": 7,
+          "title": "Kembali",
+          "paragraphs": [
+            "Andi kembali ke kos untuk mengambil barang-barangnya. Ia menatap ruang atap itu lama, dari pintu yang sudah terbuka. 'Aku tidak akan kembali ke sini,' katanya. 'Tapi aku ingin berterima kasih.' Bima mengangguk. 'Kau tidak perlu berterima kasih. Aku hanya melakukan hal yang benar.'",
+            "Andi tersenyum tipis, untuk pertama kalinya dalam lima tahun. Ia menyerahkan buku hariannya kepada Bima. 'Simpan ini,' katanya.",
+            "'Supaya kau tidak lupa bahwa langkah kaki di atas kepala seseorang bisa berarti sesuatu.' Bima menerima buku itu dengan kedua tangan."
+          ]
+        },
+        {
+          "number": 8,
+          "title": "Atap yang Sunyi",
+          "paragraphs": [
+            "Kos Melati sekarang sunyi. Tidak ada langkah kaki di atap. Penghuni baru tidak pernah mendengar apa pun, dan mereka mengira atap itu hanya atap biasa. Bima lulus dan pindah, tetapi ia sering mengunjungi kos itu, sekadar untuk memastikan semuanya baik-baik saja.",
+            "Suatu malam, ia duduk di atap, menatap langit. Ia membuka buku harian Andi, membaca halaman terakhir, lalu menutupnya.",
+            "Ia tersenyum. Ia tahu ia telah mengubah hidup seseorang, dan ia tahu langkah kaki itu, sekarang, hanya ada di dalam ingatannya."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "my-06",
+      "title": "Kunci di Bawah Bantal",
+      "author": "Aksara Wening",
+      "genre": "Mystery",
+      "tagline": "Setiap malam, kunci itu muncul di tempat yang berbeda.",
+      "synopsis": "Seorang perempuan menemukan kunci tua di bawah bantalnya setiap pagi. Ia tidak tahu dari mana asalnya, sampai ia menemukan bahwa kunci itu membuka pintu di rumah masa kecilnya yang sudah lama ditinggalkan.",
+      "featured": false,
+      "accentIndex": 3,
+      "chapters": [
+        {
+          "number": 1,
+          "title": "Kunci Pertama",
+          "paragraphs": [
+            "Lina terbangun dan merasakan sesuatu yang keras di bawah bantalnya. Ia mengangkat bantal dan menemukan kunci besi tua, berkarat, dengan gagang berbentuk bunga. Lina tidak pernah melihatnya sebelumnya. Ia menaruhnya di meja, lalu pergi tidur lagi.",
+            "Pagi berikutnya, kunci itu ada lagi di bawah bantalnya. Lina menatapnya lama. Ia tinggal sendirian di apartemen kecil, pintunya terkunci, jendelanya terkunci.",
+            "Tidak ada yang bisa masuk. Tetapi kunci itu terus kembali, setiap malam, seperti sesuatu yang menunggu untuk diingat."
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Rumah Masa Kecil",
+          "paragraphs": [
+            "Lina mulai mengingat rumah masa kecilnya: rumah tua di desa, yang ditinggalkan keluarganya setelah neneknya meninggal. Ia ingat ada pintu di ruang belakang yang selalu terkunci. Neneknya tidak pernah membukanya, bahkan ketika Lina merengek ingin melihat isinya.",
+            "Ia ingat neneknya berkata, 'Nanti, kalau kau sudah besar.' Lina memutuskan untuk kembali ke rumah itu.",
+            "Ia membawa kunci itu, dan ia membawa juga rasa penasaran yang sudah ia simpan sejak kecil, seperti kunci yang tersimpan di bawah bantal."
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Pintu Terkunci",
+          "paragraphs": [
+            "Rumah itu masih berdiri, tetapi sudah lapuk. Catnya mengelupas, atapnya bocor di beberapa tempat, dan halaman depannya ditumbuhi rumput setinggi lutut. Lina masuk, melewati ruang tamu yang berdebu, menuju ruang belakang.",
+            "Pintu itu masih ada, terkunci dengan gembok tua yang berkarat. Lina memasukkan kunci itu. Gembok terbuka dengan bunyi klik yang keras, seperti sesuatu yang sudah lama menunggu.",
+            "Di dalam, ada ruang kecil dengan meja, kursi, dan tumpukan surat yang diikat dengan tali rafia."
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Surat Nenek",
+          "paragraphs": [
+            "Surat-surat itu ditulis oleh nenek Lina, puluhan tahun lalu. Mereka bercerita tentang seorang lelaki yang ia cintai, tetapi tidak bisa ia nikahi. Lelaki itu meninggal dalam perang.",
+            "Nenek Lina menyimpan barang-barangnya di ruang ini, seperti menyimpan bagian dari dirinya sendiri.",
+            "Di surat terakhir, nenek Lina menulis: 'Aku akan memberikan kunci ini kepada cucuku, agar ia tahu bahwa cinta tidak pernah hilang.' Lina duduk di kursi itu, membaca semua surat, dan merasa seperti sedang mendengarkan neneknya berbicara, pelan-pelan, dari balik waktu."
+          ]
+        },
+        {
+          "number": 5,
+          "title": "Kunci yang Muncul",
+          "paragraphs": [
+            "Lina menyadari: kunci itu muncul di bawah bantalnya karena neneknya ingin ia menemukan ruang ini. Ia duduk di ruang kecil itu, membaca semua surat, dan merasa terhubung dengan neneknya, meskipun perempuan itu sudah lama meninggal.",
+            "Di meja, ada foto seorang lelaki muda berseragam. Di belakangnya tertulis: 'Untuk cucuku, jangan lupa.' Lina menatap foto itu lama.",
+            "Lelaki itu tersenyum, matanya cerah, dan Lina merasa seperti pernah melihat senyum itu, di suatu tempat, di suatu waktu."
+          ]
+        },
+        {
+          "number": 6,
+          "title": "Rahasia Keluarga",
+          "paragraphs": [
+            "Lina bertanya kepada ibunya tentang lelaki itu. Ibunya terkejut. 'Kau menemukan ruang itu?' Ia duduk, mengusap tangannya di celemek, dan berkata, 'Nenekmu tidak pernah membicarakannya. Kami hanya tahu ia pernah mencintai seseorang sebelum kakek.'",
+            "Lina menunjukkan foto itu. Ibunya menatapnya lama, lalu berkata pelan, 'Ia mirip kau.' Lina menatap foto itu lagi.",
+            "Lelaki itu memang mirip dirinya, terutama di sekitar mata. Ia merasa seperti sedang menatap cermin yang memantulkan masa lalu."
+          ]
+        },
+        {
+          "number": 7,
+          "title": "Menerima",
+          "paragraphs": [
+            "Lina membawa foto dan surat-surat itu pulang. Ia menaruhnya di album keluarga, di halaman yang masih kosong, di antara foto-foto neneknya yang lain. Sejak hari itu, kunci itu tidak pernah muncul lagi di bawah bantalnya. Lina menyimpannya di kotak perhiasan.",
+            "Ia merasa neneknya sudah tenang. Rahasia itu sudah ditemukan.",
+            "Suatu malam, ia bermimpi tentang neneknya, yang duduk di kursi ruang belakang, tersenyum, dan berkata, 'Terima kasih, cucuku.' Lina terbangun dengan mata basah, tetapi hatinya hangat."
+          ]
+        },
+        {
+          "number": 8,
+          "title": "Kunci Baru",
+          "paragraphs": [
+            "Suatu hari, putri Lina menemukan kunci itu di kotak perhiasan. 'Ini kunci apa, Bu?' tanyanya, memegang kunci besi itu dengan kedua tangan kecilnya. Lina tersenyum. 'Itu kunci untuk membuka cerita lama,' katanya.",
+            "Ia duduk bersama putrinya dan mulai bercerita tentang nenek buyutnya, tentang lelaki berseragam, tentang ruang kecil di belakang rumah.",
+            "Di luar, angin bertiup pelan, dan Lina merasa neneknya tersenyum, dari suatu tempat, di balik waktu."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "my-07",
+      "title": "Tamu Terakhir",
+      "author": "Nara Sastrawijaya",
+      "genre": "Mystery",
+      "tagline": "Setiap malam, ada satu tamu yang tidak diundang.",
+      "synopsis": "Sebuah hotel tua di tepi pantai memiliki tamu misterius yang datang setiap malam dan pergi sebelum fajar. Seorang resepsionis baru memutuskan untuk mengikutinya dan menemukan rahasia yang tersimpan di kamar paling ujung.",
+      "featured": false,
+      "accentIndex": 4,
+      "chapters": [
+        {
+          "number": 1,
+          "title": "Tamu Malam",
+          "paragraphs": [
+            "Hotel Pantai Indah sudah tua, tetapi masih ramai dikunjungi wisatawan. Sari bekerja sebagai resepsionis malam, duduk di balik meja kayu yang sudah tergores, menatap pintu masuk yang berputar pelan setiap kali ada tamu datang.",
+            "Setiap malam, seorang lelaki tua datang tepat pukul 23.00, memesan kamar paling ujung, dan pergi sebelum fajar.",
+            "Ia selalu membayar dengan uang tunai, tidak pernah berbicara, dan tidak pernah makan. Sari mencatat namanya di buku tamu: 'Pak Hasan.'"
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Kamar Paling Ujung",
+          "paragraphs": [
+            "Sari penasaran. Ia memeriksa kamar itu setelah lelaki tua itu pergi. Kamar itu bersih, tidak ada barang yang tertinggal, tempat tidurnya rapi seperti tidak pernah dipakai. Tetapi ada sesuatu yang aneh: bantalnya selalu basah, seperti baru dipakai menangis.",
+            "Sari bertanya kepada manajer hotel. Lelaki itu menghela napas. 'Oh, itu Pak Hasan. Ia sudah lama jadi tamu di sini.",
+            "Jangan diganggu.' Sari mengangguk, tetapi ia tidak bisa berhenti memikirkan bantal yang basah itu."
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Mengikuti",
+          "paragraphs": [
+            "Suatu malam, Sari memutuskan mengikuti Pak Hasan. Ia melihat lelaki tua itu berjalan ke arah pantai, bukan ke kamarnya. Pak Hasan berdiri di tepi pantai, menatap laut, tidak bergerak selama berjam-jam, seperti patung yang ditanam di pasir.",
+            "Sari mendekat. Pak Hasan menoleh. 'Kau resepsionis baru, ya?' Sari mengangguk.",
+            "'Kenapa kau ke sini setiap malam?' Pak Hasan menatap laut lagi. 'Aku menunggu seseorang,' katanya. 'Seseorang yang tidak akan kembali.'"
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Cerita Pak Hasan",
+          "paragraphs": [
+            "Pak Hasan bercerita: lima puluh tahun lalu, ia dan istrinya berbulan madu di hotel ini. Istrinya tenggelam di pantai saat berenang malam. Sejak itu, ia datang setiap malam untuk menunggu istrinya kembali.",
+            "'Aku tahu ia tidak akan kembali,' katanya. 'Tapi aku tidak bisa berhenti.' Sari merasa kasihan. 'Kenapa kau tidak pindah saja?' Pak Hasan menggeleng.",
+            "'Aku sudah mencoba. Aku selalu kembali. Kakiku selalu membawaku ke sini, seperti ombak yang selalu kembali ke pantai.'"
+          ]
+        },
+        {
+          "number": 5,
+          "title": "Rahasia Kamar",
+          "paragraphs": [
+            "Sari memeriksa arsip hotel. Ia menemukan catatan tentang kecelakaan itu: seorang perempuan tenggelam di pantai, lima puluh tahun lalu. Tetapi ada yang aneh: catatan itu menyebutkan bahwa suaminya juga tenggelam saat mencoba menyelamatkannya.",
+            "Sari terkejut. Jika suaminya juga tenggelam, siapa Pak Hasan? Ia membaca ulang catatan itu, kata demi kata. Nama suaminya: Hasan.",
+            "Sari menutup arsip itu, tangannya dingin. Ia menatap pintu masuk hotel, tempat lelaki tua itu selalu datang tepat pukul 23.00."
+          ]
+        },
+        {
+          "number": 6,
+          "title": "Kebenaran",
+          "paragraphs": [
+            "Sari mencari informasi tentang Pak Hasan. Ia menemukan bahwa lelaki itu meninggal lima puluh tahun lalu, di pantai yang sama, ketika mencoba menyelamatkan istrinya. Pak Hasan adalah arwah yang terjebak, mengulang malam yang sama, menunggu istrinya.",
+            "Sari menatap laut. Ia merasa sedih, tetapi juga lega. Ia tahu sekarang apa yang harus dilakukan.",
+            "Ia tidak bisa mengembalikan Pak Hasan kepada istrinya, tetapi ia bisa membantu lelaki tua itu untuk berhenti menunggu."
+          ]
+        },
+        {
+          "number": 7,
+          "title": "Melepas",
+          "paragraphs": [
+            "Sari menemukan makam istri Pak Hasan di pemakaman desa. Ia membersihkan makam itu, mencabut rumput liar, dan menanam bunga. Malam itu, ia duduk di tepi pantai dan berbicara kepada Pak Hasan. 'Istrimu sudah tenang,' katanya. 'Kau juga bisa tenang sekarang.'",
+            "Pak Hasan menatapnya lama. Lalu ia tersenyum, untuk pertama kalinya. 'Terima kasih,' katanya.",
+            "Ia berjalan ke arah laut, dan perlahan menghilang, seperti kabut yang tersentuh matahari pagi. Sari duduk di pasir, menatap ombak, dan menangis tanpa suara."
+          ]
+        },
+        {
+          "number": 8,
+          "title": "Tamu Terakhir",
+          "paragraphs": [
+            "Sejak malam itu, Pak Hasan tidak pernah datang lagi. Kamar paling ujung sekarang kosong, dan bantalnya tidak pernah basah. Sari tetap bekerja di hotel itu. Setiap malam, ia menatap pantai dan mengingat Pak Hasan.",
+            "Suatu malam, seorang tamu baru datang. Ia memesan kamar paling ujung. Sari tersenyum. 'Silakan,' katanya.",
+            "'Kamar itu sudah menunggu.' Tamu itu masuk, dan Sari menatap pintu yang berputar pelan, merasa seperti baru saja melepas sesuatu yang sudah lama tertahan."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "my-08",
+      "title": "Peta Harta Karun Palsu",
+      "author": "Rendra Mahesa",
+      "genre": "Mystery",
+      "tagline": "Harta karun itu bukan emas.",
+      "synopsis": "Sekelompok pemuda menemukan peta harta karun di loteng rumah tua. Mereka mengikuti petunjuknya dan menemukan bahwa harta karun itu bukan emas, melainkan rahasia keluarga yang tersembunyi selama puluhan tahun.",
+      "featured": false,
+      "accentIndex": 3,
+      "chapters": [
+        {
+          "number": 1,
+          "title": "Peta di Loteng",
+          "paragraphs": [
+            "Rian dan teman-temannya sedang membersihkan loteng rumah tua milik kakeknya. Di antara tumpukan buku, kardus, dan perabot yang ditutupi kain, mereka menemukan gulungan kertas yang menguning, diikat dengan tali rami.",
+            "Itu peta tua, digambar dengan tangan, dengan tanda X di sudut. Di bawahnya tertulis: 'Harta karun keluarga.' Mereka bersorak.",
+            "Mereka membayangkan emas, permata, dan kekayaan yang bisa mereka bagi. Mereka tidak tahu bahwa harta karun itu bukan emas."
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Petunjuk Pertama",
+          "paragraphs": [
+            "Peta itu menunjukkan rute: mulai dari pohon beringin di halaman, lalu ke sumur tua, lalu ke ruang bawah tanah. Mereka mengikuti rute itu. Di bawah pohon beringin, mereka menemukan batu dengan ukiran aneh, seperti simbol yang tidak mereka kenal.",
+            "Di sumur tua, mereka menemukan kotak besi yang terkunci. Di dalamnya, ada kunci dan surat.",
+            "Surat itu ditulis oleh kakek Rian, dengan tulisan tangan yang rapi dan miring, seperti tulisan orang yang terbiasa menulis dengan sabar."
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Surat Kakek",
+          "paragraphs": [
+            "Surat itu berbunyi: 'Jika kau membaca ini, berarti kau sudah menemukan peta. Harta karun ini bukan emas. Ini adalah kebenaran tentang keluarga kita.' Rian membaca surat itu dengan bingung. Kebenaran apa?",
+            "'Aku menyembunyikan surat-surat ini karena aku takut. Tapi sekarang aku sudah tua. Aku ingin kau tahu.' Rian menatap teman-temannya.",
+            "Mereka semua terdiam, menunggu. Rian melipat surat itu dan memasukkannya ke saku. 'Ayo,' katanya. 'Kita buka ruang bawah tanah.'"
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Ruang Bawah Tanah",
+          "paragraphs": [
+            "Kunci itu membuka pintu ruang bawah tanah. Di dalam, ada lemari besi berisi dokumen-dokumen tua, diikat dengan tali dan disusun rapi. Dokumen itu menunjukkan bahwa keluarga Rian pernah memiliki tanah yang luas, tetapi tanah itu dirampas oleh seorang pejabat korup puluhan tahun lalu.",
+            "Kakek Rian mencoba melawan, tetapi kalah. Ia menyembunyikan bukti-bukti ini agar suatu hari bisa digunakan.",
+            "Rian membaca semua dokumen itu, halaman demi halaman, dan merasakan sesuatu yang tumbuh di dadanya: kemarahan yang tenang, seperti bara yang belum padam."
+          ]
+        },
+        {
+          "number": 5,
+          "title": "Kebenaran",
+          "paragraphs": [
+            "Rian membaca semua dokumen. Ia menemukan nama pejabat itu: Pak Surya, yang sekarang menjadi anggota dewan. Rian merasa marah. Keluarganya kehilangan segalanya karena korupsi. Ia menatap peta tua itu, yang sekarang tergeletak di meja ruang bawah tanah.",
+            "Ia memutuskan untuk membawa bukti ini ke pihak berwenang. Teman-temannya mendukungnya. 'Kami ikut,' kata mereka. Rian mengangguk.",
+            "Ia memasukkan dokumen-dokumen itu ke dalam tas, dan untuk pertama kalinya, ia merasa peta itu bukan tentang emas, tetapi tentang keberanian."
+          ]
+        },
+        {
+          "number": 6,
+          "title": "Melawan",
+          "paragraphs": [
+            "Rian melapor ke polisi. Mereka memeriksa dokumen itu dan memastikan keasliannya. Pak Surya ditangkap. Kasus itu menjadi berita besar. Keluarga Rian mendapat kembali tanah mereka, setelah puluhan tahun menunggu.",
+            "Rian menatap peta itu. 'Jadi ini harta karunnya,' katanya. 'Kebenaran.' Kakeknya menangis saat mendengar berita itu.",
+            "'Aku sudah menunggu ini seumur hidupku,' katanya. Rian memeluk kakeknya, dan untuk pertama kalinya, ia merasa peta itu sudah selesai dibaca."
+          ]
+        },
+        {
+          "number": 7,
+          "title": "Harta Sebenarnya",
+          "paragraphs": [
+            "Rian dan teman-temannya membersihkan tanah itu dan menanam pohon. Mereka membangun rumah kecil untuk keluarga. Tanah itu, yang dulu hanya ada di dokumen tua, sekarang menjadi tempat yang bisa mereka sentuh, bisa mereka injak, bisa mereka sebut rumah.",
+            "Kakek Rian menatap tanah itu lama, dari teras rumah kecil. 'Aku sudah menunggu ini seumur hidupku,' katanya lagi, tetapi kali ini suaranya lebih tenang.",
+            "Rian memeluk kakeknya. 'Kita sudah mendapatkannya kembali,' katanya."
+          ]
+        },
+        {
+          "number": 8,
+          "title": "Peta Baru",
+          "paragraphs": [
+            "Rian menyimpan peta tua itu di bingkai dan menggantungnya di dinding rumah. Di bawahnya, ia menulis: 'Harta karun sejati adalah keberanian untuk mencari kebenaran.' Teman-temannya sering datang ke rumah itu, duduk di halaman, bercerita tentang petualangan mereka.",
+            "Dan setiap kali, mereka menatap peta itu dan tersenyum. Mereka tidak lagi membayangkan emas.",
+            "Mereka membayangkan malam ketika mereka membuka ruang bawah tanah, dan menemukan sesuatu yang lebih berharga dari emas: kebenaran yang sudah lama menunggu untuk ditemukan."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "my-09",
+      "title": "Nyanyian di Malam Purnama",
+      "author": "Sekar Ayuningtyas",
+      "genre": "Mystery",
+      "tagline": "Suara itu hanya terdengar saat bulan penuh.",
+      "synopsis": "Seorang peneliti suara mendengar nyanyian misterius dari hutan setiap malam purnama. Ia merekamnya dan menemukan bahwa nyanyian itu adalah pesan dari seseorang yang hilang bertahun-tahun lalu.",
+      "featured": false,
+      "accentIndex": 1,
+      "chapters": [
+        {
+          "number": 1,
+          "title": "Nyanyian Purnama",
+          "paragraphs": [
+            "Dewi adalah peneliti suara yang bekerja di desa terpencil, merekam suara alam untuk penelitiannya: suara angin di antara bambu, suara katak di sawah, suara hujan di atap seng. Suatu malam purnama, ia mendengar nyanyian dari arah hutan.",
+            "Suaranya indah, seperti perempuan yang bernyanyi dengan lembut, tetapi nadanya aneh, seperti ada kata-kata yang tersembunyi di dalamnya.",
+            "Dewi merekamnya dengan mikrofon arah. Ketika ia memutar ulang, ia menyadari nyanyian itu bukan lagu biasa. Itu seperti pesan."
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Pesan dalam Nyanyian",
+          "paragraphs": [
+            "Dewi menganalisis rekaman itu di laptopnya, memperlambat tempo, memperbesar gelombang suara. Ia menemukan pola: nyanyian itu terdiri dari nada-nada yang berulang, seperti kode. Ia mencoba menerjemahkannya, mencocokkan panjang dan pendek nada dengan sandi Morse.",
+            "Pesan itu berbunyi: 'Tolong. Aku di sini. Sumur.' Dewi menatap layar laptopnya lama. Ia merasa dingin, meskipun jendela kamarnya tertutup.",
+            "Ia menoleh ke arah hutan, yang sekarang gelap dan sunyi, dan merasa seperti sedang ditatap balik."
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Sumur di Hutan",
+          "paragraphs": [
+            "Dewi mencari sumur di hutan. Ia menemukan sumur tua yang sudah lama tidak dipakai, tertutup daun-daun kering dan dahan yang berserakan. Ia mengintip ke dalam. Di dasar, ada sesuatu yang berkilau, seperti logam yang menangkap cahaya bulan.",
+            "Ia memanggil bantuan warga untuk menguras sumur. Di dasarnya, mereka menemukan tulang-tulang manusia dan sebuah kalung perak, yang masih berkilau tipis di antara lumpur.",
+            "Dewi memegang kalung itu dengan tangan gemetar. Di belakangnya, terukir satu nama: 'Maya'."
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Kalung",
+          "paragraphs": [
+            "Dewi mencari informasi tentang Maya. Ia menemukan berita lama: 'Maya, gadis 17 tahun, hilang di hutan sepuluh tahun lalu.' Keluarga Maya masih tinggal di desa. Dewi mendatangi mereka dan menunjukkan kalung itu.",
+            "Ibu Maya menangis, memeluk kalung itu seperti memeluk anaknya. 'Itu kalungnya. Kami sudah mencari sepuluh tahun.' Dewi duduk di sampingnya, tidak tahu harus berkata apa.",
+            "Ia hanya memegang tangan perempuan tua itu, dan merasakan betapa beratnya sepuluh tahun menunggu."
+          ]
+        },
+        {
+          "number": 5,
+          "title": "Siapa yang Menyanyi",
+          "paragraphs": [
+            "Dewi bertanya-tanya: siapa yang menyanyikan pesan itu? Apakah arwah Maya? Ia kembali ke hutan pada malam purnama berikutnya. Ia duduk di dekat sumur dan menunggu, membungkus dirinya dengan jaket, menatap bulan yang bulat dan terang.",
+            "Nyanyian itu terdengar lagi. Kali ini, Dewi mengikuti suaranya, melangkah pelan di antara pepohonan.",
+            "Ia menemukan seorang perempuan tua duduk di balik pohon, bernyanyi dengan lembut, matanya tertutup, tangannya memegang sebatang kayu seperti memegang mikrofon."
+          ]
+        },
+        {
+          "number": 6,
+          "title": "Perempuan Tua",
+          "paragraphs": [
+            "Perempuan itu bernama Nenek Sari. Ia adalah tetangga Maya. Ia melihat Maya jatuh ke sumur, tetapi tidak berani melapor karena takut dituduh. Sejak itu, ia bernyanyi setiap malam purnama, berharap seseorang mendengar dan menemukan Maya.",
+            "'Aku tidak bisa melupakan wajahnya,' kata Nenek Sari. 'Aku minta maaf.' Dewi menatapnya lama. Ia tidak marah.",
+            "Ia hanya merasa sedih, untuk Maya, untuk Nenek Sari, untuk semua orang yang menyimpan rahasia terlalu lama."
+          ]
+        },
+        {
+          "number": 7,
+          "title": "Kebenaran",
+          "paragraphs": [
+            "Dewi melapor ke polisi. Mereka memeriksa tulang itu dan memastikan itu adalah Maya. Nenek Sari diadili, tetapi karena usianya dan karena ia tidak membunuh, ia hanya mendapat hukuman ringan. Keluarga Maya memaafkannya. 'Kau sudah menyimpan rahasia ini terlalu lama,' kata ibu Maya.",
+            "Nenek Sari menangis, memeluk ibu Maya. Dewi berdiri di samping mereka, menatap langit yang mulai terang.",
+            "Ia merasa seperti baru saja mendengar akhir dari sebuah lagu yang panjang, dan sekarang, akhirnya, lagu itu bisa berhenti."
+          ]
+        },
+        {
+          "number": 8,
+          "title": "Nyanyian Terakhir",
+          "paragraphs": [
+            "Setelah pemakaman Maya, nyanyian itu tidak pernah terdengar lagi. Hutan itu sunyi, tetapi damai. Dewi menyimpan rekaman nyanyian itu di arsipnya. Ia menamainya 'Nyanyian Maya', dan ia tidak pernah memutarnya lagi.",
+            "Suatu malam purnama, ia duduk di teras rumahnya dan menatap bulan. Ia tersenyum. Ia tahu Maya sudah tenang.",
+            "Di kejauhan, hutan itu gelap dan sunyi, tetapi Dewi merasa seperti mendengar sesuatu, pelan-pelan, seperti dengung yang tenang, seperti lagu yang sudah selesai."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "my-10",
+      "title": "Rahasia Keluarga Hartono",
+      "author": "Bagas Prasetyo",
+      "genre": "Mystery",
+      "tagline": "Setiap keluarga punya rahasia. Keluarga ini punya terlalu banyak.",
+      "synopsis": "Seorang pengacara muda ditugaskan mengurus warisan keluarga Hartono yang kaya raya. Ia menemukan bahwa kekayaan itu dibangun di atas kejahatan yang tersembunyi selama tiga generasi.",
+      "featured": false,
+      "accentIndex": 5,
+      "chapters": [
+        {
+          "number": 1,
+          "title": "Warisan",
+          "paragraphs": [
+            "Pak Hartono meninggal dunia, meninggalkan kekayaan yang sangat besar: perusahaan, tanah, dan beberapa rumah. Keluarganya meminta pengacara muda, Adi, untuk mengurus warisan. Adi datang ke rumah keluarga Hartono: sebuah mansion besar di pinggir kota, dengan pagar besi tinggi dan taman yang terawat.",
+            "Di ruang kerja Pak Hartono, ia menemukan dokumen-dokumen tua yang menarik perhatiannya.",
+            "Dokumen itu tersimpan di laci meja yang terkunci, di bawah tumpukan kertas tagihan. Adi membukanya dengan kunci yang ia temukan di saku jas almarhum."
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Dokumen Tua",
+          "paragraphs": [
+            "Dokumen itu menunjukkan bahwa kekayaan keluarga Hartono berasal dari sebuah perusahaan yang bangkrut puluhan tahun lalu. Perusahaan itu bangkrut karena korupsi. Para pekerjanya tidak pernah mendapat pesangon.",
+            "Adi membaca lebih lanjut. Ia menemukan nama-nama pekerja yang dirugikan, ditulis dengan tangan, di halaman belakang dokumen.",
+            "Ada puluhan nama, dan di samping beberapa nama, ada catatan kecil: 'meninggal', 'pindah', 'tidak ditemukan'."
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Keluarga",
+          "paragraphs": [
+            "Adi bertanya kepada anak-anak Pak Hartono tentang dokumen itu. Mereka mengaku tidak tahu. Tetapi Adi melihat kegelisahan di wajah mereka, cara mereka saling menatap, cara mereka mengubah topik pembicaraan. Ia curiga mereka tahu lebih banyak.",
+            "Ia mulai menyelidiki lebih dalam. Ia menemukan bahwa Pak Hartono pernah menyuap pejabat untuk menutup kasus itu.",
+            "Bukti itu ada di dokumen lain, yang tersimpan di lemari arsip, di antara berkas-berkas perusahaan yang sudah tidak aktif."
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Korban",
+          "paragraphs": [
+            "Adi mencari keluarga para pekerja yang dirugikan. Ia menemukan seorang perempuan tua yang masih hidup, tinggal di rumah kecil di pinggir kota. Perempuan itu bercerita: suaminya bekerja di perusahaan Hartono, tetapi tidak pernah mendapat pesangon. Ia meninggal karena stres.",
+            "'Kami kehilangan segalanya,' katanya. 'Keluarga Hartono kaya karena kami.' Adi menatapnya lama.",
+            "Ia merasa seperti sedang menatap cermin yang memantulkan sesuatu yang tidak ingin ia lihat: pilihan yang harus ia buat."
+          ]
+        },
+        {
+          "number": 5,
+          "title": "Pilihan Adi",
+          "paragraphs": [
+            "Adi dihadapkan pada pilihan: menutup rahasia ini dan mendapat bayaran besar, atau membukanya dan kehilangan pekerjaan. Ia memikirkan perempuan tua itu. Ia memikirkan keadilan. Ia memikirkan dirinya sendiri, yang baru tiga tahun menjadi pengacara.",
+            "Ia duduk di ruang kerjanya semalaman, menatap dokumen-dokumen itu. Menjelang fajar, ia mengambil keputusan.",
+            "Ia memasukkannya ke dalam tas, dan berjalan keluar, menuju kantor pihak berwenang."
+          ]
+        },
+        {
+          "number": 6,
+          "title": "Membuka",
+          "paragraphs": [
+            "Adi melapor ke pihak berwenang. Mereka memeriksa dokumen itu dan memastikan kebenarannya. Keluarga Hartono diadili. Mereka harus mengembalikan sebagian kekayaan mereka kepada keluarga pekerja. Adi kehilangan pekerjaannya, tetapi ia merasa lega.",
+            "Ia berjalan pulang dari kantor, melewati jalan-jalan yang ramai, dan merasa seperti baru saja meletakkan beban yang berat.",
+            "Ia tidak kaya. Ia tidak punya pekerjaan. Tetapi ia bisa menatap dirinya sendiri di cermin, dan itu cukup."
+          ]
+        },
+        {
+          "number": 7,
+          "title": "Keadilan",
+          "paragraphs": [
+            "Keluarga pekerja menerima kompensasi. Perempuan tua itu menangis saat menerima uang itu. 'Terima kasih,' katanya. 'Suamiku akhirnya bisa tenang.' Adi tersenyum. Ia tahu ia telah melakukan hal yang benar.",
+            "Ia mengunjungi makam suami perempuan itu, di pemakaman kecil di pinggir kota.",
+            "Ia meletakkan bunga di atasnya, dan berdiri lama, menatap nama yang terukir di batu. 'Maafkan kami,' katanya pelan. 'Kami terlambat, tetapi kami datang.'"
+          ]
+        },
+        {
+          "number": 8,
+          "title": "Pengacara Baru",
+          "paragraphs": [
+            "Adi membuka praktik hukum sendiri. Ia mengkhususkan diri dalam kasus-kasus korupsi dan ketidakadilan. Kantornya kecil, tetapi ia bahagia. Ia tidak kaya, tetapi ia tidur nyenyak setiap malam.",
+            "Suatu hari, seorang perempuan muda datang ke kantornya. 'Saya butuh bantuan,' katanya. Adi tersenyum. 'Silakan duduk.",
+            "Ceritakan semuanya.' Ia menutup pintu, duduk di kursinya, dan mendengarkan. Di luar, hujan turun, dan kantor kecil itu terasa seperti tempat yang tepat untuk memulai sesuatu yang benar."
+          ]
+        }
+      ]
+    }
+  ]
+}

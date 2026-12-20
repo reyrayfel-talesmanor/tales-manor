@@ -1,0 +1,845 @@
+{
+  "genre": "Dark Fantasy",
+  "stories": [
+    {
+      "id": "df-01",
+      "title": "Lentera di Menara Tulang",
+      "author": "Aksara Wening",
+      "genre": "Dark Fantasy",
+      "tagline": "Setiap nyala lentera menuntut satu ingatan.",
+      "synopsis": "Di puncak Menara Tulang, seorang penjaga bernama Ilan menyalakan lentera yang menjaga kota Kaldren dari kabut. Namun api itu tidak memakan minyak, melainkan ingatan. Ketika ia mulai lupa wajah adiknya sendiri, Ilan harus memilih antara menyelamatkan kota atau dirinya.",
+      "featured": true,
+      "accentIndex": 0,
+      "chapters": [
+        {
+          "number": 1,
+          "title": "Penjaga Terakhir",
+          "paragraphs": [
+            "Ilan menaiki tiga ratus anak tangga seperti setiap senja sebelumnya. Di tangannya, sebotol minyak yang tidak pernah ia tuangkan. Di puncak menara, lentera itu menyala dengan api biru pucat, bergetar pelan seperti mengenali langkahnya. Ia meletakkan telapak tangannya pada kaca, dan untuk sesaat, ia melihat wajah-wajah yang tidak lagi ia kenal.",
+            "Guru lamanya, Penjaga Orin, pernah berkata bahwa lentera tidak meminta minyak. Ia meminta yang lebih mahal. Malam itu, Ilan menyadari ia sudah tidak ingat nama ibunya.",
+            "Ia mencoba mengingat wajahnya, suaranya, cara ia menyebut nama Ilan. Tidak ada. Hanya kekosongan yang rapi, seperti halaman yang disobek dari buku."
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Kota yang Berutang",
+          "paragraphs": [
+            "Pagi di Kaldren berbau asap dan garam. Orang-orang menyapa Ilan dengan hormat yang aneh, seperti menyapa orang yang sudah mati namun belum dimakamkan. Di pasar, seorang perempuan tua menangkap lengannya. 'Kau penjaga baru, ya? Adikmu dulu sering menunggumu di kaki menara.' Ilan mengangguk sopan, tetapi dadanya kosong. Adik? Ia tidak ingat punya adik.",
+            "Ia berjalan pulang sambil menggenggam sepotong kain merah yang ia temukan di sakunya. Ada sulaman nama: Sera. Ia tidak tahu siapa Sera, tetapi jarinya menolak melepaskan kain itu.",
+            "Di rumah, ia meletakkan kain itu di atas meja dan menatapnya lama. 'Sera,' katanya pelan. Nama itu terasa hangat di lidahnya, seperti sesuatu yang pernah ia ucapkan setiap hari."
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Buku Catatan Orin",
+          "paragraphs": [
+            "Di kamar bawah menara, Ilan menemukan buku catatan Orin tersembunyi di balik batu bata longgar. Halaman-halamannya penuh nama yang dicoret satu per satu. Di halaman terakhir tertulis: 'Lentera tidak menjaga kota dari kabut. Lentera menjaga kabut tetap lapar, agar ia tidak turun memakan seluruh Kaldren. Kita memberinya ingatan sebagai upeti.'",
+            "Ilan membaca ulang kalimat itu sampai matanya perih. Di bawahnya, dengan tinta yang lebih baru, ada satu nama yang belum dicoret: Sera, adik Ilan, yang telah diserahkan tujuh tahun lalu.",
+            "Ia menutup buku itu dan menatap tangannya. Tangan itu pernah menyerahkan adiknya. Tangan itu juga yang sekarang menyalakan lentera setiap senja."
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Kabut di Ambang Pintu",
+          "paragraphs": [
+            "Malam itu kabut turun lebih awal. Ia merayap di gang-gang seperti asap yang punya kehendak, menyentuh jendela dan meninggalkan jejak embun yang dingin. Seorang anak di ujung jalan berdiri mematung, matanya berkaca-kaca. Ibunya menjerit memanggil namanya, tetapi anak itu hanya menatap kabut dan berbisik, 'Ada yang memanggil dari dalam.'",
+            "Ilan berlari ke menara. Api biru menyala lebih tinggi dari biasanya, berdenyut seperti jantung. Ia tahu apa artinya: lentera lapar lebih cepat dari jadwal.",
+            "Ia meletakkan tangannya pada kaca, dan api itu melompat ke arahnya, seperti hewan yang mengenali tangan yang biasa memberinya makan."
+          ]
+        },
+        {
+          "number": 5,
+          "title": "Upeti yang Terlupakan",
+          "paragraphs": [
+            "Ia duduk di depan lentera dan membuka buku Orin. Ada catatan tentang cara memberi upeti: letakkan tangan pada kaca, pikirkan satu orang, dan api akan mengambilnya. Ilan memikirkan Sera. Tidak ada wajah yang muncul, hanya rasa hangat di dada dan suara tawa anak kecil yang samar. Api biru membesar, lalu tenang. Ia merasa ada yang hilang, tetapi tidak tahu apa.",
+            "Di sakunya, kain merah itu kini kosong. Sulaman nama Sera telah lenyap seperti belum pernah ada.",
+            "Ilan menatap kaca lentera dan melihat pantulan dirinya yang lebih tua, lebih lelah, dan sama sekali asing. Ia menyentuh wajahnya di pantulan itu. 'Siapa kau?' bisiknya. Pantulan itu tidak menjawab."
+          ]
+        },
+        {
+          "number": 6,
+          "title": "Nama yang Tersisa",
+          "paragraphs": [
+            "Ilan terbangun di lantai menara dengan kepala berdenyut. Di tangannya ada potongan arang, dan di dinding batu tertulis satu kata berulang-ulang: Sera. Sera. Sera. Ia tidak tahu siapa Sera. Tetapi tangannya menulis nama itu seperti tangan yang hafal sesuatu yang sudah lama hilang dari pikiran.",
+            "Di luar, kabut sudah mencapai kaki menara. Ia mendengar suara anak-anak memanggil dari dalam kabut, dan salah satu suara itu terdengar sangat dekat, seperti suara yang pernah ia dengar setiap malam sebelum tidur.",
+            "Ilan berdiri, mengambil lentera kecil dari ruang bawah, dan berjalan ke pintu. Ia tidak tahu apa yang ia cari, tetapi kakinya tahu ke mana harus pergi."
+          ]
+        },
+        {
+          "number": 7,
+          "title": "Turun ke Kabut",
+          "paragraphs": [
+            "Ilan turun ke jalan. Kabut menyibak di depannya, lalu menutup lagi di belakangnya seperti pintu. Di tengah alun-alun, ia melihat seorang anak perempuan berdiri membelakangi. Rambutnya panjang dan diikat pita merah. Ilan merasa dadanya diremas sesuatu yang tidak punya nama.",
+            "Anak itu menoleh. 'Kau lama sekali, Kak,' katanya. 'Aku menunggu di sini sejak kau lupa.' Ilan berlutut di depannya. 'Sera?' katanya.",
+            "Nama itu keluar dari mulutnya tanpa ia sadari. Anak itu tersenyum dan mengangguk. 'Kau masih ingat,' katanya. 'Aku takut kau sudah tidak ingat.'"
+          ]
+        },
+        {
+          "number": 8,
+          "title": "Api yang Memilih",
+          "paragraphs": [
+            "Ilan membawa anak itu ke puncak menara. Api biru menyala liar, seperti ingin melompat keluar dari kaca. Ia meletakkan tangan pada lentera, tetapi kali ini ia tidak memikirkan siapa pun. Ia memikirkan dirinya sendiri: semua yang telah ia lupakan, semua yang telah ia berikan.",
+            "Api itu menyusut, lalu padam. Untuk pertama kalinya dalam seratus tahun, Kaldren gelap. Kabut berhenti di kaki menara, bingung, lalu perlahan surut.",
+            "Ilan duduk di samping anak itu, dan meskipun ia masih tidak ingat namanya, ia tahu ia tidak akan pernah melepaskannya lagi. 'Aku akan mengingatmu,' katanya. 'Setiap hari. Sampai aku tidak bisa mengingat apa pun lagi.'"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "df-02",
+      "title": "Perjanjian Embun Merah",
+      "author": "Nara Sastrawijaya",
+      "genre": "Dark Fantasy",
+      "tagline": "Tanah yang subur selalu punya harga.",
+      "synopsis": "Desa Sembalun selalu panen melimpah, tetapi setiap musim satu keluarga harus menanam sesuatu di ladang utara. Ketika pemuda bernama Danu mewarisi ladang itu, ia menemukan bahwa yang ditanam bukan benih, melainkan janji.",
+      "featured": false,
+      "accentIndex": 1,
+      "chapters": [
+        {
+          "number": 1,
+          "title": "Ladang Utara",
+          "paragraphs": [
+            "Danu berdiri di depan ladang utara, menatap pagar bambu yang diikat rambut hitam. Rumput di dalamnya basah oleh embun berwarna merah, seperti baru saja disiram darah. Ia membuka buku tulis ayahnya. Halaman pertama berisi catatan panen, dan di kolom paling kanan, ada satu nama yang ditulis dengan tinta merah.",
+            "Ia membalik halaman demi halaman. Nama-nama itu adalah orang-orang yang ia kenal: tetangga yang menghilang, pemuda yang katanya merantau, bahkan kakeknya sendiri.",
+            "Di halaman terakhir ada tulisan yang belum selesai: 'Musim ini giliran keluarga kita. Aku sudah menanam benihnya. Yang tersisa hanya—' Kalimat itu berhenti di tengah, seperti ditulis tergesa-gesa."
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Embun yang Hangat",
+          "paragraphs": [
+            "Malam pertama, Danu terbangun karena hawa hangat menyusup dari celah jendela. Ia keluar dan melihat ladang utara bersinar samar, seperti ada bara di bawah tanah. Ia menyentuh setetes embun di daun jagung. Cairan itu hangat dan lengket, dan baunya seperti besi. Danu menarik tangannya cepat-cepat.",
+            "Di kejauhan, di tengah ladang, berdiri sosok tinggi kurus yang tidak bergerak. Ketika Danu berkedip, sosok itu sudah tidak ada, tetapi jejak kakinya masih terlihat di tanah basah.",
+            "Danu kembali ke rumah dan mengunci pintunya. Ia duduk di dapur sampai pagi, menatap buku ayahnya yang terbuka di meja."
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Buku Ayah",
+          "paragraphs": [
+            "Tiga hari sebelum panen, seorang perempuan datang ke rumah Danu. Ia mengenakan jubah hijau lumut dan membawa keranjang berisi buah-buahan yang tidak tumbuh di Sembalun. 'Aku datang untuk menagih,' katanya lembut. 'Ayahmu berjanji satu jiwa untuk satu musim. Ia sudah membayar dengan dirinya. Sekarang giliranmu memilih.'",
+            "Danu menelan ludah. 'Memilih apa?' Perempuan itu tersenyum dan meletakkan keranjang di meja. 'Siapa yang akan kau tanam.' Danu menatap keranjang itu.",
+            "Buah-buahan di dalamnya berkilau seperti permata, dan baunya manis, seperti bunga yang mekar di malam hari. 'Aku tidak akan memilih siapa pun,' katanya. Perempuan itu mengangkat bahu. 'Kalau begitu ladang akan memilih sendiri.'"
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Tamu di Malam Panen",
+          "paragraphs": [
+            "Danu menggali ladang utara malam itu. Di kedalaman dua hasta, ia menemukan akar-akar putih yang berdenyut seperti urat nadi. Setiap akar terhubung ke sebuah benda: cincin, kancing baju, potongan kain. Ia menarik satu akar dan mendengar suara orang bernapas di bawah tanah. Suara itu menyebut namanya, pelan dan sabar, seperti orang yang sudah lama menunggu.",
+            "Danu menutup lubang itu kembali dengan tangan gemetar. Ia paham sekarang: ladang ini bukan menanam padi. Ia menyimpan orang.",
+            "Ia duduk di tanah, menatap tangannya yang kotor oleh tanah, dan berpikir tentang ayahnya. Apakah ayahnya juga pernah berlutut di sini, mendengar suara itu, dan memutuskan untuk menanam dirinya sendiri?"
+          ]
+        },
+        {
+          "number": 5,
+          "title": "Akar yang Mengingat",
+          "paragraphs": [
+            "Danu duduk di dapur bersama perempuan berjubah hijau itu sampai fajar. Ia tidak menanam siapa pun. Ia hanya bertanya, 'Kalau aku menolak, apa yang terjadi pada desa?' 'Panen berhenti,' jawab perempuan itu. 'Bukan karena tanahnya mati, tetapi karena kalian berhenti memberinya makan. Ladang ini hidup dari yang kalian korbankan. Berhenti memberi, dan ia akan mengambil sendiri.'",
+            "Danu menatap tangannya. 'Kalau begitu aku akan memberi sesuatu yang lain. Bukan orang.' Perempuan itu mengangkat alis. 'Apa yang bisa kau beri selain orang?' Danu membuka buku ayahnya.",
+            "'Nama-nama ini,' katanya. 'Semua yang pernah ditanam di sini. Aku akan mengembalikan mereka kepada ladang, sebagai cerita, bukan sebagai tubuh.'"
+          ]
+        },
+        {
+          "number": 6,
+          "title": "Pilihan Danu",
+          "paragraphs": [
+            "Malam itu Danu menggali lubang di tengah ladang utara dan menanam buku catatan ayahnya, bersama semua nama yang tertulis di dalamnya. Ia menutup lubang itu dengan tanah dan menaburkan benih padi biasa di atasnya. Lalu ia duduk dan menunggu, sementara akar-akar putih di bawah tanah bergerak pelan, membaca nama-nama itu satu per satu.",
+            "Menjelang pagi, tanah berhenti berdenyut. Embun merah di daun jagung memudar menjadi bening, dan untuk pertama kalinya dalam tiga puluh tahun, ladang utara berbau seperti tanah hujan.",
+            "Perempuan berjubah hijau itu berdiri di tepi ladang, menatap Danu lama. 'Kau anak yang aneh,' katanya. 'Ayahmu tidak akan melakukan ini.' Danu mengangguk. 'Aku tahu. Itu sebabnya aku melakukannya.'"
+          ]
+        },
+        {
+          "number": 7,
+          "title": "Yang Ditanam",
+          "paragraphs": [
+            "Panen tahun itu tidak melimpah. Padi tumbuh biasa-biasa saja, dan para pedagang yang datang dari jauh pulang dengan wajah kecewa. Tetapi tidak ada seorang pun yang hilang dari Sembalun tahun itu. Tidak ada nama baru di buku catatan, karena bukunya sudah tertanam di ladang.",
+            "Danu berdiri di tepi ladang utara setiap pagi, memeriksa daun-daun yang basah oleh embun bening. Kadang-kadang ia mendengar suara orang bernapas di bawah tanah, tetapi suara itu tidak lagi memanggil namanya.",
+            "Ia hanya bernapas, seperti orang yang akhirnya bisa tidur nyenyak. Danu tersenyum dan menyirami padi dengan air biasa."
+          ]
+        },
+        {
+          "number": 8,
+          "title": "Panen Biasa",
+          "paragraphs": [
+            "Bertahun-tahun kemudian, Danu menikah dan memiliki anak. Ia mengajarkan anaknya menanam padi dengan cara biasa: membajak, menabur benih, menyiangi, memanen. Tidak ada upeti, tidak ada nama yang ditulis dengan tinta merah. Ladang utara sekarang menjadi ladang biasa, ditanami bergiliran dengan jagung dan kedelai.",
+            "Suatu malam, anak Danu bertanya, 'Ayah, kenapa kita tidak pernah menanam apa-apa di tengah ladang itu?' Danu menatap ladang yang gelap. 'Karena di sana ada cerita,' katanya.",
+            "'Cerita tentang orang-orang yang pernah mengorbankan segalanya untuk panen. Kita tidak perlu mengulanginya. Kita hanya perlu mengingatnya.' Anak itu mengangguk, lalu kembali tidur. Danu duduk di teras sampai pagi, mendengarkan angin."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "df-03",
+      "title": "Ksatria Terakhir Kota Kaca",
+      "author": "Rendra Mahesa",
+      "genre": "Dark Fantasy",
+      "tagline": "Kota yang terlalu indah tidak pernah bertahan.",
+      "synopsis": "Kota Kaca dibangun dari kristal yang memantulkan setiap keinginan penduduknya. Ketika retakan pertama muncul, hanya seorang ksatria tua yang masih ingat cara bertempur tanpa sihir yang tersisa untuk melindunginya.",
+      "featured": false,
+      "accentIndex": 4,
+      "chapters": [
+        {
+          "number": 1,
+          "title": "Retakan Pertama",
+          "paragraphs": [
+            "Kota Kaca tidak pernah gelap. Dinding-dindingnya menyerap cahaya siang dan melepaskannya perlahan sepanjang malam, sehingga jalan-jalan selalu berkilau seperti sungai yang membeku. Pada pagi ketika retakan pertama muncul, seorang anak menemukannya di menara air: garis rambut setipis jarum yang menjalar dari puncak ke dasar.",
+            "Berita itu menyebar cepat. Orang-orang berkumpul dan menatap retakan dengan wajah pucat. Mereka tahu legenda: bila Kaca retak, kota akan memantulkan sesuatu yang selama ini disembunyikan.",
+            "Seorang perempuan tua menutup mata anaknya. 'Jangan lihat,' katanya. 'Kaca sedang membuka matanya.'"
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Ksatria Tanpa Sihir",
+          "paragraphs": [
+            "Bram duduk di beranda rumahnya, mengasah pedang yang sudah dua puluh tahun tidak dipakai. Ia satu-satunya ksatria yang tersisa dari Ordo Penjaga Kaca. Seorang utusan datang tergopoh-gopoh. 'Kapten, dewan memanggil Anda. Mereka bilang retakan itu ulah sihir gelap.' Bram tertawa pelan. 'Bukan sihir gelap. Itu cermin yang lelah.'",
+            "Ia berangkat dengan pedang di punggung dan sebotol air. Di sepanjang jalan, ia melihat penduduk menatap pantulan mereka sendiri di dinding, seolah mencari sesuatu yang hilang.",
+            "Seorang anak menangis di depan dinding yang memantulkan wajahnya yang penuh luka. 'Aku tidak jelek,' katanya. 'Kaca bilang aku jelek.' Bram berhenti dan menatap dinding itu lama."
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Yang Tersembunyi di Balik Kaca",
+          "paragraphs": [
+            "Di bawah kota, Bram menemukan ruang yang tidak ada di peta. Dindingnya kristal hitam, dan di dalamnya terkurung bayangan-bayangan manusia yang bergerak pelan. Seorang perempuan tua menempelkan wajahnya ke kristal. 'Itu suamiku,' bisiknya. 'Dewan bilang ia pergi ke utara. Ternyata mereka menyimpannya di sini.'",
+            "Bram menyadari Kaca tidak menyimpan cahaya. Ia menyimpan orang-orang yang tidak lagi diinginkan kota, agar kota tetap terlihat sempurna. Ia berjalan di antara kristal-kristal itu, menatap wajah-wajah yang terkurung.",
+            "Seorang lelaki muda menatapnya balik, mulutnya bergerak membentuk kata: 'Tolong.' Bram mengangguk pelan. 'Aku akan mengeluarkan kalian,' katanya."
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Dewan yang Sempurna",
+          "paragraphs": [
+            "Dewan Kota Kaca berkumpul di aula bundar, dikelilingi cermin-cermin tinggi. Setiap anggota dewan memiliki pantulan yang berbeda dari dirinya sendiri. 'Kau tahu terlalu banyak, Bram,' kata Ketua Dewan. 'Kota ini bertahan karena tidak ada yang melihat keburukannya. Kau akan merusak semuanya.'",
+            "Bram mencabut pedangnya. 'Kota yang hanya bisa bertahan dengan mengubur orang tidak layak disebut kota.' Cermin-cermin di sekelilingnya mulai bergetar. Ketua Dewan tersenyum.",
+            "'Kau pikir kau bisa melawan cermin? Setiap tebasanmu akan kembali kepadamu.' Bram mengangkat pedangnya. 'Kalau begitu aku tidak akan menebas cermin. Aku akan menebas apa yang ada di belakangnya.'"
+          ]
+        },
+        {
+          "number": 5,
+          "title": "Pecah",
+          "paragraphs": [
+            "Pertempuran itu singkat dan aneh. Setiap kali Bram menebas, cermin memantulkan tebasannya ke arah lain. Ia harus bertarung tanpa melihat pantulan, hanya mengandalkan ingatan dan keberanian. Ia menutup matanya dan mendengarkan: napas, langkah, denting logam. Ketika ia membuka mata, pedangnya sudah menghantam cermin utama.",
+            "Seluruh kota bergetar. Retakan menjalar dari menara air ke setiap dinding, dan untuk pertama kalinya Kaldren melihat wajah aslinya: kusam, retak, dan jujur.",
+            "Bram berdiri di puing kristal, napasnya memburu. Di kejauhan, orang-orang mulai keluar dari rumah mereka, menatap langit yang kini benar-benar gelap, dan untuk pertama kalinya merasa bebas."
+          ]
+        },
+        {
+          "number": 6,
+          "title": "Orang-orang yang Kembali",
+          "paragraphs": [
+            "Ketika cermin utama pecah, bayangan-bayangan di bawah kota ikut pecah bersama kristalnya. Satu per satu, orang-orang yang selama ini tersimpan di dinding muncul di jalan, bingung dan pucat, tetapi hidup. Seorang perempuan tua berlari memeluk suaminya yang muncul dari puing. Ia menangis begitu keras sampai orang-orang di sekitarnya ikut menangis.",
+            "Bram berdiri di tengah mereka, pedangnya masih di tangan. Ia tidak merasa seperti pahlawan. Ia merasa seperti orang yang baru saja membuka pintu kandang dan melihat hewan-hewan yang tidak tahu harus pergi ke mana.",
+            "Ia menyarungkan pedangnya dan mulai membantu: mengangkat orang tua, menuntun anak-anak, membagi air."
+          ]
+        },
+        {
+          "number": 7,
+          "title": "Kota Tanpa Cermin",
+          "paragraphs": [
+            "Dewan Kota Kaca dibubarkan. Penduduk berkumpul di alun-alun dan memutuskan untuk membangun ulang kota dengan batu biasa, bukan kristal. Pekerjaan itu lambat dan melelahkan. Tanpa dinding yang menyerap cahaya, malam-malam di kota menjadi gelap dan dingin. Orang-orang menyalakan lilin di jendela, dan cahaya itu tidak sempurna, berkedip-kedip, dan kadang padam.",
+            "Bram membantu mengangkut batu setiap hari. Ia tidak lagi mengasah pedangnya. Ia menyimpannya di atas perapian, sebagai pengingat bahwa ada hal-hal yang harus dipecahkan agar bisa diperbaiki.",
+            "Suatu malam, seorang anak bertanya kepadanya, 'Kapten, kenapa kita tidak punya cermin lagi?' Bram tersenyum. 'Karena kita tidak butuh cermin untuk tahu siapa kita,' katanya."
+          ]
+        },
+        {
+          "number": 8,
+          "title": "Retakan yang Jujur",
+          "paragraphs": [
+            "Bertahun-tahun kemudian, seorang anak menemukan sepotong kristal di pinggir kota. Ia membawanya pulang dan meletakkannya di ambang jendela. Kristal itu memantulkan wajah anak itu apa adanya: rambut berantakan, gigi ompong, dan noda lumpur di pipi. Anak itu tertawa dan menyukainya.",
+            "Di kejauhan, Bram melihat dari beranda rumahnya dan tersenyum. Kota yang jujur, pikirnya, memang tidak seindah kota yang sempurna.",
+            "Tetapi kota ini tidak perlu mengubur siapa pun agar terlihat baik. Ia menatap langit yang gelap, lalu menyalakan lilin di jendelanya. Cahaya itu kecil, tetapi cukup."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "df-04",
+      "title": "Nyanyian Rusa Perak",
+      "author": "Sekar Ayuningtyas",
+      "genre": "Dark Fantasy",
+      "tagline": "Hutan menyimpan suara yang tidak boleh dijawab.",
+      "synopsis": "Di tepi Hutan Wiraga, seorang pemburu bernama Laras mendengar nyanyian yang hanya bisa didengar oleh mereka yang pernah kehilangan. Ia mengikuti suara itu dan menemukan rusa perak yang meminta satu hal: kembalikan apa yang telah diambil manusia.",
+      "featured": false,
+      "accentIndex": 1,
+      "chapters": [
+        {
+          "number": 1,
+          "title": "Suara di Balik Kabut",
+          "paragraphs": [
+            "Laras tidak pernah percaya pada cerita rakyat. Ia pemburu, dan pemburu hanya percaya pada jejak, angin, dan ketepatan bidikan. Namun malam itu, di tepi Hutan Wiraga, ia mendengar nyanyian. Suaranya seperti perempuan yang menangis dengan nada yang indah, dan setiap nadanya membuat dadanya sesak.",
+            "Ia menoleh ke segala arah. Tidak ada siapa-siapa. Hanya kabut yang bergerak pelan di antara batang-batang pinus, dan sepasang mata perak yang menatapnya dari kegelapan.",
+            "Laras mengangkat busurnya, tetapi tangannya gemetar. Mata itu tidak bergerak, tidak berkedip, hanya menatapnya dengan kesabaran yang aneh."
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Rusa yang Berbicara",
+          "paragraphs": [
+            "Rusa itu berdiri setinggi pohon muda, bulunya berkilau seperti kawat perak. Di antara tanduknya tergantung lonceng-lonceng kecil yang berdentang tanpa angin. 'Kau mendengar nyanyianku,' katanya. 'Berarti kau pernah kehilangan sesuatu yang kau cintai.' Laras menurunkan busurnya perlahan. 'Semua orang pernah kehilangan.'",
+            "'Tidak semua orang bisa mendengarku,' kata rusa itu. 'Hanya mereka yang kehilangannya belum selesai. Aku punya tugas untukmu, pemburu.' Laras menatapnya lama.",
+            "'Aku tidak bekerja untuk hutan.' Rusa itu tersenyum, atau sesuatu yang mirip senyum. 'Kau tidak bekerja untuk hutan. Kau bekerja untuk dirimu sendiri. Kau hanya belum tahu.'"
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Tiga Bulu Perak",
+          "paragraphs": [
+            "Rusa itu mencabut tiga bulu dari lehernya dan meletakkannya di tanah. 'Bawa ini ke tiga tempat. Di setiap tempat, kau akan menemukan sesuatu yang diambil manusia dari hutan.' Laras memungut bulu itu. Rasanya dingin, seperti memegang potongan es yang tidak mencair. 'Dan jika aku menolak?'",
+            "'Maka nyanyianku akan terus kau dengar, sampai kau tidak bisa membedakan suaraku dari suaramu sendiri.' Laras memasukkan bulu-bulu itu ke sakunya.",
+            "Ia menatap hutan yang gelap di depannya. 'Baik,' katanya. 'Tapi setelah ini, aku ingin jawaban.' Rusa itu mengangguk. 'Kau akan mendapatkannya. Itu janjiku.'"
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Tempat Pertama: Sumur Tua",
+          "paragraphs": [
+            "Bulu pertama membawanya ke sumur tua di belakang desa. Di dasarnya, Laras menemukan tulang-tulang hewan yang dibuang penduduk selama bertahun-tahun. Ia memanjat turun dan mengumpulkan tulang itu satu per satu. Ketika ia menaruh bulu perak di atasnya, tulang-tulang itu berubah menjadi kupu-kupu putih yang terbang ke arah hutan.",
+            "Seorang anak kecil menatapnya dari balik pagar. 'Kau yang bikin kupu-kupu itu?' tanyanya. Laras mengangguk, dan untuk pertama kalinya sejak suaminya meninggal, ia merasa ada yang benar.",
+            "'Kau pemburu, ya?' tanya anak itu. 'Kenapa kau menolong hewan?' Laras menatap kupu-kupu yang menghilang di antara pohon. 'Karena aku berutang,' katanya."
+          ]
+        },
+        {
+          "number": 5,
+          "title": "Tempat Kedua: Rumah Jagal",
+          "paragraphs": [
+            "Bulu kedua menuntunnya ke rumah jagal di ujung kota. Di ruang belakang, ia menemukan kandang-kandang sempit berisi anak rusa yang menunggu dijual. Laras membuka semua kandang. Anak-anak rusa itu berlarian ke arah hutan, dan bulu perak di tangannya menghangat.",
+            "Pemilik rumah jagal berlari keluar dengan parang. 'Kau gila! Itu semua milikku!' Laras menatapnya tenang. 'Bukan. Itu milik hutan.",
+            "Dan hutan sedang menagih.' Lelaki itu mengangkat parangnya, tetapi Laras sudah mengangkat busurnya. 'Jangan,' katanya. 'Aku tidak ingin melukaimu. Aku hanya ingin kau mendengarkan.' Lelaki itu menurunkan parangnya, pelan-pelan."
+          ]
+        },
+        {
+          "number": 6,
+          "title": "Tempat Ketiga: Rumah Tua",
+          "paragraphs": [
+            "Bulu ketiga membawanya ke rumah tua di tepi hutan, tempat seorang dukun pernah tinggal. Di dalamnya, Laras menemukan lemari berisi kulit-kulit rusa yang diawetkan, puluhan, mungkin ratusan. Ia membuka lemari itu dan membakar semuanya di halaman. Asapnya naik tinggi dan berbau seperti hutan setelah hujan.",
+            "Ketika api padam, rusa perak berdiri di ambang pintu. 'Kau sudah selesai,' katanya. 'Sekarang aku akan menjawab pertanyaanmu.' Laras menatapnya. 'Suamiku,' katanya.",
+            "'Dia hilang di hutan ini lima tahun lalu. Apakah dia masih ada?' Rusa itu menundukkan kepalanya, dan lonceng-lonceng di tanduknya berdentang pelan."
+          ]
+        },
+        {
+          "number": 7,
+          "title": "Yang Hilang",
+          "paragraphs": [
+            "'Dia tidak hilang. Dia datang kepadaku dan meminta agar kau tidak pernah tahu bagaimana dia mati. Aku menyimpan ingatannya, agar kau bisa mengingatnya sebagai orang yang pergi, bukan orang yang menderita.' Laras terdiam lama. 'Aku ingin tahu,' katanya akhirnya. 'Aku sudah cukup lama tidak tahu.'",
+            "Rusa itu menyentuhkan tanduknya ke dahi Laras, dan ingatan itu datang sekaligus: suaminya terjatuh, suaminya memanggil namanya, suaminya tidak sendirian.",
+            "Laras menangis di halaman rumah tua itu sampai matahari terbit. Ketika ia bangun, rusa perak sudah pergi, dan hutan terasa berbeda, lebih tenang, seperti rumah yang penghuninya sudah pulang."
+          ]
+        },
+        {
+          "number": 8,
+          "title": "Nyanyian yang Berhenti",
+          "paragraphs": [
+            "Sejak hari itu, Laras tidak lagi mendengar nyanyian di tepi hutan. Ia menggantung busurnya di dinding dan mulai menanam pohon di bekas rumah tua itu, satu pohon setiap musim, sampai hutan itu kembali seperti yang diingat rusa perak. Anak-anak desa datang membantunya, dan ia mengajari mereka nama-nama pohon.",
+            "Suatu senja, seorang anak bertanya, 'Bu Laras, kenapa Ibu berhenti berburu?' Laras menatap hutan yang mulai rimbun. 'Karena aku menemukan sesuatu yang lebih penting daripada berburu,' katanya.",
+            "'Aku menemukan cara untuk berterima kasih.' Anak itu mengangguk, belum mengerti, lalu berlari mengejar kupu-kupu. Laras tersenyum dan melanjutkan menanam."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "df-05",
+      "title": "Peta yang Memakan Jalan",
+      "author": "Bagas Prasetyo",
+      "genre": "Dark Fantasy",
+      "tagline": "Semakin jauh kau melangkah, semakin sedikit dunia yang tersisa.",
+      "synopsis": "Seorang pembuat peta bernama Arka menemukan peta kuno yang berubah setiap kali dilipat. Setiap jalan yang ia gambar menghilang dari dunia nyata. Ia harus menemukan pusat peta sebelum kampung halamannya ikut lenyap.",
+      "featured": false,
+      "accentIndex": 3,
+      "chapters": [
+        {
+          "number": 1,
+          "title": "Peta dari Pasar Loak",
+          "paragraphs": [
+            "Arka membeli peta itu dari pedagang loak di sudut pasar, di antara tumpukan jam rusak dan cangkir tanpa gagang. Harganya murah, kertasnya kuning, dan tintanya berbau kayu terbakar. Malam itu, ketika ia melipat peta untuk menyimpannya, ia melihat sesuatu yang aneh: jalan yang tadi ia gambar dengan tinta merah sudah berpindah tempat.",
+            "Ia membuka lipatan lagi. Jalan itu kini menuju ke arah yang sama sekali berbeda, dan di ujungnya ada tulisan kecil yang belum pernah ia lihat: 'Kau sudah mulai.' Arka menatap peta itu lama.",
+            "Ia seorang pembuat peta. Ia tahu peta tidak berubah. Tetapi peta ini berubah, dan ia merasa peta ini sedang menunggunya."
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Jalan yang Hilang",
+          "paragraphs": [
+            "Pagi berikutnya, Arka berjalan ke pasar untuk memastikan. Gang tempat ia membeli peta sudah tidak ada. Di tempatnya berdiri dinding bata yang belum selesai dibangun. Ia bertanya kepada penjual roti di sebelahnya. 'Gang? Gang apa? Dinding ini sudah sepuluh tahun di sini.'",
+            "Arka membuka peta dengan tangan gemetar. Di sana, gang itu masih tergambar, tetapi tintanya memudar seperti sedang dihapus oleh sesuatu yang tidak terlihat.",
+            "Ia menatap dinding bata itu, lalu menatap peta, lalu menatap tangannya. Tangan itu menggambar peta. Tangan itu juga yang membeli peta ini. Ia merasa seperti baru saja menandatangani sesuatu yang tidak ia baca."
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Hukum Peta",
+          "paragraphs": [
+            "Arka menyadari polanya: setiap kali ia menambahkan jalan baru ke peta, satu jalan lama di dunia nyata lenyap. Peta itu bukan mencatat dunia. Ia menukarnya. Ia mencoba merobek peta itu, tetapi kertasnya kembali utuh seperti air yang mengalir kembali ke tempatnya.",
+            "Di halaman belakang peta, ia menemukan catatan tangan tua: 'Pusat peta adalah pintu. Siapa pun yang mencapai pusat dapat memilih dunia mana yang dipertahankan.' Arka menutup peta itu.",
+            "Ia memikirkan kampung halamannya, ibunya, jalan menuju rumahnya. Ia tahu ia harus menemukan pusat peta sebelum semuanya hilang."
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Kampung yang Menyusut",
+          "paragraphs": [
+            "Arka pulang ke kampung halamannya dan menemukan jalan menuju rumahnya sudah tidak ada. Rumahnya masih berdiri, tetapi terpisah dari dunia, dikelilingi padang rumput kosong. Ibunya duduk di teras, menatap kosong. 'Aku tidak bisa keluar,' katanya. 'Setiap kali aku melangkah, jalannya hilang.'",
+            "Arka memeluk ibunya dan berjanji akan mengembalikan jalan itu. Ia membuka peta dan mulai mencari pusatnya, meskipun setiap langkah di peta berarti menghapus sesuatu yang lain.",
+            "Ia menggambar satu jalan kecil menuju pusat, dan di kejauhan, ia mendengar suara pohon tumbang. 'Maafkan aku,' bisiknya kepada dunia yang tidak bisa mendengarnya."
+          ]
+        },
+        {
+          "number": 5,
+          "title": "Pusat Peta",
+          "paragraphs": [
+            "Pusat peta ternyata adalah sebuah kota yang tidak pernah ia gambar: kota dengan menara-menara tinggi dan jalan-jalan berkilau, penuh orang yang berjalan tanpa tujuan. Seorang lelaki tua menyambutnya di gerbang. 'Selamat datang, pembuat peta. Aku dulu sepertimu. Aku memilih menyimpan kotaku dan menghapus semua yang lain.'",
+            "Arka melihat ke sekeliling. Kota itu indah, tetapi sunyi. Tidak ada suara burung, tidak ada anak bermain, tidak ada jalan keluar.",
+            "'Kau menyimpan kota, tapi kau kehilangan dunia,' kata Arka. Lelaki tua itu tersenyum. 'Dunia memang berisik. Kota ini tenang. Kau akan menyukainya.'"
+          ]
+        },
+        {
+          "number": 6,
+          "title": "Tawaran Lelaki Tua",
+          "paragraphs": [
+            "Lelaki tua itu membawa Arka ke menara tertinggi di pusat kota. Dari jendelanya, Arka bisa melihat seluruh dunia yang tersisa: kampung-kampung kecil, sungai-sungai pendek, dan di kejauhan, kampung halamannya yang tinggal sepetak. 'Kau bisa tinggal di sini,' kata lelaki tua itu. 'Kota ini tidak akan pernah berubah. Tidak ada yang hilang di sini.'",
+            "Arka menatap peta di tangannya. 'Tidak ada yang hilang,' katanya, 'karena tidak ada yang tersisa untuk hilang.' Ia duduk di lantai menara dan mulai menghapus peta dengan arang, jalan demi jalan.",
+            "Setiap jalan yang ia hapus muncul kembali di dunia nyata, seperti benang yang ditarik keluar dari kain."
+          ]
+        },
+        {
+          "number": 7,
+          "title": "Menghapus Peta",
+          "paragraphs": [
+            "Lelaki tua itu menjerit dan mencoba merebut peta, tetapi tubuhnya mulai memudar. 'Kau akan menghapus kotaku!' 'Kotamu sudah lama hilang,' kata Arka. 'Kau hanya belum mengakuinya.' Ketika jalan terakhir di peta terhapus, kertas itu menjadi kosong dan ringan seperti daun kering. Arka melipatnya dan menyimpannya di saku.",
+            "Ia berjalan keluar dari menara dan menemukan dirinya di gang pasar tempat semuanya dimulai. Gang itu ada lagi, penuh pedagang dan bau rempah. Ia pulang ke kampung halamannya.",
+            "Jalan menuju rumahnya sudah kembali, dan ibunya menunggu di teras. 'Kau lama sekali,' katanya. Arka duduk di sampingnya dan menatap jalan di depan rumah yang kini utuh. 'Aku pergi jauh,' katanya. 'Tapi aku pulang.'"
+          ]
+        },
+        {
+          "number": 8,
+          "title": "Jalan Pulang",
+          "paragraphs": [
+            "Arka tidak pernah membuat peta lagi. Ia menyimpan peta kosong itu di laci meja, sebagai pengingat. Ia mulai mengajar anak-anak di kampungnya membaca peta, tetapi ia selalu berkata, 'Peta hanya gambar. Jangan pernah biarkan gambar menggantikan tempat yang kau cintai.'",
+            "Suatu hari, seorang murid bertanya, 'Guru, kenapa Bapak tidak membuat peta lagi?' Arka tersenyum. 'Karena aku sudah menemukan tempat yang tidak perlu digambar,' katanya.",
+            "'Tempat yang cukup kau ingat.' Ia menatap jendela, ke arah jalan di depan rumahnya yang kini penuh orang lewat, dan merasa cukup."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "df-06",
+      "title": "Mahkota dari Abu",
+      "author": "Aksara Wening",
+      "genre": "Dark Fantasy",
+      "tagline": "Raja yang bangkit dari abu tidak pernah benar-benar hidup.",
+      "synopsis": "Kerajaan Veldan runtuh dalam satu malam. Dari abunya, seorang gadis bernama Mirela menemukan mahkota yang masih hangat dan memakainya. Mahkota itu memberinya kekuasaan, tetapi setiap malam ia harus membakar satu kenangan untuk menyalakan istana yang telah hilang.",
+      "featured": false,
+      "accentIndex": 0,
+      "chapters": [
+        {
+          "number": 1,
+          "title": "Abu yang Masih Hangat",
+          "paragraphs": [
+            "Veldan terbakar selama tujuh hari. Pada hari kedelapan, hujan turun dan memadamkan segalanya, meninggalkan lapangan hitam yang berbau asap dan logam. Mirela berjalan di antara puing-puing tanpa tujuan. Ia kehilangan segalanya dalam semalam: rumah, keluarga, nama. Di tengah alun-alun, ia menemukan mahkota emas yang setengah terkubur abu.",
+            "Mahkota itu masih hangat saat ia angkat. Seolah ada kepala lain yang baru saja melepasnya. Mirela meletakkannya di kepalanya, dan untuk sesaat ia mendengar suara ribuan orang bersorak.",
+            "Ia menoleh ke segala arah, tetapi hanya ada abu dan puing. Suara itu tetap ada, pelan, seperti gema yang tidak mau pergi."
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Istana yang Kembali",
+          "paragraphs": [
+            "Malam itu, Mirela bermimpi tentang istana Veldan. Menara-menaranya menjulang, lampu-lampunya menyala, dan di balairung ada pesta yang tidak pernah berakhir. Ketika ia terbangun, ia tidak lagi berada di lapangan abu. Ia berdiri di depan gerbang istana yang megah, utuh, dan sunyi. Tidak ada penjaga, tidak ada pelayan, hanya lampu-lampu yang menyala tanpa minyak.",
+            "Di dalam, ia menemukan ruang takhta. Takhta itu kosong, dan di sandarannya terukir satu kalimat: 'Setiap nyala meminta satu kenangan.' Mirela menyentuh ukiran itu.",
+            "Dingin. Ia duduk di takhta, dan lampu-lampu di balairung menyala lebih terang, seperti menyambutnya."
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Nyala Pertama",
+          "paragraphs": [
+            "Mirela tidak mengerti arti kalimat itu sampai malam berikutnya. Istana mulai meredup, dan lampu-lampu di lorong padam satu per satu. Sebuah suara berbisik dari mahkota: 'Beri aku sesuatu yang kau ingat.' Mirela memikirkan wajah ayahnya, dan lampu-lampu menyala kembali.",
+            "Pagi berikutnya, ia tidak bisa mengingat suara ayahnya. Ia tahu ia punya ayah, tetapi suaranya telah hilang seperti debu tertiup angin. Ia duduk di tepi tempat tidur, menatap tangannya.",
+            "'Aku akan berhenti,' katanya kepada mahkota. Mahkota itu hangat di kepalanya, seperti kucing yang mendengkur. 'Kalau kau berhenti,' bisiknya, 'istana ini akan padam, dan kau akan kembali ke abu.'"
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Pesta yang Sunyi",
+          "paragraphs": [
+            "Setiap malam, istana mengadakan pesta. Para tamu datang dari kabut: bangsawan-bangsawan Veldan yang telah mati, duduk di meja panjang dengan wajah pucat dan senyum beku. Mereka tidak makan, tidak minum, hanya menatap Mirela dengan hormat yang membuat bulu kuduknya berdiri. 'Ratu kami,' kata mereka serempak.",
+            "Mirela duduk di takhta dan tersenyum. Ia mulai terbiasa. Ia mulai lupa bahwa ia pernah menjadi gadis yang berjalan di lapangan abu.",
+            "Suatu malam, ia menoleh ke cermin di dinding balairung dan melihat pantulannya: seorang perempuan dengan mahkota, mata dingin, dan senyum yang tidak pernah ia buat. Ia mengalihkan pandangan."
+          ]
+        },
+        {
+          "number": 5,
+          "title": "Harga Sebuah Wajah",
+          "paragraphs": [
+            "Suatu pagi, Mirela melihat pantulannya di cermin. Wajahnya masih sama, tetapi matanya telah berubah: lebih tua, lebih dingin, seperti mata orang yang sudah lama memerintah. Ia mencoba mengingat wajah ibunya. Tidak ada. Ia mencoba mengingat rumahnya. Tidak ada. Yang tersisa hanya istana dan pesta yang sunyi.",
+            "Mahkota di kepalanya berdenyut hangat, seperti kucing yang puas. 'Kau ratu yang baik,' bisiknya. 'Kau memberi, dan istana hidup.' Mirela menatap tangannya.",
+            "Tangan itu pernah memegang tangan ibunya. Sekarang ia tidak ingat bagaimana rasanya. Ia menutup mata dan mencoba mengingat, tetapi yang muncul hanya lampu-lampu istana."
+          ]
+        },
+        {
+          "number": 6,
+          "title": "Tamu yang Masih Hidup",
+          "paragraphs": [
+            "Suatu malam, seorang pemuda masuk ke balairung. Ia tidak berasal dari kabut. Bajunya kotor, matanya merah, dan ia membawa sebilah pedang. 'Aku datang untuk mengakhiri ini,' katanya. 'Adikku hilang di Veldan. Aku tahu kau menyimpannya di sini.'",
+            "Mirela menatapnya lama. Ada sesuatu dalam wajah pemuda itu yang terasa akrab, seperti kenangan yang hampir kembali. 'Siapa namamu?' tanyanya. 'Rian,' jawab pemuda itu.",
+            "'Kakakmu.' Mirela turun dari takhta dengan kaki gemetar. Rian. Nama itu membuka pintu di kepalanya, dan untuk sesaat ia melihat rumah kecil di tepi sawah, dua anak berlarian, seorang perempuan memanggil mereka makan."
+          ]
+        },
+        {
+          "number": 7,
+          "title": "Kenangan yang Tersisa",
+          "paragraphs": [
+            "Mahkota di kepalanya panas, memaksa. 'Beri aku kenangan itu,' bisiknya. 'Maka istana akan bertahan selamanya.' Mirela mengangkat mahkota dari kepalanya. 'Tidak,' katanya. 'Aku sudah memberi terlalu banyak.'",
+            "Istana meredup, lalu runtuh menjadi abu yang dingin. Para tamu kabut menghilang tanpa suara, dan Mirela berdiri di lapangan hitam bersama Rian.",
+            "Ia tidak ingat banyak hal. Ia tidak ingat wajah ayahnya, atau suara ibunya, atau nama desanya. Tetapi ia ingat nama kakaknya, dan itu cukup untuk memulai lagi."
+          ]
+        },
+        {
+          "number": 8,
+          "title": "Abu yang Dingin",
+          "paragraphs": [
+            "Mereka berjalan keluar dari Veldan saat matahari terbit. Di belakang mereka, mahkota itu terkubur dalam abu, menunggu tangan berikutnya yang cukup lapar untuk memakainya. Rian menggandeng tangan Mirela. 'Kita akan membangun rumah baru,' katanya. Mirela mengangguk. 'Aku tidak ingat bagaimana rasanya punya rumah,' katanya. 'Tapi aku ingin belajar lagi.'",
+            "Bertahun-tahun kemudian, Mirela tinggal di desa kecil bersama Rian dan keluarganya. Ia tidak pernah menjadi ratu lagi.",
+            "Ia menjadi guru membaca untuk anak-anak desa, dan setiap malam ia menulis di buku hariannya hal-hal yang ia ingat: nama kakaknya, rasa hujan, bau tanah, suara tawa anak-anak. Ia tidak ingin lupa lagi."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "df-07",
+      "title": "Penjaga Gerbang Bulan",
+      "author": "Nara Sastrawijaya",
+      "genre": "Dark Fantasy",
+      "tagline": "Gerbang itu hanya terbuka bagi yang berani kehilangan arah.",
+      "synopsis": "Setiap malam bulan purnama, sebuah gerbang muncul di tebing utara dan memanggil satu orang untuk melewatinya. Ketika adiknya terpilih, seorang pemuda bernama Sena memutuskan untuk menggantikannya, tanpa tahu apa yang menunggu di sisi lain.",
+      "featured": false,
+      "accentIndex": 4,
+      "chapters": [
+        {
+          "number": 1,
+          "title": "Gerbang di Tebing",
+          "paragraphs": [
+            "Orang-orang di desa Lembah Bulan tidak pernah menyebut gerbang itu dengan nama. Mereka hanya berkata, 'Jangan ke tebing saat purnama.' Gerbang itu terbuat dari cahaya bulan yang membeku, berdiri di antara dua batu besar tanpa penyangga. Setiap purnama, ia terbuka selama satu jam.",
+            "Malam itu, nama adik Sena, Nia, muncul di permukaan gerbang seperti tulisan di embun. Gadis itu menangis, tetapi tidak melawan. Ia sudah tahu apa artinya.",
+            "Sena berdiri di ambang pintu rumah, menatap adiknya yang sedang mengemas barang-barang kecil. 'Aku akan pergi,' kata Nia. 'Jangan ikuti aku.'"
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Menggantikan",
+          "paragraphs": [
+            "Sena menunggu sampai tengah malam, lalu berlari ke tebing. Gerbang sudah terbuka, dan Nia berdiri di ambangnya, siap melangkah. 'Jangan,' kata Sena. Ia menarik tangan adiknya dan mendorongnya ke belakang. 'Aku yang pergi.'",
+            "Gerbang itu tidak menolak. Cahayanya menyapu tubuh Sena seperti air, dan untuk sesaat ia merasakan dingin yang menusuk sampai ke tulang.",
+            "Nia menjerit memanggil namanya, tetapi suaranya sudah jauh, seperti suara dari balik dinding. Sena menoleh sekali, melihat adiknya berlutut di rumput, lalu melangkah ke dalam cahaya."
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Sisi Lain",
+          "paragraphs": [
+            "Di sisi lain gerbang, Sena berdiri di padang rumput perak yang tidak berujung. Langitnya gelap, tetapi tidak ada bintang. Hanya bulan yang menggantung rendah, besar, dan sunyi. Seorang perempuan berjubah putih menunggunya. 'Kau bukan yang dipilih,' katanya. 'Tetapi gerbang menerima pengganti. Itu jarang terjadi.'",
+            "'Apa yang harus aku lakukan?' tanya Sena. Perempuan itu menunjuk ke arah cakrawala. 'Jaga gerbang. Jangan biarkan apa pun lewat.' Sena menatap tangannya.",
+            "Tangan itu masih terasa hangat dari tangan adiknya. 'Berapa lama?' tanyanya. Perempuan itu tersenyum tipis. 'Sampai ada yang menggantikanmu.'"
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Penjaga Pertama",
+          "paragraphs": [
+            "Sena menghabiskan hari-hari pertamanya belajar tentang gerbang. Ia tidak perlu makan atau tidur di sisi ini. Waktu berjalan aneh, kadang cepat, kadang berhenti. Setiap malam, sesuatu mencoba masuk dari sisi gelap: bayangan-bayangan panjang yang merayap di rumput perak. Sena harus mendorong mereka kembali dengan tangannya.",
+            "Perempuan berjubah putih itu hanya muncul sekali seminggu, membawa air dan cerita tentang dunia yang Sena tinggalkan. 'Adikmu baik-baik saja,' katanya suatu hari.",
+            "'Ia menikah. Ia punya anak.' Sena mengangguk. Ia ingin bertanya lebih banyak, tetapi ia tahu ia tidak boleh. Ia hanya bisa menjaga gerbang dan menunggu."
+          ]
+        },
+        {
+          "number": 5,
+          "title": "Bayangan yang Berbicara",
+          "paragraphs": [
+            "Suatu malam, salah satu bayangan berhenti di depan Sena dan berbicara dengan suara manusia. 'Aku dulu penjaga sepertimu,' katanya. 'Aku lelah. Aku ingin pulang.' Sena menurunkan tangannya. 'Kalau kau lewat, apa yang terjadi?' Bayangan itu tertawa. 'Aku akan pulang. Dan kau akan menggantikanku di sini, selamanya.'",
+            "Sena mundur selangkah. Ia melihat wajah bayangan itu: lelah, tua, dan penuh kerinduan. Ia hampir merasa kasihan. 'Aku tidak akan membiarkanmu lewat,' katanya.",
+            "Bayangan itu mengangguk. 'Aku tahu. Aku juga dulu bilang begitu.' Ia mundur ke kegelapan, dan Sena berdiri di sana lama sekali, menatap tempat bayangan itu menghilang."
+          ]
+        },
+        {
+          "number": 6,
+          "title": "Surat dari Rumah",
+          "paragraphs": [
+            "Perempuan berjubah putih membawa sesuatu yang tidak biasa: selembar kertas terlipat. 'Adikmu menitipkan ini,' katanya. Sena membuka surat itu. Tulisan Nia berantakan karena tergesa-gesa. 'Kak, aku sudah menikah. Aku punya anak. Namanya Sena. Aku ceritakan padanya tentang kau setiap malam.'",
+            "Sena membaca surat itu berulang kali sampai kertasnya lusuh. Untuk pertama kalinya sejak melewati gerbang, ia menangis. Ia menatap bulan yang menggantung rendah.",
+            "'Sena,' katanya pelan, mencoba nama itu di lidahnya. 'Anak yang baik.' Ia melipat surat itu dan menyimpannya di sakunya, dekat jantungnya."
+          ]
+        },
+        {
+          "number": 7,
+          "title": "Pilihan Penjaga",
+          "paragraphs": [
+            "Bayangan itu kembali setiap malam, semakin lemah, semakin memohon. Sena tahu ia tidak bisa menahan selamanya. Ia duduk di rumput perak dan berbicara dengan bayangan itu. 'Aku tidak akan membiarkanmu lewat,' katanya. 'Tetapi aku bisa mendengarkanmu. Ceritakan tentang dunia yang kau tinggalkan.'",
+            "Malam demi malam, Sena mendengarkan. Bayangan itu bercerita tentang laut, tentang hujan, tentang anak-anaknya. Perlahan, ia mulai memudar, bukan karena lewat, tetapi karena selesai.",
+            "Pada malam terakhir, bayangan itu tersenyum. 'Terima kasih,' katanya. 'Aku sudah lama tidak didengarkan.' Lalu ia menghilang, dan rumput perak di tempatnya tumbuh lebih hijau."
+          ]
+        },
+        {
+          "number": 8,
+          "title": "Gerbang yang Tenang",
+          "paragraphs": [
+            "Bertahun-tahun kemudian, seorang gadis muncul di sisi lain gerbang. Ia ketakutan, tetapi matanya tajam. 'Aku dipilih,' katanya. 'Aku datang untuk menjaga.' Sena tersenyum dan menyerahkan tugasnya. 'Jangan biarkan apa pun lewat,' katanya. 'Tetapi jangan lupa mendengarkan.'",
+            "Ia melangkah melewati gerbang dan merasakan angin dunia nyata di wajahnya. Di kejauhan, di desa Lembah Bulan, seorang perempuan tua sedang duduk di teras bersama cucunya, menceritakan tentang kakaknya yang menjaga gerbang bulan.",
+            "Sena berjalan pelan menuju desa itu, dan untuk pertama kalinya setelah sekian lama, ia merasa seperti pulang."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "df-08",
+      "title": "Tukang Kunci Bayangan",
+      "author": "Rendra Mahesa",
+      "genre": "Dark Fantasy",
+      "tagline": "Setiap pintu punya kunci. Setiap kunci punya harga.",
+      "synopsis": "Di kota pelabuhan Varn, seorang tukang kunci bernama Toma bisa membuka pintu apa pun, termasuk pintu yang tidak terlihat. Suatu hari, seorang pelanggan misterius memintanya membuka pintu yang tidak boleh dibuka, dan Toma menemukan bahwa bayangannya sendiri adalah kuncinya.",
+      "featured": false,
+      "accentIndex": 3,
+      "chapters": [
+        {
+          "number": 1,
+          "title": "Bengkel di Gang Sempit",
+          "paragraphs": [
+            "Bengkel Toma terletak di gang yang bahkan tidak punya nama. Ia membuat kunci untuk rumah, peti, dan kadang untuk hal-hal yang tidak disebutkan pelanggannya. Ia mewarisi keahlian ini dari ayahnya, yang mewarisinya dari kakeknya. Keluarga Toma percaya bahwa setiap pintu, bahkan yang tidak terlihat, memiliki kunci.",
+            "Suatu malam, seorang perempuan berjubah hitam masuk ke bengkelnya. Wajahnya tertutup cadar, dan suaranya seperti bisikan. 'Aku butuh kunci untuk pintu yang tidak ada.' Toma tertawa.",
+            "'Semua pintu ada, Nyonya. Kalau tidak ada, tidak perlu dikunci.' Perempuan itu meletakkan sekantong koin di meja. Jumlahnya cukup untuk membuat Toma berhenti tertawa."
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Pintu yang Tidak Ada",
+          "paragraphs": [
+            "'Pintu itu ada di bawah kota,' katanya. 'Di ujung lorong yang tidak pernah selesai dibangun. Aku butuh kau membukanya.' Toma menatap koin itu, lalu menatap perempuan itu. 'Aku tukang kunci, bukan penjelajah.' Perempuan itu tersenyum di balik cadar. 'Kau satu-satunya yang bisa.'",
+            "Toma menimbang koin di tangannya. Ia memikirkan bengkelnya yang bocor, utang-utangnya, dan musim dingin yang akan datang.",
+            "'Baik,' katanya. 'Tapi aku ingin tahu apa yang ada di balik pintu itu.' Perempuan itu mengangkat bahu. 'Kau akan melihatnya sendiri.'"
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Lorong Bawah Kota",
+          "paragraphs": [
+            "Malam berikutnya, Toma turun ke saluran air tua di bawah Varn. Lorong-lorongnya gelap dan berbau lumut, dan dindingnya dipenuhi ukiran-ukiran aneh. Ia berjalan selama berjam-jam, tetapi lorong itu tidak pernah berakhir. Setiap kali ia menoleh, pintu masuk yang tadi ia lewati sudah tidak terlihat.",
+            "Di ujung lorong, ia menemukan pintu besi tanpa gagang, tanpa lubang kunci, tanpa engsel. Di permukaannya terukir satu kata: 'Toma'.",
+            "Ia menyentuh pintu itu dan merasakan sesuatu yang aneh: bayangannya bergerak lebih lambat dari dirinya, seperti tertinggal di dinding."
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Kunci dari Bayangan",
+          "paragraphs": [
+            "Perempuan berjubah hitam muncul di belakangnya. 'Kuncinya adalah bayanganmu,' katanya. 'Keluarga Toma selalu menjadi kunci. Itulah sebabnya kalian ada.' 'Ayahku tidak pernah bilang begitu,' kata Toma. 'Ayahmu tidak berani. Ia menolak membuka pintu ini, dan bayangannya menghilang. Kau lihat dinding itu? Itu dia.'",
+            "Toma menatap dinding di sebelahnya. Ada bayangan manusia yang terpaku di sana, membeku dalam posisi berlari. Wajahnya mirip ayahnya. Ia mundur, tetapi bayangannya tetap di tempat, menempel di pintu besi seperti kunci yang pas di lubangnya.",
+            "'Kalau aku membuka pintu ini, apa yang terjadi?' tanya Toma. Perempuan itu mengangkat bahu. 'Kota ini akan melihat apa yang selama ini disembunyikan di bawahnya.'"
+          ]
+        },
+        {
+          "number": 5,
+          "title": "Apa yang Ada di Balik",
+          "paragraphs": [
+            "Toma meletakkan tangannya di pintu. Bayangannya mulai bergerak, merayap ke arah lubang kunci yang tidak terlihat. Ia menarik tangannya kembali. 'Aku tidak akan membukanya,' katanya. 'Kalau ayahku menolak, pasti ada alasannya.' Perempuan itu tertawa pelan. 'Ayahmu menolak karena takut. Kau juga takut. Itulah yang membuat kalian berguna.'",
+            "Toma berbalik dan berjalan menjauh dari pintu. Tetapi bayangannya tidak mengikutinya. Ia tetap menempel di pintu, menunggu. Di lorong, Toma menemukan cermin kecil yang tergantung di dinding.",
+            "Ia melihat pantulannya: wajahnya sendiri, tetapi tanpa bayangan. 'Kau bisa pergi,' kata perempuan itu dari kejauhan. 'Tetapi kau akan hidup tanpa bayangan. Orang-orang akan lupa kau pernah ada.'"
+          ]
+        },
+        {
+          "number": 6,
+          "title": "Harga Sebuah Pintu",
+          "paragraphs": [
+            "Toma menatap cermin itu lama. Lalu ia tersenyum. 'Kalau begitu aku akan membuat bayangan baru.' Ia berjalan kembali ke bengkelnya dan mulai bekerja. Ia menempa kunci-kunci baru, bukan untuk pintu, tetapi untuk orang-orang yang kehilangan bayangannya.",
+            "Perempuan berjubah hitam tidak pernah kembali. Pintu di bawah kota tetap tertutup, dan bayangan ayahnya tetap menempel di sana, menunggu seseorang yang cukup berani untuk membukanya.",
+            "Toma tidak pernah membukanya. Tetapi setiap malam, ia duduk di bengkel dan berbicara kepada bayangan itu, seolah ayahnya masih ada. Dan untuk pertama kalinya, ia merasa tidak sendirian."
+          ]
+        },
+        {
+          "number": 7,
+          "title": "Bayangan yang Memilih",
+          "paragraphs": [
+            "Suatu malam, seorang lelaki tua datang ke bengkel Toma. Wajahnya pucat, dan ia tidak punya bayangan. 'Aku dengar kau bisa membuat bayangan,' katanya. Toma mengangguk. 'Aku bisa membuat kunci. Bayangan tidak.' Lelaki itu menunduk. 'Aku kehilangan bayanganku karena membuka pintu yang salah. Sekarang aku tidak bisa dilihat orang.'",
+            "Toma menatapnya lama. 'Aku tidak bisa mengembalikan bayanganmu,' katanya. 'Tetapi aku bisa membuatkan kunci untuk pintu yang kau buka.",
+            "Mungkin kau bisa menutupnya kembali.' Lelaki itu mengangkat kepala. 'Kau mau membantuku?' Toma mengambil palu dan besi. 'Aku tukang kunci,' katanya. 'Ini pekerjaanku.'"
+          ]
+        },
+        {
+          "number": 8,
+          "title": "Kunci Baru",
+          "paragraphs": [
+            "Mereka turun ke lorong bawah kota bersama-sama. Lelaki tua itu menunjukkan pintu yang pernah ia buka. Toma membuat kunci baru untuk pintu itu, dan ketika kunci itu diputar, pintu itu tertutup dengan bunyi pelan. Lelaki tua itu menatap tangannya. Bayangannya mulai muncul kembali, pelan-pelan, seperti tinta yang meresap ke kertas.",
+            "Sejak hari itu, Toma menjadi tukang kunci untuk hal-hal yang tidak terlihat. Orang-orang datang kepadanya dengan cerita-cerita aneh: pintu yang tidak bisa ditutup, kunci yang hilang, bayangan yang pergi.",
+            "Toma mendengarkan semuanya, lalu mulai bekerja. Ia tidak pernah membuka pintu di bawah kota. Tetapi ia membantu orang lain menutup pintu-pintu mereka."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "df-09",
+      "title": "Anak Kabut Utara",
+      "author": "Sekar Ayuningtyas",
+      "genre": "Dark Fantasy",
+      "tagline": "Kabut tidak pernah kehilangan anaknya.",
+      "synopsis": "Seorang anak ditemukan di tepi rawa utara, tidak ingat siapa dirinya. Ia dibesarkan oleh sebuah keluarga nelayan, tetapi setiap malam kabut datang menjemputnya. Ketika ia beranjak dewasa, ia harus memilih antara dunia manusia atau dunia yang melahirkannya.",
+      "featured": false,
+      "accentIndex": 1,
+      "chapters": [
+        {
+          "number": 1,
+          "title": "Anak yang Ditemukan",
+          "paragraphs": [
+            "Nelayan tua bernama Karto menemukan anak itu di tepi rawa, terbungkus kabut tebal yang tidak mau pergi. Anak itu tidak menangis, hanya menatap Karto dengan mata abu-abu. Karto membawanya pulang dan menamainya Kabut, karena tidak ada nama lain yang cocok. Istrinya menerima anak itu dengan tangan terbuka, meskipun tetangga berbisik bahwa anak dari rawa membawa sial.",
+            "Kabut tumbuh menjadi anak yang pendiam. Ia tidak suka bermain di siang hari, tetapi malam hari ia duduk di jendela, menatap kabut yang selalu datang tepat saat matahari terbenam.",
+            "Karto sering menatapnya dari dapur dan merasa ada sesuatu yang tidak selesai, seperti kalimat yang terputus di tengah."
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Teman dari Kabut",
+          "paragraphs": [
+            "Suatu malam, Kabut melihat sosok kecil berdiri di luar jendela. Sosok itu tidak punya wajah, hanya kabut yang berbentuk anak-anak. 'Kau sudah lama tidak pulang,' kata sosok itu. 'Ibu menunggumu.' Kabut tidak takut. Ia merasa hangat, seperti mendengar suara yang sudah lama hilang. 'Siapa ibuku?' tanyanya. Sosok itu menunjuk ke arah rawa. 'Ia yang membuatmu.'",
+            "Sejak malam itu, Kabut sering bermimpi tentang rawa. Dalam mimpinya, ia berjalan di atas air, dan kabut membentuk jembatan di bawah kakinya. Karto mulai khawatir.",
+            "Ia melihat Kabut semakin sering duduk di jendela, berbicara dengan sesuatu yang tidak terlihat. 'Jangan pergi ke rawa,' kata Karto suatu pagi. 'Aku sudah kehilangan banyak hal di sana.' Kabut menatapnya dengan mata abu-abu. 'Aku harus tahu siapa aku.'"
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Rawa yang Memanggil",
+          "paragraphs": [
+            "Kabut pergi ke rawa saat senja. Kabut tebal menyambutnya seperti pelukan, dan untuk pertama kalinya ia merasa tidak kedinginan. Di tengah rawa, ia melihat sosok perempuan tinggi yang terbuat dari kabut. 'Anakku,' katanya. 'Kau sudah kembali.'",
+            "'Kenapa kau meninggalkanku?' tanya Kabut. Perempuan itu menunduk. 'Aku tidak meninggalkanmu. Aku menitipkanmu pada manusia, karena kau tidak bisa hidup di sini selamanya.' Kabut menatap tangannya.",
+            "Tangan itu pernah memegang tangan Karto. Tangan itu juga pernah memegang tangan istri Karto. 'Aku tidak merasa seperti anak kabut,' katanya. 'Aku merasa seperti anak manusia.'"
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Ibu Kabut",
+          "paragraphs": [
+            "Perempuan kabut menjelaskan: anak-anak kabut dilahirkan dari kabut, tetapi harus dibesarkan oleh manusia agar bisa memilih. Pada usia dewasa, mereka harus kembali ke rawa untuk memilih. 'Kalau kau memilih dunia manusia, kau akan kehilangan kabut selamanya. Kalau kau memilih kabut, kau akan melupakan manusia.'",
+            "Kabut menatap tangannya. Ia ingat tangan Karto yang mengangkatnya dari rawa, tangan istri Karto yang menyuapinya, tangan anak-anak desa yang pernah menertawakannya.",
+            "'Aku tidak bisa memilih sekarang,' katanya. Perempuan kabut mengangguk. 'Aku akan menunggu. Aku sudah menunggu bertahun-tahun. Aku bisa menunggu sedikit lebih lama.'"
+          ]
+        },
+        {
+          "number": 5,
+          "title": "Dua Dunia",
+          "paragraphs": [
+            "Kabut pulang ke desa untuk berpikir. Karto menunggunya di teras, wajahnya cemas. 'Kau sudah ke rawa, ya?' Kabut mengangguk. 'Aku harus memilih.' Karto terdiam lama, lalu berkata, 'Aku tidak akan menahanmu. Tetapi ingat, pintu rumah ini selalu terbuka.'",
+            "Malam itu, Kabut duduk di jendela seperti biasa. Kabut di luar tidak lagi memanggil. Ia hanya menunggu, sabar, seperti ibu yang menunggu anaknya pulang.",
+            "Kabut menatapnya lama, lalu menutup jendela. Ia mengambil buku tulis dan mulai menulis: 'Namaku Kabut. Aku tidak tahu siapa aku. Tetapi aku tahu siapa yang mencintaiku.'"
+          ]
+        },
+        {
+          "number": 6,
+          "title": "Kembali ke Desa",
+          "paragraphs": [
+            "Kabut kembali ke rawa pada purnama berikutnya. Perempuan kabut menunggu di tengah, tangannya terulur. 'Aku memilih manusia,' kata Kabut. 'Mereka yang mengajariku makan, berbicara, dan mencintai. Aku tidak bisa melupakan mereka.'",
+            "Perempuan kabut tersenyum, dan untuk sesaat wajahnya terlihat seperti wajah manusia.",
+            "'Kalau begitu, kau harus membawa sebagian dari kami.' Ia meniupkan kabut ke dada Kabut, dan sejak hari itu, Kabut bisa melihat hal-hal yang tidak terlihat: roh di sudut rumah, bayangan di balik pintu, dan kabut yang selalu mengikuti langkahnya."
+          ]
+        },
+        {
+          "number": 7,
+          "title": "Pilihan Kabut",
+          "paragraphs": [
+            "Kabut tumbuh menjadi orang dewasa yang dihormati di desa. Orang-orang memanggilnya 'Penjaga Rawa', dan mereka datang kepadanya ketika ada hal-hal aneh di malam hari. Ia membantu mereka menemukan barang yang hilang, menenangkan anak yang menangis tanpa sebab, dan mendengarkan cerita-cerita yang tidak berani mereka ceritakan kepada orang lain.",
+            "Setiap senja, Kabut duduk di jendela dan menatap kabut yang datang. Ia tidak lagi merasa terbelah. Ia adalah anak dari dua dunia, dan itu membuatnya utuh.",
+            "Karto, yang sudah tua, duduk di sampingnya. 'Kau anak yang baik,' katanya. Kabut tersenyum. 'Aku anak yang beruntung,' katanya. 'Aku punya dua ibu.'"
+          ]
+        },
+        {
+          "number": 8,
+          "title": "Anak Dua Dunia",
+          "paragraphs": [
+            "Bertahun-tahun kemudian, Kabut menemukan seorang anak lain di tepi rawa, terbungkus kabut tebal yang tidak mau pergi. Anak itu menatapnya dengan mata abu-abu. Kabut mengangkatnya dan membawanya pulang. 'Namamu Kabut,' katanya. 'Dan kau akan tumbuh menjadi orang yang baik.'",
+            "Anak itu tidak menangis. Ia hanya menatap Kabut dengan mata yang tenang, seperti mengenali seseorang yang sudah lama ditunggu.",
+            "Kabut menatap rawa di kejauhan, dan untuk sesaat, ia melihat perempuan kabut berdiri di antara pepohonan, tersenyum. Kabut mengangguk pelan, lalu membawa anak itu masuk ke rumah."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "df-10",
+      "title": "Buku Sihir Terakhir",
+      "author": "Bagas Prasetyo",
+      "genre": "Dark Fantasy",
+      "tagline": "Kata terakhir dalam buku itu belum pernah dibaca siapa pun.",
+      "synopsis": "Di perpustakaan terlarang kota Alder, seorang murid bernama Vina menemukan buku sihir yang halaman terakhirnya kosong. Setiap kali ia membaca satu halaman, satu bagian dunia menghilang. Ia harus menemukan cara menutup buku itu sebelum semuanya lenyap.",
+      "featured": false,
+      "accentIndex": 2,
+      "chapters": [
+        {
+          "number": 1,
+          "title": "Perpustakaan Terlarang",
+          "paragraphs": [
+            "Perpustakaan Alder berdiri di tengah kota seperti katedral yang lupa cara berdoa. Pintunya selalu terkunci, dan hanya murid-murid terpilih yang diizinkan masuk. Vina adalah murid terbaik angkatannya. Ia hafal semua judul di rak pertama, tetapi ada satu rak yang tidak pernah boleh disentuh: rak hitam di sudut barat.",
+            "Suatu malam, ketika penjaga perpustakaan tertidur, Vina menyelinap ke rak hitam. Di sana, hanya ada satu buku: bersampul kulit, tanpa judul, dan halaman terakhirnya kosong.",
+            "Vina membuka buku itu dan membaca kalimat pertama: 'Di awal, ada kata. Dan kata itu adalah segalanya.'"
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Halaman Pertama",
+          "paragraphs": [
+            "Ketika ia selesai membaca, ia mendengar suara sesuatu yang retak di kejauhan, seperti kaca yang pecah pelan. Ia mengabaikannya. Pagi berikutnya, menara jam di alun-alun kota sudah tidak ada. Orang-orang berjalan melewatinya tanpa bertanya. Hanya Vina yang ingat menara itu pernah berdiri di sana.",
+            "Vina membaca halaman kedua, dan kali ini yang hilang adalah jembatan batu di atas sungai. Halaman ketiga: kebun bunga di belakang sekolah.",
+            "Setiap halaman yang ia baca menghapus sesuatu dari dunia, dan tidak ada yang menyadarinya kecuali Vina. Ia mulai ketakutan. Ia mencoba menutup buku itu, tetapi halaman-halamannya terus terbuka sendiri, seperti mulut yang ingin berbicara."
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Yang Hilang",
+          "paragraphs": [
+            "Seorang lelaki tua muncul di kamarnya malam itu. Ia mengenakan jubah perpustakaan dan membawa lentera. 'Kau sudah membacanya,' katanya. 'Aku sudah menduga.' 'Siapa kau?' tanya Vina. Lelaki itu duduk di kursi. 'Aku penjaga buku ini. Sudah tiga ratus tahun. Setiap generasi, ada satu murid yang menemukannya.'",
+            "'Bagaimana cara menghentikannya?' Lelaki itu menatapnya sedih. 'Kau harus membaca halaman terakhir. Tetapi tidak ada yang tahu apa yang tertulis di sana.' Vina membuka halaman terakhir.",
+            "Kosong. Tidak ada tinta, tidak ada tulisan, hanya kertas kuning yang berbau tua. Ia mencoba menulis di sana, tetapi tintanya menghilang begitu menyentuh kertas."
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Penjaga Buku",
+          "paragraphs": [
+            "'Halaman itu menunggu penulisnya,' kata penjaga buku. 'Buku ini tidak lengkap. Seseorang harus menulis akhirnya.' Vina menatap halaman kosong itu lama. 'Kalau aku menulis di sana, apa yang terjadi?' Penjaga buku menggeleng. 'Aku tidak tahu. Tidak ada yang pernah berani.'",
+            "Hari-hari berikutnya, Vina melihat dunia semakin kosong. Pasar hilang, sekolah hilang, bahkan wajah teman-temannya mulai pudar dari ingatannya. Ia mencoba memberi tahu orang lain, tetapi mereka tidak mengerti.",
+            "'Menara jam? Menara apa?' kata guru mereka. Vina duduk di kamarnya, memegang buku itu. Ia tahu ia harus menulis sesuatu di halaman terakhir, sebelum semuanya hilang."
+          ]
+        },
+        {
+          "number": 5,
+          "title": "Halaman yang Kosong",
+          "paragraphs": [
+            "Vina mengambil pena dan menulis satu kalimat di halaman terakhir: 'Dan kata itu berhenti.' Buku itu bergetar, lalu menutup sendiri. Untuk pertama kalinya, halaman-halamannya tidak terbuka lagi. Di luar jendela, dunia mulai kembali. Menara jam muncul di alun-alun, jembatan batu terbentang di atas sungai, kebun bunga mekar di belakang sekolah. Tidak ada yang ingat pernah hilang.",
+            "Penjaga buku tua menyerahkan lenternya kepada Vina. 'Sekarang giliranmu,' katanya. 'Jaga buku ini.",
+            "Jangan biarkan murid berikutnya membacanya terlalu jauh.' Vina menyimpan buku itu di rak hitam, di antara buku-buku lain yang tidak boleh disentuh. Setiap malam, ia berpatroli di perpustakaan dengan lentera di tangan."
+          ]
+        },
+        {
+          "number": 6,
+          "title": "Dunia yang Menyusut",
+          "paragraphs": [
+            "Suatu malam, ia melihat seorang murid muda menyelinap ke rak hitam. Vina tersenyum dan mendekat. 'Kau ingin tahu isi buku itu?' katanya. 'Duduklah. Aku akan bercerita.' Murid itu menatapnya dengan mata lebar. 'Kau penjaga perpustakaan?' Vina mengangguk. 'Aku penjaga buku. Dan aku akan memberitahumu sesuatu yang tidak akan dikatakan guru-gurumu.'",
+            "Vina duduk di samping murid itu dan bercerita tentang buku yang bisa menghapus dunia, tentang halaman kosong yang menunggu penulisnya, tentang harga sebuah kata.",
+            "Murid itu mendengarkan dengan penuh perhatian. 'Jadi aku tidak boleh membacanya?' tanya murid itu. Vina menggeleng. 'Kau boleh membaca. Tapi kau harus tahu apa yang kau baca.'"
+          ]
+        },
+        {
+          "number": 7,
+          "title": "Kata Terakhir",
+          "paragraphs": [
+            "Bertahun-tahun kemudian, Vina menjadi penjaga perpustakaan yang dihormati. Ia mengubah rak hitam menjadi rak pelajaran: buku-buku tentang kata-kata, tentang cerita, tentang bagaimana kata-kata bisa membangun dan menghancurkan. Murid-murid datang kepadanya untuk belajar menulis, bukan untuk membaca buku terlarang.",
+            "Suatu malam, ia membuka buku itu lagi. Halaman terakhirnya masih bertuliskan kalimatnya: 'Dan kata itu berhenti.' Di bawahnya, ada tulisan baru yang belum pernah ada: 'Terima kasih sudah menulis akhirnya.",
+            "Sekarang buku ini bisa dibaca dengan aman.' Vina tersenyum dan menutup buku itu. Ia meletakkannya di rak paling depan, di tempat yang bisa dilihat semua orang."
+          ]
+        },
+        {
+          "number": 8,
+          "title": "Penjaga Baru",
+          "paragraphs": [
+            "Vina menua dan pensiun. Ia menyerahkan lenternya kepada murid terbaiknya, seorang gadis yang suka menulis cerita. 'Jaga buku ini,' katanya. 'Dan jangan lupa: kata-kata itu kuat. Gunakan dengan hati-hati.' Gadis itu mengangguk dan menerima lentera itu dengan kedua tangan.",
+            "Malam itu, Vina duduk di beranda perpustakaan, menatap kota yang masih utuh: menara jam, jembatan batu, kebun bunga. Semuanya ada, karena seseorang pernah berani menulis satu kalimat.",
+            "Vina tersenyum dan menutup matanya. Ia merasa cukup. Ia telah menjaga kata-kata, dan kata-kata itu telah menjaga dunia."
+          ]
+        }
+      ]
+    }
+  ]
+}

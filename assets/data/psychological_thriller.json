@@ -1,0 +1,845 @@
+{
+  "genre": "Psychological Thriller",
+  "stories": [
+    {
+      "id": "pt-01",
+      "title": "Kamar 404 Tidak Ada",
+      "author": "Aksara Wening",
+      "genre": "Psychological Thriller",
+      "tagline": "Kau yakin kau ingat kamar itu?",
+      "synopsis": "Seorang psikiater menerima pasien yang mengaku tinggal di kamar 404 sebuah hotel, padahal hotel itu hanya punya tiga lantai. Semakin dalam ia menggali, semakin ia ragu apakah pasiennya yang sakit, atau dirinya sendiri.",
+      "featured": true,
+      "accentIndex": 2,
+      "chapters": [
+        {
+          "number": 1,
+          "title": "Pasien Pertama",
+          "paragraphs": [
+            "Dr. Arman sudah sepuluh tahun membuka praktik di lantai dua sebuah gedung tua di pusat kota. Suatu sore, seorang perempuan masuk tanpa janji temu. Namanya Laras. Ia duduk di kursi di depan meja Arman, meletakkan tasnya di pangkuan, dan berkata dengan suara tenang, 'Dokter, saya tinggal di kamar 404.'",
+            "Arman mencatat. 'Hotel apa?' Laras menyebut nama hotel yang ia kenal: Hotel Cendana, bangunan tua di dekat stasiun. 'Hotel itu hanya punya tiga lantai,' kata Arman. Laras tersenyum tipis.",
+            "'Saya tahu. Tapi kamar saya ada di lantai empat.' Arman meletakkan penanya. Ia sudah mendengar banyak hal aneh, tetapi ini pertama kalinya seseorang mengaku tinggal di lantai yang tidak ada."
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Lantai yang Hilang",
+          "paragraphs": [
+            "Laras bercerita: setiap malam, ia naik lift ke lantai empat. Di sana ada lorong panjang, lampu kuning, dan kamar 404 dengan pintu kayu berukir. Ia tidur di sana, bangun di sana, dan pagi harinya ia selalu terbangun di kamar 304, lantai tiga. 'Saya tidak ingat bagaimana saya turun,' katanya. 'Saya hanya bangun di kamar 304.'",
+            "Arman mendengarkan dengan sabar. Ia menulis diagnosis awal: gangguan persepsi, kemungkinan disosiasi. 'Apakah Anda pernah mencoba tidak naik ke lantai empat?' tanyanya.",
+            "Laras menggeleng. 'Saya tidak bisa. Lift itu selalu berhenti di lantai empat, walaupun saya menekan tombol tiga.' Arman menatapnya lama. 'Baik,' katanya. 'Mari kita selidiki bersama.'"
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Mengunjungi Hotel",
+          "paragraphs": [
+            "Arman memutuskan mengunjungi Hotel Cendana. Bangunannya tua, dengan lift besi berjeruji dan lobi yang berbau kayu dan tembakau. 'Kamar 404? Tidak ada, Dok. Hotel ini hanya tiga lantai,' kata resepsionis, seorang lelaki tua dengan kacamata tebal. Arman naik lift. Panel tombolnya: 1, 2, 3. Tidak ada tombol 4.",
+            "Tetapi ketika lift itu naik, ia berhenti di antara lantai tiga dan atap. Pintunya terbuka, dan di depan Arman terbentang lorong panjang dengan lampu kuning redup.",
+            "Udara di sana dingin dan berbau kapur. Di ujung lorong, ada pintu dengan tulisan '404'. Arman menatapnya lama, lalu menekan tombol tutup. Pintu lift menutup, dan lift turun kembali ke lobi."
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Rekaman Lift",
+          "paragraphs": [
+            "Arman meminta rekaman CCTV lift. Manajer hotel menolak, tetapi Arman bersikeras. Di rekaman, Laras masuk lift pukul 23.40. Ia menekan tombol, lalu lift naik. Angka di layar: 3... lalu berhenti. Pintu terbuka. Laras keluar. Pintu menutup. Lift turun kembali ke lobi.",
+            "Arman memutar ulang rekaman itu berkali-kali. Di layar, tidak ada angka 4. Lift berhenti di lantai tiga, tetapi Laras keluar ke lorong yang tidak ada di lantai tiga.",
+            "Arman menatap layar itu lama. Ia seorang psikiater, bukan orang yang percaya pada hal-hal gaib. Tetapi rekaman itu menunjukkan sesuatu yang tidak bisa ia jelaskan."
+          ]
+        },
+        {
+          "number": 5,
+          "title": "Kamar 304",
+          "paragraphs": [
+            "Arman menyewa kamar 304 untuk satu malam. Kamar itu biasa: tempat tidur, meja, lemari, jendela yang menghadap ke jalan. Pukul 23.40, ia mendengar lift berhenti di lantainya. Pintu lift terbuka, lalu menutup. Arman membuka pintu kamarnya dan menatap lorong. Di ujung lorong, ada pintu yang tidak seharusnya ada: pintu kayu berukir dengan nomor 404.",
+            "Ia berjalan ke pintu itu. Lorongnya lebih panjang dari yang seharusnya, dan setiap langkahnya terasa seperti menekan sesuatu yang lembut. Ia mengetuk pintu 404. Tidak ada jawaban.",
+            "Ia mencoba gagangnya. Terkunci. Di bawah pintu, ada celah cahaya. Arman menunduk dan melihat ke dalam. Ia melihat sepasang kaki berdiri di dekat pintu, tidak bergerak."
+          ]
+        },
+        {
+          "number": 6,
+          "title": "Lorong yang Tidak Ada",
+          "paragraphs": [
+            "Arman mundur. Ia kembali ke kamar 304 dan duduk di tempat tidur, jantungnya berdebar. Pagi berikutnya, ia bertanya kepada resepsionis tentang lantai empat. 'Lantai empat? Tidak ada, Dok.' Arman menatapnya. 'Semalam saya melihat pintu 404.' Resepsionis itu menatapnya lama, lalu berkata pelan, 'Dokter juga melihatnya?'",
+            "Arman terdiam. Ia tidak ingat pernah mengatakan itu. Ia tidak ingat pernah menyebut kamar 404 kepada resepsionis. 'Apa maksud Anda?' tanyanya. Resepsionis itu menunduk.",
+            "'Sudah lama sekali, Dok. Ada tamu yang hilang di lantai empat. Sejak itu, hotel ini hanya punya tiga lantai. Tapi kadang-kadang, lantai empat masih muncul.'"
+          ]
+        },
+        {
+          "number": 7,
+          "title": "Siapa yang Sakit",
+          "paragraphs": [
+            "Arman kembali ke praktiknya. Laras datang lagi, tersenyum. 'Dokter sudah melihat pintunya,' katanya. 'Tapi aku tidak masuk,' kata Arman. Laras mengangguk. 'Bagus. Kalau kau masuk, kau tidak akan keluar.' Arman menatapnya. 'Kau tahu tentang lantai empat?' Laras mengangkat bahu. 'Aku hanya tahu aku tinggal di sana.'",
+            "Arman menatap catatannya. Diagnosis awal: gangguan persepsi. Ia mencoret diagnosis itu. Ia menulis kalimat baru: 'Pasien tinggal di kamar yang tidak ada. Dokter juga melihatnya.",
+            "Apakah ini gangguan bersama?' Ia meletakkan penanya dan menatap jendela. Di luar, kota berjalan seperti biasa, tidak tahu bahwa di antara lantai tiga dan atap, ada ruang yang menunggu."
+          ]
+        },
+        {
+          "number": 8,
+          "title": "Kamar 404",
+          "paragraphs": [
+            "Arman memutuskan untuk tidak kembali ke Hotel Cendana. Ia menyarankan Laras pindah kamar, dan perempuan itu akhirnya setuju. Ia menyewa kamar di hotel lain, dan mimpinya tentang lantai empat berhenti. 'Aku tidak lagi bangun di kamar 304,' katanya suatu hari. 'Aku bangun di kamar yang aku sewa.' Arman tersenyum. 'Bagus.'",
+            "Tetapi Arman sendiri tidak pernah bisa melupakan pintu 404. Setiap malam, ketika ia naik lift di gedung praktiknya, ia menatap panel tombol dan mencari angka 4. Tidak ada.",
+            "Ia menekan tombol 2, dan lift itu naik dengan normal. Tetapi kadang-kadang, di antara lantai 1 dan 2, ia merasa lift itu berhenti sejenak, seperti ragu, sebelum melanjutkan perjalanan."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pt-02",
+      "title": "Saksi Mata",
+      "author": "Nara Sastrawijaya",
+      "genre": "Psychological Thriller",
+      "tagline": "Setiap orang ingat kejadian yang berbeda.",
+      "synopsis": "Sebuah kecelakaan terjadi di persimpangan. Lima saksi memberikan kesaksian yang saling bertentangan. Seorang detektif muda harus mencari kebenaran di antara ingatan-ingatan yang tidak bisa dipercaya.",
+      "featured": false,
+      "accentIndex": 4,
+      "chapters": [
+        {
+          "number": 1,
+          "title": "Kecelakaan",
+          "paragraphs": [
+            "Malam itu hujan deras. Sebuah mobil menabrak pejalan kaki di persimpangan Jalan Merdeka. Korban, seorang lelaki berusia lima puluh tahun, meninggal di tempat. Polisi datang dan mengumpulkan lima saksi: seorang penjual kopi, seorang pelajar, seorang sopir taksi, seorang perempuan tua, dan seorang lelaki jogging.",
+            "Detektif Raka ditugaskan menangani kasus ini. Ia baru tiga bulan di unit lalu lintas, dan ini kasus pertamanya yang melibatkan kematian.",
+            "Ia duduk di ruang kerjanya, menatap lima lembar kesaksian di meja. Setiap lembar berisi cerita yang berbeda. 'Lima orang, lima versi,' katanya pelan. 'Setidaknya satu dari mereka berbohong.'"
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Kesaksian Pertama",
+          "paragraphs": [
+            "Penjual kopi berkata: 'Mobil itu merah. Melaju kencang dari arah utara. Korban sedang menyeberang, tidak melihat ke kiri.' Pelajar berkata: 'Mobil itu hitam. Pelan saja. Korban yang tiba-tiba melangkah ke jalan.' Raka mencatat. Dua kesaksian, dua warna mobil berbeda. Ia bertanya lagi, dan kedua saksi itu tetap pada cerita mereka.",
+            "Sopir taksi berkata: 'Aku melihat mobil putih. Sopirnya perempuan. Ia langsung pergi setelah menabrak.' Perempuan tua berkata: 'Tidak ada mobil. Korban jatuh sendiri.",
+            "Aku lihat dari jendela.' Lelaki jogging berkata: 'Aku melihat semuanya. Mobil itu biru. Sopirnya lelaki. Ia berhenti sebentar, lalu pergi.' Raka meletakkan penanya. Lima saksi, lima versi. Tidak ada yang cocok."
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Kesaksian Lain",
+          "paragraphs": [
+            "Raka duduk di ruang kerjanya, menatap papan bukti. Lima saksi, lima versi. Ia memeriksa rekaman CCTV di sekitar persimpangan. Kamera itu rusak sejak seminggu sebelumnya. Ia memeriksa laporan medis korban. Korban meninggal karena benturan keras di kepala. Tidak ada tanda-tanda lain.",
+            "Ia memeriksa jalan di persimpangan itu. Ada bekas cat biru di trotoar, dekat tempat korban jatuh. Ia mengangkat sampel cat itu dan mengirimnya ke laboratorium.",
+            "Hasilnya keluar keesokan harinya: cat biru, jenis yang digunakan pada mobil keluaran lima tahun terakhir. Raka menatap hasil itu lama. Setidaknya satu saksi mengatakan yang benar."
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Lima Versi",
+          "paragraphs": [
+            "Raka kembali ke saksi-saksi. Ia menunjukkan bekas cat biru kepada mereka. Penjual kopi menggeleng. 'Aku yakin merah.' Pelajar menggeleng. 'Hitam.' Sopir taksi menggeleng. 'Putih.' Perempuan tua menggeleng. 'Tidak ada mobil.' Hanya lelaki jogging yang mengangguk. 'Biru. Aku bilang biru.'",
+            "Raka menatap lelaki jogging itu lama. Namanya Hendra, berusia tiga puluh lima tahun, bekerja sebagai guru olahraga. 'Kau yakin?' tanya Raka. Hendra mengangguk.",
+            "'Aku melihatnya dengan jelas. Mobil biru, sopir lelaki, ia berhenti sebentar, lalu pergi.' Raka mencatat. 'Terima kasih,' katanya. 'Kau satu-satunya yang konsisten.'"
+          ]
+        },
+        {
+          "number": 5,
+          "title": "Warna Biru",
+          "paragraphs": [
+            "Raka memeriksa kembali kesaksian saksi lain. Mengapa mereka melihat warna yang berbeda? Ia menemukan jawabannya: lampu lalu lintas di persimpangan itu berkedip-kedip, dan lampu jalan di sekitarnya berwarna kuning. Penjual kopi melihat saat lampu merah. Pelajar saat lampu hijau. Sopir taksi saat lampu kuning. Perempuan tua saat lampu mati.",
+            "Warna mobil yang mereka lihat berubah sesuai dengan cahaya yang jatuh di atasnya. Merah, hitam, putih, biru. Semua warna itu adalah warna yang sama, dilihat di bawah cahaya yang berbeda.",
+            "Raka menutup catatannya. Ia merasa bodoh sekaligus lega. Ingatan bukan rekaman. Ia lukisan yang dibubuhi cahaya."
+          ]
+        },
+        {
+          "number": 6,
+          "title": "Pengakuan",
+          "paragraphs": [
+            "Lelaki itu bernama Hendra. Ia mengaku menabrak korban tanpa sengaja, lalu panik dan pergi. Tetapi ada yang aneh. 'Kenapa kau mengaku sebagai saksi, bukan tersangka?' tanya Raka. Hendra menunduk. 'Aku ingin tahu apakah ada yang melihat. Aku ingin tahu apakah ada yang mengingat.'",
+            "Raka menatapnya. 'Kau ingin tahu apakah kau akan tertangkap.' Hendra menggeleng. 'Aku ingin tahu apakah ada yang peduli.' Ia menatap tangannya. 'Aku menabraknya. Aku berhenti.",
+            "Aku melihatnya terbaring. Aku panik. Aku pergi. Sejak itu, aku tidak bisa tidur.' Raka mencatat semuanya. 'Kau akan diadili,' katanya. 'Tapi setidaknya kau jujur.'"
+          ]
+        },
+        {
+          "number": 7,
+          "title": "Kesaksian yang Salah",
+          "paragraphs": [
+            "Hendra ditahan. Kasus ditutup. Tetapi Raka tidak berhenti berpikir tentang kesaksian yang saling bertentangan. Ia menulis di catatannya: 'Ingatan bukan rekaman. Ia lukisan yang dibubuhi cahaya. Setiap orang melihat dunia dengan cahaya yang berbeda.'",
+            "Sejak hari itu, Raka selalu memeriksa ulang kesaksian. Bukan karena saksi berbohong, tetapi karena mereka melihat apa yang mereka bisa lihat.",
+            "Ia belajar untuk bertanya bukan hanya 'apa yang kau lihat', tetapi juga 'di mana kau berdiri, dan bagaimana cahayanya'. Ia menjadi detektif yang lebih baik karena lima orang yang melihat warna berbeda."
+          ]
+        },
+        {
+          "number": 8,
+          "title": "Kebenaran",
+          "paragraphs": [
+            "Bertahun-tahun kemudian, Raka menjadi instruktur di akademi polisi. Ia mengajarkan satu hal kepada murid-muridnya: 'Jangan pernah percaya pada satu kesaksian. Percaya pada pola. Kebenaran bukan apa yang dikatakan satu orang. Kebenaran adalah apa yang tetap ada ketika semua cerita dibandingkan.'",
+            "Suatu hari, seorang murid bertanya, 'Pak, bagaimana kalau semua saksi berbohong?' Raka tersenyum. 'Kalau semua berbohong, mereka akan saling bertentangan.",
+            "Kebohongan tidak pernah sepakat. Hanya kebenaran yang bisa sepakat dengan dirinya sendiri.' Murid itu mengangguk. Raka menatap jendela, mengingat malam hujan di persimpangan Jalan Merdeka."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pt-03",
+      "title": "Tetangga yang Sempurna",
+      "author": "Rendra Mahesa",
+      "genre": "Psychological Thriller",
+      "tagline": "Terlalu sempurna untuk menjadi nyata.",
+      "synopsis": "Sebuah keluarga pindah ke perumahan baru dengan tetangga yang ramah dan sempurna. Tetapi semakin lama mereka tinggal, semakin mereka merasa ada sesuatu yang tidak beres dengan keramahan itu.",
+      "featured": false,
+      "accentIndex": 3,
+      "chapters": [
+        {
+          "number": 1,
+          "title": "Perumahan Idaman",
+          "paragraphs": [
+            "Perumahan Griya Asri terlihat seperti iklan: rumah-rumah rapi, taman hijau, dan jalan-jalan bersih. Keluarga Santoso pindah ke sana setelah mendapat harga murah. 'Rumah ini terlalu bagus untuk harganya,' kata Ibu Santoso. 'Mungkin pemiliknya butuh uang cepat.'",
+            "Hari pertama, tetangga sebelah datang membawa kue. 'Selamat datang! Kami senang ada keluarga baru.' Ibu Santoso menerima kue itu dengan senyum.",
+            "Tetangga itu tersenyum lebar, terlalu lebar, dan matanya tidak berkedip. 'Kalau butuh apa-apa, ketuk saja,' katanya. 'Kami selalu ada.'"
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Ramah yang Aneh",
+          "paragraphs": [
+            "Setiap pagi, tetangga-tetangga menyapa dengan senyum yang sama. Setiap sore, mereka berkumpul di taman dan berbicara dengan nada yang sama. Ibu Santoso merasa aneh. 'Mereka seperti... tidak punya masalah,' katanya kepada suaminya. 'Semua orang punya masalah.'",
+            "Suatu malam, anak mereka, Rian, pulang terlambat. Ia berkata, 'Bu, tetangga sebelah bilang aku boleh main di rumahnya kapan saja. Tapi di rumahnya tidak ada mainan.",
+            "Hanya foto-foto.' Ibu Santoso mengerutkan dahi. 'Foto siapa?' Rian mengangkat bahu. 'Foto keluarga. Tapi wajahnya tidak ada. Semua wajahnya kosong.'"
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Aturan Perumahan",
+          "paragraphs": [
+            "Ibu Santoso menemukan selebaran di kotak surat: 'Aturan Perumahan Griya Asri. 1. Jangan keluar rumah setelah pukul 22.00. 2. Jangan menolak tamu. 3. Jangan bertanya tentang keluarga sebelumnya.' Ia bertanya kepada tetangga. 'Oh, itu aturan lama. Tidak wajib, kok,' kata tetangga itu, tersenyum.",
+            "Malam itu, pukul 22.15, Ibu Santoso mendengar ketukan di pintu. Ia menoleh ke jam. Ia tidak membuka pintu. Ketukan itu berhenti setelah beberapa menit.",
+            "Pagi berikutnya, tetangga-tetangga menyapa seperti biasa, seolah tidak terjadi apa-apa. Tetapi Ibu Santoso melihat sesuatu di mata mereka: kekecewaan yang tersembunyi."
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Yang Tidak Keluar",
+          "paragraphs": [
+            "Ibu Santoso mulai mencari informasi tentang perumahan itu. Di internet, ia menemukan berita lama: 'Keluarga hilang misterius di Perumahan Griya Asri.' Berita itu dari sepuluh tahun lalu. Tiga keluarga hilang dalam waktu satu tahun. Tidak ada jejak. Tidak ada tersangka.",
+            "Ia menemukan rumah lama keluarga sebelumnya di ujung perumahan. Pintunya tidak terkunci. Di dalam, ia melihat meja makan yang masih tertata, kursi-kursi yang tertutup debu, dan foto keluarga di dinding.",
+            "Di foto itu, ada empat orang: ayah, ibu, dan dua anak. Wajah mereka terhapus, seperti sengaja digosok dengan sesuatu."
+          ]
+        },
+        {
+          "number": 5,
+          "title": "Keluarga Sebelumnya",
+          "paragraphs": [
+            "Seorang lelaki tua yang tinggal di ujung perumahan akhirnya mau berbicara. 'Mereka tidak pergi. Mereka tinggal di sini, meniru kehidupan orang dewasa. Mereka adalah keluarga yang hilang. Mereka tidak bisa pergi, jadi mereka meniru.' Ibu Santoso merinding. 'Jadi tetangga-tetangga kami...' Lelaki tua itu mengangguk. 'Mereka bukan manusia. Mereka adalah bayangan yang belajar menjadi manusia.'",
+            "'Kenapa mereka meniru?' tanya Ibu Santoso. Lelaki tua itu menatapnya. 'Karena mereka ingin hidup. Mereka tidak jahat. Mereka hanya tidak tahu cara menjadi manusia.",
+            "Mereka meniru apa yang mereka lihat.' Ia menunduk. 'Aku tinggal di sini sejak perumahan ini dibangun. Aku melihat mereka belajar. Aku melihat mereka gagal.'"
+          ]
+        },
+        {
+          "number": 6,
+          "title": "Rahasia Perumahan",
+          "paragraphs": [
+            "Malam itu, tetangga-tetangga kembali berdiri di depan rumah. Kali ini mereka tidak mengetuk. Mereka hanya berdiri, menatap jendela. 'Kami hanya ingin berteman,' kata mereka. 'Kami tidak akan menyakiti kalian.' Ibu Santoso menatap mereka. Di balik senyum itu, ia melihat anak-anak yang hilang, orang tua yang kesepian, keluarga yang tidak pernah pulang.",
+            "Ia membuka pintu. 'Masuklah,' katanya. 'Tapi jangan meniru. Belajarlah.' Tetangga-tetangga itu saling memandang. Lalu, satu per satu, mereka masuk.",
+            "Mereka duduk di ruang tamu, menatap foto-foto keluarga Santoso. 'Apa itu?' tanya seorang anak. 'Itu keluarga,' kata Ibu Santoso. 'Keluarga adalah orang-orang yang saling menjaga.'"
+          ]
+        },
+        {
+          "number": 7,
+          "title": "Keluarga Baru",
+          "paragraphs": [
+            "Keluarga Santoso memutuskan untuk tetap tinggal. Mereka mulai mengajari tetangga-tetangga tentang kehidupan: cara memasak, cara bercerita, cara menangis, cara tertawa. Perlahan, senyum tetangga berubah. Tidak lagi kosong, tetapi hangat. Mereka mulai punya cerita sendiri, bukan cerita yang ditiru.",
+            "Perumahan Griya Asri tidak lagi sempurna. Rumah-rumahnya mulai berantakan, taman-tamannya mulai liar, dan jalan-jalannya mulai berlubang.",
+            "Tetapi orang-orangnya mulai hidup. Mereka berteriak, bertengkar, berbaikan, dan menangis. Ibu Santoso tersenyum. 'Sekarang ini terasa seperti perumahan sungguhan,' katanya."
+          ]
+        },
+        {
+          "number": 8,
+          "title": "Tetangga yang Sempurna",
+          "paragraphs": [
+            "Bertahun-tahun kemudian, Rian tumbuh dewasa. Ia sering bercerita tentang masa kecilnya di Griya Asri. 'Tetangga-tetanggaku aneh,' katanya. 'Mereka tidak punya wajah di foto. Tapi mereka baik.' Ia tersenyum. 'Mereka mengajariku bahwa menjadi manusia itu bukan soal punya wajah. Soal punya cerita.'",
+            "Ibu Santoso, yang sudah tua, duduk di teras rumahnya. Tetangga sebelah datang membawa kue, seperti hari pertama mereka pindah. 'Kue lagi?' tanya Ibu Santoso.",
+            "Tetangga itu tertawa. 'Resep baru. Aku belajar dari internet.' Ibu Santoso menerima kue itu dan tersenyum. Perumahan itu sekarang penuh suara, penuh kehidupan, dan penuh cerita."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pt-04",
+      "title": "Ingatan yang Dipinjam",
+      "author": "Sekar Ayuningtyas",
+      "genre": "Psychological Thriller",
+      "tagline": "Kau ingat sesuatu yang belum pernah terjadi.",
+      "synopsis": "Seorang perempuan mulai mengingat hal-hal yang tidak pernah ia alami: pernikahan, anak, rumah di tepi pantai. Ia menemukan bahwa ingatan itu milik orang lain, dan orang itu sedang mencarinya.",
+      "featured": false,
+      "accentIndex": 2,
+      "chapters": [
+        {
+          "number": 1,
+          "title": "Ingatan Aneh",
+          "paragraphs": [
+            "Sari terbangun dengan perasaan aneh. Ia bermimpi tentang seorang lelaki yang menatapnya dengan penuh cinta, dan seorang anak yang memanggilnya 'Ibu'. Sepanjang hari, ingatan itu terus muncul: suara ombak, bau garam, tangan yang menggenggam tangannya. Sari belum pernah ke pantai. Ia belum pernah menikah. Tetapi ingatan itu terasa nyata.",
+            "Ia mencoba mengabaikannya, tetapi setiap malam mimpi itu kembali, semakin jelas. Suatu pagi, ia menemukan dirinya menulis alamat di kertas: 'Jalan Pantai No.",
+            "7'. Ia tidak tahu dari mana alamat itu datang. Ia hanya tahu ia harus pergi ke sana."
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Rumah Tepi Pantai",
+          "paragraphs": [
+            "Sari pergi ke alamat itu. Rumah itu ada: rumah kecil di tepi pantai, dengan pagar biru dan taman bunga yang terawat. Seorang lelaki tua duduk di teras. Ia menoleh saat Sari mendekat. 'Kau...' katanya, suaranya bergetar. 'Kau mirip sekali dengan istriku.'",
+            "'Mirip siapa?' tanya Sari. Lelaki itu menatapnya lama. 'Mirip istriku. Namanya Sari. Ia meninggal tiga tahun lalu.' Sari merasa dingin.",
+            "'Nama saya juga Sari,' katanya. Lelaki itu menatapnya dengan mata yang berkaca-kaca. 'Aku Hasan,' katanya. 'Suaminya.'"
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Mencari Alamat",
+          "paragraphs": [
+            "Hasan menunjukkan foto istrinya: seorang perempuan dengan rambut panjang dan senyum lembut. Wajahnya mirip Sari, tetapi tidak sama. 'Kau tidak sama,' kata Hasan. 'Tapi kau mirip.' Ia menceritakan tentang istrinya: bagaimana mereka bertemu, bagaimana mereka menikah, bagaimana mereka tinggal di rumah ini sampai Sari sakit dan meninggal.",
+            "Sari mendengarkan dengan perasaan aneh. Ia merasa seperti mendengarkan cerita tentang dirinya sendiri. 'Aku tidak ingat rumah ini,' katanya.",
+            "'Aku tidak ingat pantai. Tapi aku bermimpi tentangnya.' Hasan menatapnya lama. 'Mungkin kau membawa ingatannya,' katanya pelan. 'Mungkin ingatan itu tidak mau pergi.'"
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Istri yang Lain",
+          "paragraphs": [
+            "Sari mencari penjelasan. Ia menemukan artikel tentang 'ingatan transpersonal': fenomena di mana seseorang mengingat hal-hal yang tidak pernah ia alami. Tetapi ada yang lebih aneh. Setiap kali ia mengingat sesuatu tentang Hasan, ia merasakan sakit di dadanya, seperti kehilangan yang belum selesai.",
+            "Suatu malam, ia bermimpi menjadi Sari yang lain. Ia merasakan sakitnya, ketakutannya, cintanya. Ia terbangun dengan air mata di pipi.",
+            "Ia menatap langit-langit kamarnya dan berkata, 'Aku bukan dia.' Tetapi suaranya terdengar ragu, seperti orang yang mencoba meyakinkan dirinya sendiri."
+          ]
+        },
+        {
+          "number": 5,
+          "title": "Ingatan yang Menular",
+          "paragraphs": [
+            "Hasan mulai sering menelepon Sari. 'Aku hanya ingin mendengar suaramu,' katanya. 'Suaramu mirip suaranya.' Sari merasa tidak nyaman, tetapi juga merasa kasihan. Hasan adalah lelaki tua yang kesepian, yang kehilangan istrinya, yang mencari penghiburan di wajah yang mirip.",
+            "Suatu hari, Hasan berkata, 'Kau tahu, Sari yang lain pernah bilang ia ingin tinggal di rumah ini selamanya. Ia bilang, kalau ia meninggal, ia ingin aku tetap di sini.' Sari menatapnya.",
+            "'Aku bukan dia,' katanya. 'Aku tidak bisa menggantikannya.' Hasan menunduk. 'Aku tahu. Aku hanya... ingin percaya.'"
+          ]
+        },
+        {
+          "number": 6,
+          "title": "Yang Dicari",
+          "paragraphs": [
+            "Sari menyadari sesuatu: ingatan itu bukan miliknya. Ia tidak boleh membiarkannya mengambil alih hidupnya. Ia mendatangi Hasan dan berkata, 'Aku bukan istrimu. Aku tidak bisa menjadi dia. Tapi aku bisa menjadi teman.' Hasan menunduk. 'Aku tahu. Aku hanya... ingin percaya.'",
+            "Sari meletakkan tangannya di tangan Hasan. 'Aku akan datang sesekali,' katanya. 'Bukan sebagai istri. Sebagai teman.' Hasan mengangguk. 'Terima kasih,' katanya.",
+            "'Aku sudah lama tidak punya teman.' Sari tersenyum. Ia merasa ingatan itu mulai memudar, pelan-pelan, seperti kabut yang tersentuh matahari."
+          ]
+        },
+        {
+          "number": 7,
+          "title": "Batas",
+          "paragraphs": [
+            "Sari berhenti bermimpi tentang pantai. Ingatan itu perlahan memudar, seperti lukisan yang terkena air. Ia mulai membuat ingatan sendiri: berjalan-jalan di kota, bertemu teman-teman, belajar memasak. Ia merasa lebih ringan, seperti orang yang meletakkan beban yang bukan miliknya.",
+            "Suatu hari, ia menerima surat dari Hasan. Isinya singkat: 'Terima kasih sudah menjadi teman. Aku sudah mulai belajar hidup tanpa dia.",
+            "Aku harap kau bahagia.' Sari melipat surat itu dan menyimpannya di laci. Ia menatap jendela. Di luar, hujan turun, dan untuk pertama kalinya, ia merasa hujan itu miliknya sendiri."
+          ]
+        },
+        {
+          "number": 8,
+          "title": "Ingatan Sendiri",
+          "paragraphs": [
+            "Bertahun-tahun kemudian, Sari menikah dan memiliki anak. Ia tidak pernah menceritakan tentang ingatan itu kepada siapa pun, tetapi ia sering berpikir tentang Sari yang lain, perempuan yang meninggal di rumah tepi pantai. Ia berharap perempuan itu tenang.",
+            "Suatu hari, ia membawa anaknya ke pantai. Anak itu berlari ke arah ombak, tertawa. Sari berdiri di tepi air, merasakan pasir di kakinya.",
+            "Ia menutup mata dan mendengarkan suara ombak. Tidak ada ingatan yang datang. Hanya suara laut, dan suara anaknya, dan suaranya sendiri. Ia tersenyum. 'Ini milikku,' katanya."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pt-05",
+      "title": "Pemain Catur",
+      "author": "Bagas Prasetyo",
+      "genre": "Psychological Thriller",
+      "tagline": "Setiap langkah sudah diperhitungkan.",
+      "synopsis": "Seorang detektif mengejar seorang pembunuh yang meninggalkan bidak catur di setiap lokasi kejahatan. Setiap bidak menunjukkan langkah berikutnya, dan detektif itu menyadari ia sendiri adalah salah satu bidak.",
+      "featured": false,
+      "accentIndex": 3,
+      "chapters": [
+        {
+          "number": 1,
+          "title": "Bidak Pertama",
+          "paragraphs": [
+            "Korban pertama ditemukan di sebuah apartemen. Di meja sebelahnya, ada bidak catur: pion putih. Detektif Adi menatap bidak itu. Tidak ada sidik jari, tidak ada catatan. Di dinding, ada tulisan dengan cat: 'Langkah pertama.'",
+            "Adi menatap apartemen itu: rapi, sunyi, tanpa tanda-tanda perkelahian. Korban, seorang pengacara bernama Budi, duduk di kursi dengan kepala menunduk, seperti tertidur.",
+            "Tetapi ia sudah mati sejak dua hari lalu. Adi mencatat semuanya. Ia merasa pembunuh itu sedang mengirim pesan kepadanya."
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Langkah Kedua",
+          "paragraphs": [
+            "Korban kedua ditemukan seminggu kemudian. Kali ini, bidaknya kuda hitam. Adi menyadari pola: setiap korban adalah orang yang pernah terlibat dalam kasus lama yang ia tangani. Budi adalah pengacara yang membela tersangka. Korban kedua adalah saksi yang berbohong.",
+            "Adi merasa pembunuh itu sedang mengirim pesan kepadanya. Ia duduk di ruang kerjanya, menatap papan bukti. Dua korban, dua bidak.",
+            "Ia membuka arsip kasus lama: kasus pembunuhan yang tidak pernah selesai, lima tahun lalu. Tersangka utamanya dibebaskan karena bukti tidak cukup. Adi adalah detektif yang menangani kasus itu."
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Papan Catur",
+          "paragraphs": [
+            "Di rumah korban kedua, Adi menemukan papan catur dengan posisi tertentu. Seorang grandmaster tua menatap papan itu. 'Ini permainan yang menarik,' katanya. 'Putih sudah membuka dengan pion. Hitam menjawab dengan kuda. Ini pembukaan klasik.' 'Siapa yang bermain?' tanya Adi. Grandmaster itu menunjuk ke arah bidak-bidak di papan. 'Kau,' katanya. 'Dan dia.'",
+            "Adi menatap papan itu lama. Ia tidak mengerti catur, tetapi ia mengerti pesan. Pembunuh itu sedang bermain catur dengannya.",
+            "Setiap langkah yang ia buat akan dijawab. Setiap korban adalah bidak yang dimakan. Ia menatap papan itu dan merasa seperti sedang menatap dirinya sendiri."
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Langkah Ketiga",
+          "paragraphs": [
+            "Korban ketiga: seorang hakim yang pernah membebaskan tersangka kasus lama. Bidak: gajah putih. Adi mulai menerima surat. Isinya hanya langkah catur: 'Gajah ke e5.' Ia menyadari pembunuh itu sedang bermain catur dengannya. Setiap langkah yang ia buat akan dijawab dengan korban baru.",
+            "Adi memutuskan untuk bermain. Ia membalas surat itu dengan langkah putus asa: 'Kuda ke f3.' Keesokan harinya, seorang tersangka kasus lama ditemukan tewas.",
+            "Bidak: kuda hitam. Adi merasa ia sedang memimpin pembunuhan. Setiap langkah yang ia buat membunuh seseorang. Ia meletakkan penanya dan menatap papan catur di mejanya."
+          ]
+        },
+        {
+          "number": 5,
+          "title": "Permainan",
+          "paragraphs": [
+            "Adi memeriksa kembali semua korban. Ada satu nama yang belum muncul: Rudi, seorang wartawan yang menulis artikel tentang kasus lama itu. Adi mendatangi Rudi. 'Kau dalam bahaya,' katanya. Rudi tertawa. 'Dari siapa? Dari pembunuh yang bermain catur? Aku sudah menulis tentang dia. Aku tidak takut.'",
+            "Malam itu, Rudi hilang. Di mejanya, ada bidak ratu hitam dan catatan: 'Skak.' Adi menatap bidak itu lama. Ia merasa seperti sedang kehilangan.",
+            "Ia membuka arsip kasus lama lagi, membaca setiap halaman, mencari sesuatu yang terlewat. Di halaman terakhir, ia menemukan nama yang tidak pernah ia perhatikan: ayah dari korban kasus lama."
+          ]
+        },
+        {
+          "number": 6,
+          "title": "Bidak yang Hilang",
+          "paragraphs": [
+            "Adi menyadari ia sudah terjebak. Pembunuh itu bukan hanya membunuh; ia sedang menghukum orang-orang yang terlibat dalam kasus lama. Ia menemukan bukti di rumah Rudi: rekaman percakapan lama, di mana Adi terdengar berkata, 'Kita tidak punya cukup bukti. Lepaskan saja.'",
+            "Adi duduk di lantai, memegang rekaman itu. Ia tahu pembunuh itu benar. Ia tahu ia pernah melakukan kesalahan.",
+            "Ia menatap papan catur di mejanya. 'Skak,' katanya pelan. Ia merasa seperti raja yang dikepung, tanpa langkah yang aman."
+          ]
+        },
+        {
+          "number": 7,
+          "title": "Skak",
+          "paragraphs": [
+            "Adi mengirim surat terakhir: 'Aku menyerah. Temui aku di klub catur.' Pembunuh itu datang: seorang lelaki tua, ayah dari korban kasus lama yang dibebaskan. 'Kau membebaskan pembunuh anakku,' katanya. 'Aku hanya ingin keadilan.'",
+            "Adi meletakkan pistolnya di meja. 'Aku tidak akan menembakmu. Aku akan mendengarkanmu.' Lelaki tua itu menatapnya lama. 'Kau tidak akan menembakku?' Adi menggeleng.",
+            "'Aku sudah cukup banyak menembak orang dengan keputusan yang salah. Sekarang aku ingin mendengarkan.' Lelaki tua itu duduk, dan untuk pertama kalinya, ia menangis."
+          ]
+        },
+        {
+          "number": 8,
+          "title": "Skakmat",
+          "paragraphs": [
+            "Lelaki tua itu menyerahkan diri. Ia diadili dan dihukum. Adi mengundurkan diri dari kepolisian, bukan karena ia bersalah, tetapi karena ia ingin memulai lagi. Ia membuka kantor detektif swasta kecil, dan ia mengkhususkan diri dalam kasus-kasus yang pernah ia tangani dengan salah.",
+            "Suatu hari, ia menerima surat dari penjara. Isinya hanya satu kalimat: 'Skakmat. Terima kasih sudah bermain.' Adi tersenyum dan meletakkan surat itu di laci.",
+            "Ia menatap papan catur di mejanya. Ia tidak lagi bermain catur. Tetapi ia masih menyimpan papan itu, sebagai pengingat bahwa setiap langkah punya konsekuensi."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pt-06",
+      "title": "Dua Belas Jam",
+      "author": "Aksara Wening",
+      "genre": "Psychological Thriller",
+      "tagline": "Kau punya dua belas jam untuk mengingat.",
+      "synopsis": "Seorang perempuan terbangun di kamar asing tanpa ingatan tentang dirinya. Di dinding ada tulisan: 'Kau punya dua belas jam.' Setiap jam, sebuah ingatan kembali, dan setiap ingatan membawanya lebih dekat pada kebenaran yang mengerikan.",
+      "featured": false,
+      "accentIndex": 2,
+      "chapters": [
+        {
+          "number": 1,
+          "title": "Bangun",
+          "paragraphs": [
+            "Maya terbangun di tempat tidur yang tidak ia kenal. Kamar itu kecil, dindingnya putih, dan ada satu jendela kecil yang tertutup rapat. Di dinding seberang, ada tulisan dengan cat merah: 'Kau punya dua belas jam.' Maya mencoba mengingat namanya. Ia tahu namanya Maya. Ia tahu ia seorang perempuan. Tetapi ia tidak tahu apa lagi.",
+            "Di meja samping tempat tidur, ada jam digital yang menunjukkan 08.00. Di sampingnya, ada buku tulis dan pena. Maya membuka buku itu. Halaman pertama kosong.",
+            "Di halaman kedua, ada tulisan: 'Tulis apa yang kau ingat. Setiap jam, kau akan mengingat sesuatu.' Maya menatap tulisan itu lama, lalu mulai menulis."
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Jam Pertama",
+          "paragraphs": [
+            "Pukul 09.00, Maya ingat sebuah rumah: rumah kecil dengan pagar biru. Ia menulisnya di buku. Pukul 10.00, ia ingat sebuah pertengkaran. Suara keras, piring pecah, seorang lelaki berteriak. Ia menulisnya. Setiap ingatan yang ia tulis, ingatan lain muncul, seperti pintu yang terbuka satu per satu.",
+            "Pukul 11.00, ia ingat nama anaknya: Dina. Dan ia ingat bahwa Dina sudah tidak ada. Ia menatap tulisan itu lama. Ia tidak ingat bagaimana Dina meninggal.",
+            "Ia hanya ingat rasa kehilangan yang besar, seperti lubang di dadanya. Ia menulis: 'Dina. Anakku. Aku merindukannya.'"
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Jam Ketiga",
+          "paragraphs": [
+            "Pukul 13.00, Maya menemukan pintu kamar terkunci. Ia mengetuk, berteriak, tetapi tidak ada yang menjawab. Di bawah pintu, ada celah. Ia melihat bayangan kaki seseorang lewat, lalu berhenti di depan pintu. Bayangan itu berdiri lama, lalu pergi. Maya mundur ke tempat tidur, jantungnya berdebar.",
+            "Pukul 14.00, ia ingat kecelakaan. Mobil, hujan, suara benturan. Ia ingat dirinya di rumah sakit, diikat di tempat tidur. Ia ingat suara seorang lelaki: 'Dia tidak stabil.",
+            "Dia tidak bisa dipertanggungjawabkan.' Maya menulis semuanya. Tangannya gemetar. Ia merasa ingatan itu bukan miliknya, tetapi juga miliknya."
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Jam Kelima",
+          "paragraphs": [
+            "Pukul 15.00, Maya ingat lelaki itu: suaminya, Andi. Ia ingat Andi menangis di samping tempat tidurnya. Ia ingat Andi berkata, 'Aku akan menjagamu.' Pukul 16.00, ia ingat sesuatu yang lain: Andi mendorongnya. Bukan kecelakaan. Andi mendorongnya ke jalan.",
+            "Maya menutup buku itu. Ia menatap tangannya. Tangan itu pernah memegang tangan Andi. Tangan itu pernah memegang tangan Dina. Ia menulis: 'Andi mendorongku.",
+            "Dina melihat. Dina lari. Mobil datang.' Ia menatap tulisan itu lama. Ia merasa ingatan itu seperti teka-teki yang mulai tersusun."
+          ]
+        },
+        {
+          "number": 5,
+          "title": "Jam Ketujuh",
+          "paragraphs": [
+            "Pukul 18.00, Maya ingat rumah sakit jiwa. Ia ingat dirinya diikat di tempat tidur, diberi obat, ditanya pertanyaan yang sama berulang kali. Ia ingat Andi datang setiap minggu, tersenyum, berkata, 'Aku akan membawamu pulang.' Tetapi ia tidak pernah pulang.",
+            "Pukul 19.00, ia ingat Dina jatuh dari tangga. Ia ingat dirinya berlari, memanggil nama Dina. Ia ingat Andi berdiri di puncak tangga, menatapnya.",
+            "Pukul 20.00, ia ingat Andi mendorong Dina. Bukan dirinya. Andi. Maya menulis: 'Andi mendorong Dina. Aku melihat. Aku mencoba menolong. Andi mendorongku juga.'"
+          ]
+        },
+        {
+          "number": 6,
+          "title": "Jam Kesembilan",
+          "paragraphs": [
+            "Pukul 21.00, pintu kamar terbuka. Andi masuk, membawa nampan makanan. Ia tersenyum. 'Kau sudah bangun,' katanya. 'Aku membawakan makan malam.' Maya menatapnya. 'Kau yang mendorong Dina.' Andi tersenyum. 'Kau selalu bilang begitu. Tapi kau tidak pernah ingat dengan benar.'",
+            "'Kenapa kau mengurungku?' Andi meletakkan nampan. 'Karena kau terus mengulang cerita itu. Kau bilang aku mendorong Dina. Kau bilang aku mendorongmu. Kau bilang aku jahat.",
+            "Aku hanya ingin kau tenang.' Maya menatapnya. 'Aku tidak gila,' katanya. 'Aku hanya ingat.' Andi menghela napas. 'Itu masalahnya. Kau ingat terlalu banyak.'"
+          ]
+        },
+        {
+          "number": 7,
+          "title": "Jam Kesebelas",
+          "paragraphs": [
+            "Pukul 22.00, Maya mengambil pena dan menulis di halaman terakhir buku: 'Namaku Maya. Aku tidak gila. Andi mendorong Dina. Andi mendorongku. Aku melihat semuanya. Tolong percaya padaku.' Ia menyembunyikan buku itu di bawah kasur. Lalu ia mengetuk pintu dan berteriak, 'Aku mau bicara!'",
+            "Andi membuka pintu, tersenyum. 'Bagus.' Maya keluar dari kamar, menatap lorong yang panjang. Ia tahu ia harus menemukan seseorang yang mau mendengarkan.",
+            "Ia tahu ia harus keluar dari rumah ini. Ia menatap Andi, lalu tersenyum. 'Aku lapar,' katanya. 'Mari kita makan bersama.'"
+          ]
+        },
+        {
+          "number": 8,
+          "title": "Jam Kedua Belas",
+          "paragraphs": [
+            "Maya menunggu sampai Andi tertidur. Ia mengambil buku itu dari bawah kasur, mengambil kunci dari saku Andi, dan berjalan keluar rumah. Ia tidak tahu ke mana harus pergi, tetapi ia tahu ia harus pergi. Ia mengetuk pintu rumah tetangga, seorang perempuan tua yang pernah tersenyum kepadanya.",
+            "Perempuan tua itu membuka pintu dan menatapnya. 'Kau Maya, ya?' Maya mengangguk. 'Aku butuh bantuan.' Perempuan itu menatapnya lama, lalu membuka pintu lebih lebar.",
+            "'Masuklah. Aku sudah lama mendengar suara-suara dari rumahmu.' Maya masuk, memegang buku itu erat-erat. Ia merasa seperti baru saja membuka pintu yang terkunci dari dalam."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pt-07",
+      "title": "Orang di Seberang",
+      "author": "Nara Sastrawijaya",
+      "genre": "Psychological Thriller",
+      "tagline": "Kau melihatnya setiap malam. Ia juga melihatmu.",
+      "synopsis": "Seorang perempuan yang tinggal sendirian mulai memperhatikan seorang lelaki di jendela seberang yang selalu menatapnya. Ketika ia melapor ke polisi, ia menemukan bahwa apartemen di seberang sudah kosong selama bertahun-tahun.",
+      "featured": false,
+      "accentIndex": 4,
+      "chapters": [
+        {
+          "number": 1,
+          "title": "Jendela Seberang",
+          "paragraphs": [
+            "Rina tinggal di apartemen lantai lima, sendirian. Setiap malam, ia suka duduk di dekat jendela, menatap kota. Suatu malam, ia melihat seorang lelaki berdiri di jendela apartemen seberang. Lelaki itu menatapnya. Rina menutup tirai. Besok malam, lelaki itu ada lagi. Dan malam berikutnya.",
+            "Rina mulai merasa tidak nyaman. Ia mencoba menatap balik, berharap lelaki itu akan malu dan pergi.",
+            "Tetapi lelaki itu hanya berdiri di sana, menatapnya dengan wajah kosong. Rina memutuskan melapor ke polisi. Seorang petugas datang dan memeriksa apartemen seberang."
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Menatap Kembali",
+          "paragraphs": [
+            "Petugas kembali dengan wajah bingung. 'Apartemen itu kosong, Bu. Sudah bertahun-tahun.' Rina tidak percaya. Ia pergi ke apartemen seberang bersama petugas. Pintunya terkunci, tetapi petugas membukanya dengan kunci cadangan. Di dalam, debu tebal, perabot tertutup kain, dan jendela yang menghadap ke apartemen Rina.",
+            "Di lantai, ada bekas kaki yang mengarah ke jendela. Rina merinding. 'Siapa yang tinggal di sini?' tanya Rina. Petugas menggeleng. 'Tidak ada.",
+            "Pemilik terakhir meninggal lima tahun lalu. Sejak itu, apartemen ini tidak pernah disewakan.' Rina menatap jendela itu. Di seberang, jendelanya sendiri tampak gelap."
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Apartemen Kosong",
+          "paragraphs": [
+            "Malam itu, Rina menutup semua tirai. Ia tidak ingin melihat jendela seberang. Pukul dua pagi, ia mendengar ketukan di pintunya. Pelan, teratur. Tok, tok, tok. Ia mengintip dari lubang pintu. Di luar, tidak ada siapa-siapa. Tetapi ketika ia menoleh ke jendela, tirai itu bergerak pelan, seperti baru saja disentuh.",
+            "Rina memutuskan pindah. Ia mengemas barang-barangnya dan pergi ke rumah saudaranya. Malam pertama di rumah saudaranya, ia tidur nyenyak.",
+            "Tidak ada jendela seberang. Malam kedua, ia terbangun dan melihat ke jendela. Di seberang jalan, ada lelaki itu. Berdiri. Menatapnya."
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Malam Berikutnya",
+          "paragraphs": [
+            "Rina menyadari lelaki itu tidak terikat pada apartemen. Ia mengikuti Rina. Ia mencoba bertanya kepada tetangga lama tentang apartemen seberang. Seorang perempuan tua berkata, 'Dulu ada lelaki yang tinggal di sana. Ia selalu menatap keluar jendela. Mungkin ia menunggu seseorang.'",
+            "'Siapa yang ia tunggu?' tanya Rina. Perempuan tua itu menggeleng. 'Tidak ada yang tahu. Ia meninggal di apartemen itu. Sendirian.",
+            "Sejak itu, orang-orang bilang ia masih menatap keluar jendela.' Rina menatap jendela rumah saudaranya. Di seberang jalan, lelaki itu masih berdiri. Menunggu."
+          ]
+        },
+        {
+          "number": 5,
+          "title": "Pindah",
+          "paragraphs": [
+            "Rina memutuskan untuk berbicara. Malam itu, ia membuka tirai dan menatap lelaki itu. 'Siapa kau?' tanyanya. Lelaki itu tidak menjawab, tetapi bibirnya bergerak. Rina membaca gerakan bibirnya: 'Teman.' Ia mengulangi, 'Kau ingin teman?' Lelaki itu mengangguk pelan.",
+            "Rina mulai berbicara kepada lelaki itu setiap malam. Ia bercerita tentang harinya, tentang pekerjaannya, tentang hal-hal kecil yang tidak penting.",
+            "Lelaki itu tidak pernah menjawab, tetapi ia selalu mendengarkan. Perlahan, Rina merasa tidak takut lagi. Ia merasa... ditemani."
+          ]
+        },
+        {
+          "number": 6,
+          "title": "Mengikuti",
+          "paragraphs": [
+            "Suatu malam, Rina menatap jendela seberang. Lelaki itu sudah tidak ada. Ia menunggu, tetapi lelaki itu tidak muncul. Ia merasa kehilangan, seperti kehilangan teman lama. Ia duduk di dekat jendela sampai pagi, menatap jendela yang kosong.",
+            "Pagi harinya, ia menerima surat tanpa nama. Isinya: 'Terima kasih sudah berbicara denganku. Aku sudah lama tidak didengarkan.",
+            "Sekarang aku bisa pergi.' Rina melipat surat itu dan menyimpannya di laci. Ia menatap jendela seberang. Jendela itu masih kosong, tetapi Rina merasa ada sesuatu yang tenang di sana."
+          ]
+        },
+        {
+          "number": 7,
+          "title": "Berbicara",
+          "paragraphs": [
+            "Rina pindah kembali ke apartemennya. Ia membuka tirai lebar-lebar. Ia tidak lagi takut pada jendela seberang. Setiap malam, ia duduk di dekat jendela dan menatap kota. Kadang-kadang, ia melihat orang lain di jendela seberang, tetapi ia hanya tersenyum dan melambai.",
+            "Suatu malam, seorang tetangga baru pindah ke apartemen seberang. Seorang perempuan muda yang tampak kesepian. Rina melambai kepadanya.",
+            "Perempuan itu terkejut, lalu melambai balik. Rina tersenyum. Ia tahu bagaimana rasanya kesepian. Ia tahu bagaimana rasanya butuh teman."
+          ]
+        },
+        {
+          "number": 8,
+          "title": "Teman",
+          "paragraphs": [
+            "Bertahun-tahun kemudian, Rina menjadi orang yang dikenal di apartemen itu. Ia selalu menyapa tetangga, selalu melambai dari jendela, selalu siap mendengarkan. Orang-orang memanggilnya 'Mbak Rina yang ramah'. Ia tersenyum setiap kali mendengar itu.",
+            "Suatu malam, ia duduk di dekat jendela, menatap kota. Ia melihat jendela seberang: kosong, gelap. Ia tersenyum dan berkata pelan, 'Terima kasih sudah menjadi teman.' Ia menutup tirai dan pergi tidur.",
+            "Malam itu, ia bermimpi tentang seorang lelaki yang tersenyum dan melambai, lalu berjalan pergi ke arah cahaya."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pt-08",
+      "title": "Nama yang Salah",
+      "author": "Rendra Mahesa",
+      "genre": "Psychological Thriller",
+      "tagline": "Kau yakin itu namamu?",
+      "synopsis": "Seorang lelaki terbangun di rumah sakit dengan ingatan tentang hidup yang bukan miliknya. Ia menemukan bahwa ia telah hidup sebagai orang lain selama sepuluh tahun, dan orang yang sebenarnya ia mungkin masih hidup.",
+      "featured": false,
+      "accentIndex": 3,
+      "chapters": [
+        {
+          "number": 1,
+          "title": "Bangun di Rumah Sakit",
+          "paragraphs": [
+            "Bima terbangun di rumah sakit dengan kepala terasa berat. Seorang perawat tersenyum kepadanya. 'Selamat pagi, Pak Bima. Anda sudah sadar.' Bima mengerutkan dahi. 'Bima? Nama saya Bima?' Perawat itu tertawa kecil. 'Iya, Pak. Anda kecelakaan. Anda di sini sudah seminggu.'",
+            "Bima mencoba mengingat. Ia ingat namanya Bima. Ia ingat istrinya, Sinta. Ia ingat rumah mereka.",
+            "Tetapi ada sesuatu yang aneh: ia juga ingat seorang perempuan bernama Rina, dan seorang anak bernama Dina. Ia tidak tahu siapa mereka. Ia menatap tangannya. Tangan itu terasa seperti tangan orang lain."
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Rumah yang Asing",
+          "paragraphs": [
+            "Sinta menjemputnya pulang. Rumah mereka indah, dengan taman dan mobil baru. Ia berjalan ke kamar mandi dan menatap cermin. Wajah itu tidak ia kenal. Sinta memeluknya. 'Aku khawatir sekali.' Bima membalas pelukan itu, tetapi ia merasa seperti memeluk orang asing.",
+            "Malam itu, ia bermimpi tentang seorang perempuan bernama Rina. Ia bermimpi tentang rumah kecil, tentang anak bernama Dina, tentang hidup yang tidak ia kenal.",
+            "Ia terbangun dengan keringat dingin. Sinta tidur di sampingnya, tenang. Bima menatap langit-langit dan berkata pelan, 'Siapa aku?'"
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Ingatan yang Salah",
+          "paragraphs": [
+            "Bima mulai menemukan hal-hal aneh. Ia ingat pernah tinggal di kota lain, di rumah kecil dengan pagar biru. Ia ingat seorang perempuan bernama Rina. Ia mencari di internet: 'Rina'. Ia menemukan berita lama: 'Rina Hilang Misterius.' Di foto berita itu, ada seorang lelaki yang mirip dirinya. Nama lelaki itu: Adi.",
+            "Bima menatap foto itu lama. Wajah itu mirip dirinya, tetapi lebih muda. Ia mencari informasi tentang Adi. Ia menemukan bahwa Adi adalah suami Rina.",
+            "Mereka hilang bersama sepuluh tahun lalu. Polisi menduga mereka kabur bersama. Tetapi tidak ada jejak mereka."
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Adi",
+          "paragraphs": [
+            "Bima menemukan laporan kecelakaannya. Ia ditemukan di pinggir jalan, tidak sadar, tanpa identitas. Rumah sakit memberinya nama 'Bima' karena tidak ada yang mengklaimnya. Sinta, yang bekerja di rumah sakit itu, merawatnya dan kemudian menikahinya. Bima menyadari: Sinta bukan istrinya. Sinta adalah orang yang memberinya nama.",
+            "Bima bertanya kepada Sinta. Perempuan itu menangis. 'Aku menemukanmu di rumah sakit. Kau tidak ingat apa-apa. Aku memberimu nama.",
+            "Aku memberimu hidup.' Bima terdiam. 'Kau memberiku nama Bima. Kau memberiku hidup yang bukan milikku.' Sinta menunduk. 'Aku hanya ingin kau bahagia.'"
+          ]
+        },
+        {
+          "number": 5,
+          "title": "Kecelakaan",
+          "paragraphs": [
+            "Bima memutuskan mencari Rina. Ia mengunjungi rumah lama mereka, bertemu dengan tetangga, mencari jejak. Ia menemukan bahwa Rina tidak hilang. Ia meninggal dalam kecelakaan yang sama. Mobil mereka tergelincir di jalan basah. Rina meninggal di tempat. Adi selamat, tetapi kehilangan ingatan.",
+            "Di makam Rina, Bima berdiri lama. Ia tidak ingat wajah perempuan itu, tetapi ia merasa kehilangan yang besar.",
+            "Ia meletakkan bunga di atas makam. 'Maafkan aku,' katanya. 'Aku tidak ingat siapa kau. Tapi aku tahu aku mencintaimu.'"
+          ]
+        },
+        {
+          "number": 6,
+          "title": "Sinta",
+          "paragraphs": [
+            "Bima pulang ke rumah Sinta. 'Aku bukan Bima,' katanya. 'Aku Adi. Tapi aku tidak ingat hidupku sebagai Adi. Aku hanya ingat hidupku sebagai Bima.' Sinta menunduk. 'Kau mau pergi?' Bima menggeleng. 'Aku tidak punya tempat untuk pergi. Aku hanya ingin jujur.'",
+            "Mereka duduk bersama, membicarakan masa depan. Bima—atau Adi—tidak lagi merasa seperti orang asing. Ia merasa seperti orang yang baru belajar mengenal dirinya sendiri.",
+            "'Aku akan tetap menjadi Bima,' katanya. 'Tapi aku akan mengingat Adi. Aku akan mengingat Rina. Aku akan mengingat semuanya.'"
+          ]
+        },
+        {
+          "number": 7,
+          "title": "Mencari Rina",
+          "paragraphs": [
+            "Bima mulai menulis buku harian. Setiap hari, ia menulis apa yang ia ingat: tentang Rina, tentang Dina, tentang hidupnya yang hilang. Ia juga menulis tentang Sinta, tentang kebaikannya, tentang kesalahannya. Ia menulis semuanya, tanpa menghakimi.",
+            "Suatu hari, ia menemukan foto lama di laci Sinta: foto dirinya di rumah sakit, tidak sadar, dengan nama 'Bima' di gelang tangannya.",
+            "Di belakang foto itu, Sinta menulis: 'Aku menemukanmu. Aku tidak tahu siapa kau. Tapi aku ingin kau hidup.' Bima menatap foto itu lama. Ia tidak marah. Ia hanya merasa sedih."
+          ]
+        },
+        {
+          "number": 8,
+          "title": "Nama Sendiri",
+          "paragraphs": [
+            "Bertahun-tahun kemudian, Bima dan Sinta masih bersama. Mereka tidak lagi berpura-pura bahwa Bima adalah Bima. Mereka hidup dengan jujur: Bima adalah Adi yang kehilangan ingatan, dan Sinta adalah perempuan yang memberinya hidup baru. Mereka saling menjaga.",
+            "Suatu hari, Bima mengunjungi makam Rina lagi. Ia membawa bunga dan sebuah buku. 'Aku menulis buku tentang kita,' katanya.",
+            "'Tentang Rina, tentang Dina, tentang hidup yang hilang.' Ia meletakkan buku itu di atas makam. 'Aku tidak ingat semuanya. Tapi aku ingat cukup.' Ia berdiri lama, lalu pulang."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pt-09",
+      "title": "Rekaman Pengakuan",
+      "author": "Sekar Ayuningtyas",
+      "genre": "Psychological Thriller",
+      "tagline": "Kau mengaku. Tapi apakah kau benar-benar melakukannya?",
+      "synopsis": "Seorang lelaki mengaku membunuh tetangganya di depan kamera. Tetapi ketika polisi memeriksa, bukti menunjukkan ia tidak mungkin melakukannya. Apakah ia berbohong, atau ia benar-benar percaya ia melakukannya?",
+      "featured": false,
+      "accentIndex": 2,
+      "chapters": [
+        {
+          "number": 1,
+          "title": "Pengakuan",
+          "paragraphs": [
+            "Video itu viral dalam semalam. Seorang lelaki duduk di depan kamera, wajahnya pucat, dan berkata, 'Aku membunuh tetangga saya. Namanya Pak Hasan. Aku membunuhnya kemarin malam.' Ia menjelaskan detail: bagaimana ia masuk ke rumah, bagaimana ia membunuh, bagaimana ia membuang tubuh. Polisi segera menangkapnya. Namanya Joko, seorang guru sekolah dasar.",
+            "Polisi memeriksa rumah Joko. Tidak ada bukti. Tidak ada darah, tidak ada senjata, tidak ada tubuh.",
+            "CCTV di jalan menunjukkan Joko berada di rumahnya sepanjang malam. Ia tidak pernah keluar. Tetapi Joko bersikeras. 'Aku melakukannya. Aku ingat semuanya.'"
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Bukti yang Bertentangan",
+          "paragraphs": [
+            "Polisi memanggil psikiater untuk memeriksa Joko. Dr. Wulan mewawancarainya. 'Ceritakan apa yang kau ingat,' kata Wulan. Joko bercerita dengan detail: warna dinding rumah Pak Hasan, bau dapur, suara televisi. Wulan mencatat. 'Apakah kau yakin itu ingatanmu?' Joko mengangguk. 'Aku yakin.'",
+            "Wulan menemukan bahwa Joko menderita gangguan ingatan. Ia sering bermimpi tentang hal-hal yang tidak pernah terjadi, dan mimpi itu terasa nyata.",
+            "Joko bercerita tentang mimpi berulang: ia berdiri di depan rumah Pak Hasan, memegang pisau, dan masuk. Setiap malam, mimpi itu semakin nyata. Joko mulai percaya ia benar-benar melakukannya."
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Psikiater",
+          "paragraphs": [
+            "Polisi menemukan Pak Hasan masih hidup. Ia mengungsi ke rumah saudaranya karena takut. 'Ia tidak pernah menyakitiku,' kata Pak Hasan. 'Tapi ia sering menatapku dengan aneh. Seperti ia ingin melakukan sesuatu.' Joko mendengar ini dan terdiam. 'Tapi aku ingat...' katanya. 'Aku ingat aku membunuhnya.'",
+            "Wulan menggali lebih dalam. Joko ternyata pernah mengalami trauma: ia menyaksikan ayahnya membunuh ibunya ketika ia masih kecil. Ia tidak membunuh Pak Hasan.",
+            "Ia hanya membunuh seseorang dalam mimpinya, seseorang yang mirip ayahnya. Joko menangis. 'Jadi aku tidak membunuh siapa-siapa?' Wulan mengangguk. 'Kau tidak membunuh siapa-siapa. Tapi kau perlu bantuan.'"
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Mimpi",
+          "paragraphs": [
+            "Joko menjalani terapi. Perlahan, mimpi itu memudar. Ia mulai bisa tidur nyenyak. Ia meminta maaf kepada Pak Hasan. Lelaki tua itu memaafkannya. 'Kau hanya sakit,' katanya. 'Aku tidak marah.' Joko kembali mengajar. Ia tidak lagi berdiri di depan rumah Pak Hasan.",
+            "Suatu hari, Joko merekam video baru. 'Aku pernah mengaku membunuh seseorang,' katanya. 'Aku salah. Aku sakit. Aku sudah berobat.",
+            "Kalau kau punya mimpi yang membuatmu percaya hal buruk, jangan diam. Cari bantuan.' Video itu tidak viral. Tetapi beberapa orang yang menontonnya mengirim pesan terima kasih."
+          ]
+        },
+        {
+          "number": 5,
+          "title": "Korban yang Hidup",
+          "paragraphs": [
+            "Wulan menulis makalah tentang kasus Joko. Ia berjudul 'Pengakuan Palsu dan Trauma Masa Kecil'. Makalah itu dipublikasikan di jurnal psikologi. Beberapa psikiater lain menghubunginya, tertarik pada kasus serupa. Wulan mulai menerima pasien dengan gejala yang sama.",
+            "Suatu hari, seorang perempuan datang kepadanya. 'Aku mengaku membunuh suamiku,' katanya. 'Tapi polisi bilang aku tidak melakukannya.' Wulan menatapnya.",
+            "'Ceritakan apa yang kau ingat.' Perempuan itu mulai bercerita, dan Wulan mendengarkan dengan sabar. Ia tahu, di balik pengakuan itu, ada sesuatu yang lebih dalam."
+          ]
+        },
+        {
+          "number": 6,
+          "title": "Kebenaran Joko",
+          "paragraphs": [
+            "Joko menjadi relawan di komunitas kesehatan mental. Ia berbagi cerita tentang pengalamannya. 'Aku pernah percaya aku pembunuh,' katanya. 'Tapi aku belajar bahwa ingatan bisa menipu. Yang penting adalah berani bertanya dan mencari bantuan.' Orang-orang mendengarkannya dengan penuh perhatian.",
+            "Suatu hari, seorang lelaki muda datang kepadanya. 'Aku punya mimpi yang sama setiap malam,' katanya. 'Aku membunuh seseorang.' Joko menatapnya.",
+            "'Aku pernah di posisimu,' katanya. 'Mari kita bicara.' Mereka duduk bersama, dan Joko mendengarkan. Ia tahu bagaimana rasanya terjebak dalam mimpi yang terasa nyata."
+          ]
+        },
+        {
+          "number": 7,
+          "title": "Pengobatan",
+          "paragraphs": [
+            "Bertahun-tahun kemudian, Joko pensiun dari mengajar. Ia menghabiskan waktunya untuk menulis buku tentang pengalamannya. Buku itu berjudul 'Aku Tidak Membunuh Siapa-siapa'. Buku itu menjadi bestseller, bukan karena sensasional, tetapi karena jujur.",
+            "Suatu hari, ia menerima surat dari Pak Hasan. 'Aku sudah membaca bukumu,' tulisnya. 'Aku bangga padamu. Kau berani mengakui kesalahanmu.",
+            "Itu bukan hal mudah.' Joko melipat surat itu dan menyimpannya di laci. Ia menatap jendela. Di luar, hujan turun, dan ia merasa tenang."
+          ]
+        },
+        {
+          "number": 8,
+          "title": "Rekaman Baru",
+          "paragraphs": [
+            "Joko meninggal pada usia tujuh puluh tahun, dikelilingi keluarganya. Di meja samping tempat tidurnya, ada buku harian yang terbuka. Halaman terakhir berisi tulisan: 'Aku pernah percaya aku pembunuh. Tapi aku belajar bahwa aku hanya manusia. Manusia bisa salah. Manusia bisa sembuh. Itu yang penting.'",
+            "Wulan datang ke pemakaman. Ia meletakkan bunga di atas makam. 'Terima kasih sudah berbagi ceritamu,' katanya. 'Kau sudah menolong banyak orang.' Ia berdiri lama, lalu pulang.",
+            "Di kantornya, ia membuka makalah tentang Joko. Ia menambahkan satu kalimat di akhir: 'Kesembuhan dimulai ketika seseorang berani berkata, aku butuh bantuan.'"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pt-10",
+      "title": "Pintu yang Terkunci dari Dalam",
+      "author": "Bagas Prasetyo",
+      "genre": "Psychological Thriller",
+      "tagline": "Kau yakin kau tidak menguncinya sendiri?",
+      "synopsis": "Seorang perempuan terbangun di kamar yang terkunci dari dalam. Tidak ada jendela, tidak ada jalan keluar. Ia mulai mencurigai suaminya, tetapi semakin ia mencari, semakin ia ragu pada ingatannya sendiri.",
+      "featured": false,
+      "accentIndex": 5,
+      "chapters": [
+        {
+          "number": 1,
+          "title": "Terkunci",
+          "paragraphs": [
+            "Nadia terbangun di kamar tidur. Pintu terkunci. Jendela tertutup rapat. Ia mencoba membuka pintu, tetapi gagangnya tidak bergerak. Ia berteriak, tetapi tidak ada yang menjawab. Di meja samping tempat tidur, ada segelas air dan selembar kertas: 'Jangan keluar. Kau tidak aman di luar.'",
+            "Nadia menatap kertas itu lama. Tulisan itu mirip tulisannya sendiri. Ia mencoba mengingat apa yang terjadi. Ia ingat Arman pergi ke luar kota untuk pekerjaan.",
+            "Ia ingat mereka bertengkar sebelum ia pergi. Tetapi ia tidak ingat mengapa pintu ini terkunci. Apakah Arman yang menguncinya? Atau ia sendiri?"
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Suami",
+          "paragraphs": [
+            "Nadia mulai mengingat hal-hal yang aneh. Ia ingat pernah mengunci pintu ini sebelumnya. Ia ingat Arman pernah marah besar, memukul dinding, dan berkata, 'Kau tidak akan pergi ke mana-mana.' Tetapi apakah itu nyata? Atau hanya imajinasinya?",
+            "Ia menemukan buku catatan di laci. Tulisan tangannya sendiri. Halaman pertama: 'Aku takut. Arman marah lagi.' Halaman berikutnya: 'Aku sudah mencoba pergi.",
+            "Ia selalu menemukanku.' Halaman terakhir: 'Aku akan mengunci diriku sendiri. Setidaknya di sini aku aman.' Nadia menatap catatan itu lama. Ia yang mengunci pintu ini. Bukan Arman."
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Ingatan yang Cacat",
+          "paragraphs": [
+            "Nadia menatap catatan itu lama. Ia yang mengunci pintu ini. Bukan Arman. Ia mengunci dirinya sendiri karena takut. Ia lupa karena trauma. Tetapi sekarang ia ingat. Dan ia tahu ia harus keluar.",
+            "Ia mencari kunci di seluruh kamar. Ia menemukannya di bawah kasur, tersembunyi di antara buku-buku. Ia memasukkan kunci ke lubang, memutarnya.",
+            "Pintu terbuka. Di luar, rumah sunyi. Arman belum pulang. Nadia mengambil tas dan ponselnya, lalu berjalan keluar rumah."
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Catatan",
+          "paragraphs": [
+            "Nadia melapor ke polisi. Ia menunjukkan catatan dan bukti kekerasan yang ia simpan: foto-foto memar, rekaman suara Arman yang mengancam. Polisi menangkap Arman di bandara. Ia mengaku pernah mengancam Nadia, tetapi ia menyangkal pernah memukulnya. Nadia tidak peduli. Ia sudah bebas.",
+            "Nadia pindah ke apartemen kecil. Pintunya tidak pernah dikunci dari dalam. Setiap malam, ia menulis di buku catatan: 'Aku aman.",
+            "Aku bebas.' Suatu hari, ia bertemu dengan perempuan lain yang tampak ketakutan. Nadia mendekatinya. 'Kau butuh bantuan?' tanyanya. Perempuan itu menatapnya, lalu mengangguk."
+          ]
+        },
+        {
+          "number": 5,
+          "title": "Kebenaran",
+          "paragraphs": [
+            "Nadia membantu perempuan itu melapor. Ia menemani ke polisi, ke rumah sakit, ke pengadilan. Ia belajar bahwa kekerasan dalam rumah tangga bukan hal yang memalukan. Ia belajar bahwa berbicara adalah langkah pertama.",
+            "Suatu hari, ia diundang ke sebuah acara untuk berbagi cerita. Ia berdiri di depan banyak orang dan berkata, 'Aku pernah mengunci diriku sendiri karena takut.",
+            "Aku pikir itu satu-satunya cara untuk aman. Tapi aku salah. Cara untuk aman adalah keluar dan mencari bantuan.'"
+          ]
+        },
+        {
+          "number": 6,
+          "title": "Kunci",
+          "paragraphs": [
+            "Nadia membuka komunitas kecil untuk perempuan yang mengalami kekerasan. Ia menyediakan tempat tinggal sementara, pendampingan hukum, dan dukungan emosional. Komunitas itu tumbuh dari mulut ke mulut. Banyak perempuan datang, banyak yang pergi dengan kehidupan baru.",
+            "Suatu malam, ia duduk di kantor komunitas, menatap foto-foto perempuan yang pernah ia bantu. Ia merasa lelah, tetapi juga merasa penuh.",
+            "Ia menulis di buku hariannya: 'Aku tidak bisa mengubah masa laluku. Tapi aku bisa mengubah masa depan orang lain.'"
+          ]
+        },
+        {
+          "number": 7,
+          "title": "Melapor",
+          "paragraphs": [
+            "Bertahun-tahun kemudian, Nadia menikah dengan seorang lelaki yang baik. Ia tidak lagi takut pada pintu yang terkunci. Ia tidak lagi takut pada suara keras. Ia belajar bahwa cinta tidak seharusnya menyakiti.",
+            "Suatu hari, ia menerima surat dari Arman, yang masih di penjara. 'Aku minta maaf,' tulisnya. 'Aku tahu itu tidak cukup.",
+            "Tapi aku ingin kau tahu aku sudah berubah.' Nadia membaca surat itu, lalu menyimpannya di laci. Ia tidak membalas. Ia sudah memaafkan, tetapi ia tidak perlu kembali."
+          ]
+        },
+        {
+          "number": 8,
+          "title": "Pintu Baru",
+          "paragraphs": [
+            "Nadia menua dengan tenang. Ia dikelilingi keluarga dan teman-teman. Setiap malam, ia menulis di buku hariannya: 'Aku aman. Aku bebas.' Ia menulis kalimat itu setiap malam, bukan karena ia takut, tetapi karena ia ingin mengingatkan dirinya sendiri bahwa kebebasan itu nyata.",
+            "Suatu malam, cucunya bertanya, 'Nek, kenapa Nenek selalu menulis kalimat itu?' Nadia tersenyum. 'Karena dulu Nenek pernah lupa bahwa Nenek bebas,' katanya.",
+            "'Sekarang Nenek tidak mau lupa lagi.' Cucunya mengangguk, lalu memeluknya. Nadia menutup buku hariannya dan mematikan lampu. Malam itu, ia tidur nyenyak."
+          ]
+        }
+      ]
+    }
+  ]
+}
