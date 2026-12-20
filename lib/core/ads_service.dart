@@ -1,17 +1,19 @@
 import 'dart:io';
-
 import 'package:flutter/foundation.dart';
 import 'package:google_mobile_ads/google_mobile_ads.dart';
 
 class AdIds {
-  static const String androidBannerTest =
-    'ca-app-pub-3940256099942544/6300978111';
+  static const String bannerUnitId =
+      'ca-app-pub-6762612124671787/7498519824';
 
-static const String androidInterstitialTest =
-    'ca-app-pub-3940256099942544/1033173712';
+  static const String interstitialUnitId =
+      'ca-app-pub-6762612124671787/5770505184';
 
-  static const String bannerUnitId = androidBannerTest;
-  static const String interstitialUnitId = androidInterstitialTest;
+  static const String nativeUnitId =
+      'ca-app-pub-6762612124671787/4265851825';
+
+  static const String appOpenUnitId =
+      'ca-app-pub-6762612124671787/5438498547';
 }
 
 class AdsService {
@@ -26,7 +28,6 @@ class AdsService {
   static const int _chaptersBetweenAds = 4;
   static const Duration _minInterval = Duration(minutes: 6);
 
-  // Mencegah bab yang sama dihitung berkali-kali.
   static final Set<String> _countedChapters = {};
 
   static Future<void> init() async {
@@ -36,6 +37,7 @@ class AdsService {
     try {
       await MobileAds.instance.initialize();
       _initialized = true;
+      debugPrint('AdMob berhasil diinisialisasi.');
       _loadInterstitial();
     } catch (e) {
       debugPrint('AdMob init error: $e');
@@ -60,28 +62,31 @@ class AdsService {
         onAdLoaded: (ad) {
           _interstitial = ad;
           _loadingInterstitial = false;
+          debugPrint('Interstitial berhasil dimuat.');
           _tryShowInterstitial();
         },
         onAdFailedToLoad: (error) {
           _loadingInterstitial = false;
-          debugPrint('Interstitial load failed: $error');
+          debugPrint('Interstitial gagal dimuat: $error');
         },
       ),
     );
   }
 
-  /// Dipanggil ketika bab dibuka.
-  /// Setiap kombinasi cerita dan nomor bab hanya dihitung sekali.
-  static void onChapterOpened(String storyId, int chapterNumber) {
+  static void onChapterOpened(
+    String storyId,
+    int chapterNumber,
+  ) {
     if (!_initialized) return;
 
     final key = '$storyId:$chapterNumber';
-
     if (!_countedChapters.add(key)) return;
 
     _chaptersSinceLastAd++;
+
     debugPrint(
-      'Bab unik dibuka: $_chaptersSinceLastAd/$_chaptersBetweenAds',
+      'Bab unik dibuka: '
+      '$_chaptersSinceLastAd/$_chaptersBetweenAds',
     );
 
     _tryShowInterstitial();
@@ -89,7 +94,6 @@ class AdsService {
 
   static void _tryShowInterstitial() {
     if (!_initialized || _showingInterstitial) return;
-
     if (_chaptersSinceLastAd < _chaptersBetweenAds) return;
 
     final now = DateTime.now();

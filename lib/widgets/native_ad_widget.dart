@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:google_mobile_ads/google_mobile_ads.dart';
+import '../core/ads_service.dart';
 
 class NativeAdWidget extends StatefulWidget {
   final bool enabled;
@@ -16,9 +17,6 @@ class NativeAdWidget extends StatefulWidget {
 class _NativeAdWidgetState extends State<NativeAdWidget> {
   NativeAd? _ad;
   bool _loaded = false;
-
-  static const String _testNativeId =
-      'ca-app-pub-3940256099942544/2247696110';
 
   @override
   void initState() {
@@ -38,7 +36,7 @@ class _NativeAdWidgetState extends State<NativeAdWidget> {
     if (_ad != null) return;
 
     final ad = NativeAd(
-      adUnitId: _testNativeId,
+      adUnitId: AdIds.nativeUnitId,
       factoryId: 'talesManorNative',
       request: const AdRequest(),
       listener: NativeAdListener(
