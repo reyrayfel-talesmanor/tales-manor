@@ -22,6 +22,7 @@ void main() async {
 await AdsService.init();
 
 runApp(TalesManorApp(state: state));
+}
 
 class TalesManorApp extends StatelessWidget {
   final AppState state;
