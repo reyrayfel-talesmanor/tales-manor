@@ -18,11 +18,10 @@ void main() async {
 
   final state = AppState();
   await state.init();
-  // AdMob diinisialisasi tanpa memblokir UI.
-  AdsService.init();
+  // Tunggu AdMob selesai diinisialisasi sebelum UI dibuat.
+await AdsService.init();
 
-  runApp(TalesManorApp(state: state));
-}
+runApp(TalesManorApp(state: state));
 
 class TalesManorApp extends StatelessWidget {
   final AppState state;
