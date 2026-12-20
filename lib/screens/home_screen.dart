@@ -4,6 +4,7 @@ import '../core/theme.dart';
 import '../models/story.dart';
 import '../state/app_state.dart';
 import '../widgets/banner_ad_widget.dart';
+import '../widgets/native_ad_widget.dart';
 import '../widgets/story_cover.dart';
 import 'genre_screen.dart';
 import 'reader_screen.dart';
@@ -142,6 +143,14 @@ class HomeScreen extends StatelessWidget {
                   );
                 },
               ),
+            ),
+          ),
+
+          // Native Ad
+          SliverToBoxAdapter(
+            child: Padding(
+              padding: const EdgeInsets.only(top: 22),
+              child: NativeAdWidget(enabled: state.adsEnabled),
             ),
           ),
 
