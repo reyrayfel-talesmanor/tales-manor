@@ -1,0 +1,845 @@
+{
+  "genre": "Mystery",
+  "stories": [
+    {
+      "id": "my-01",
+      "title": "Surat from 1927",
+      "author": "Aksara Wening",
+      "genre": "Mystery",
+      "tagline": "Surat was written for someone who had not yet been born.",
+      "synopsis": "An archivist finds an old letter behind a painting that mentions his own name, even though the letter was written in 1927. He begins to investigate and discovers a family secret that has been buried for almost a century.",
+      "featured": true,
+      "accentIndex": 3,
+      "chapters": [
+        {
+          "number": 1,
+          "title": "Old Painting",
+          "paragraphs": [
+            "Rani has been working for three years in the city museum's restoration room, a cramped room downstairs that smells of wood oil and lime. The task is simple: clean, repair and keep old paintings from rotting over time. That afternoon, he took down a portrait of a woman from the iron rack, the canvas was cracked in several corners, and the frame had heavy dust.",
+            "He cleaned the canvas with cotton wool and a special liquid, slowly, like wiping an old wound. When he reached the back, his fingertips touched something hard between the wooden frames.",
+            "A small envelope, yellow and fragile, was tucked there. On the front, in faded ink, was written a single name: 'For Rani.'"
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Fill in Surat",
+          "paragraphs": [
+            "Rani sat in a folding chair, holding the envelope in both hands. He opened it carefully, afraid the paper would tear. Inside was a letter, folded three times, in neat, italic handwriting. Date in upper right corner: August 12, 1927.",
+            "'To the unborn Rani,' the first line reads. Rani reread the sentence three times. He felt cold spreading from the nape of his neck.",
+            "The Surat mentions a house on Kenanga Street, a key hidden under the third stone from the front door, and a secret which, says the author, 'must not be buried with me.'"
+          ]
+        },
+        {
+          "number": 3,
+          "title": "House on Jalan Kenanga",
+          "paragraphs": [
+            "The next morning, Rani looks for Street Kenanga on the city map. The road exists, in an old area that people have almost forgotten. The house still stands: the walls are peeling, the fence is tilted, and the trees in the yard grow wild and cover the windows. There's no name on the mailbox, just cobwebs.",
+            "He removed the third stone from the front door, and beneath it, wrapped in a shabby cloth, was a rusty iron key. The key opened an old cupboard in the back room, the door of which was sealed shut by plant roots.",
+            "In the cupboard, Rani found a leather-bound diary and a stack of family photos that had faded to brown."
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Family Secrets",
+          "paragraphs": [
+            "Rani took the diary home and read it until midnight. Its pages tell the story of a man who disappeared in 1927, his own great-grandfather. According to the note, he did not leave his family. He was murdered, and the murderer was someone sitting at the same dining table.",
+            "On the last page, there was a single name written with deep pen pressure, almost tearing the paper: 'Surya.' Rani stared at the name for a long time.",
+            "Surya is the name of his grandfather, the old man who is still alive, who every Eid sends him an envelope filled with money and a short message: 'Take care of your health, my grandson.'"
+          ]
+        },
+        {
+          "number": 5,
+          "title": "Grandpa",
+          "paragraphs": [
+            "Rani traveled four hours to the town where his grandfather lived. The old man opened the door with a stick in hand, and when he saw the diary in Rani's hand, his face turned pale. He sat slowly in the rocking chair, staring at the book like he was looking at a ghost.",
+            "'I didn't kill him,' he said finally, his voice hoarse. 'I just... hid the body.' He said that Rani's great-grandfather died of illness, but his family accused young Surya.",
+            "'I'm scared. I panicked. I'm still twenty years old.' Rani stared at his grandfather for a long time. 'Why didn't you report it?' Kakeknya looked down. 'I'm scared. And after that, I was too embarrassed to admit it.'"
+          ]
+        },
+        {
+          "number": 6,
+          "title": "Lost Tomb",
+          "paragraphs": [
+            "Rani's grandfather took him behind the old house, under a mango tree whose trunk was as big as a drum. The soil there looked darker and looser than the surrounding area. Kakeknya pointed with his stick, then sat down on a stone bench, unable to dig.",
+            "Rani dug himself, slowly, until his shovel hit something hard. Bones, wrapped in rotting cloth, and a family ring still gleaming faintly in the dirt.",
+            "Kakeknya cried silently, his shoulders shaking. 'I'm sorry,' he said. 'I should have been brave.'"
+          ]
+        },
+        {
+          "number": 7,
+          "title": "Truth",
+          "paragraphs": [
+            "Rani report to authorities. They examined the bones and confirmed, through rings and old medical records, that it was indeed his great-grandfather. The case was reopened after almost a hundred years, and the name Surya was listed on the file as the witness who hid the body.",
+            "Rani's grandfather was tried, but because of his age and because he did not kill, he received only a light sentence. In the courtroom, Rani stands next to him.",
+            "'You've kept this secret for too long,' he said. 'Now we can make peace.' Kakeknya nodded, her tears falling onto the tile floor."
+          ]
+        },
+        {
+          "number": 8,
+          "title": "Surat Last",
+          "paragraphs": [
+            "A week after the trial, Rani cleaned out the diary once again. On the back cover, he felt that there was something thick under the layer of leather. He opened the stitching carefully, and found another letter, folded very small, written by his great-grandmother.",
+            "'Thank you for finding the truth,' it read. 'I wrote this letter because I knew you would be a brave person.' Rani kept the letter in his wallet.",
+            "Whenever she had doubts, she read it again, and she knew she was part of a long chain of brave women."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "my-02",
+      "title": "Jam which Stops at 3:17",
+      "author": "Nara Sastrawijaya",
+      "genre": "Mystery",
+      "tagline": "Every night, the clock stops at the same time.",
+      "synopsis": "An antique clock in the old house stops at 3:17 every night. A young man who inherits the house discovers that the clock points to the time a crime occurred, and he must solve a fifty-year-old mystery.",
+      "featured": false,
+      "accentIndex": 3,
+      "chapters": [
+        {
+          "number": 1,
+          "title": "Jam Antique",
+          "paragraphs": [
+            "Dimas inherited his grandmother's house in the village, a wooden house with a wide terrace and a kitchen that still smelled of wood smoke. In the living room, on the wall facing the door, hung a large antique wall clock, with a worn brass pendulum and Roman numerals.",
+            "The Jam beats regularly, like a patient heart. But every night, at exactly 3:17, it stops. The second hand froze, the pendulum stood still, and the whole house seemed to hold its breath.",
+            "A few minutes later, the clock ticked again, as if nothing had ever happened. Dimas took it to the repairman. 'This Jam isn't broken,' the repairman said, scratching his chin. 'He just... stopped.'"
+          ]
+        },
+        {
+          "number": 2,
+          "title": "The first night",
+          "paragraphs": [
+            "Dimas decided to stay up late. He sat on the sofa with a blanket and a flask of coffee, staring at the clock without blinking. Pukul 3:16, he tensed. Pukul 3:17, clock stopped. The air in the room suddenly felt cold, as if a window had been opened behind him.",
+            "Then he heard a voice whispering from the kitchen. Not a clear sound, just a swish of words that couldn't be caught. Dimas turned on the light and walked into the kitchen.",
+            "There's no one. But on the table, there was a cup of coffee that was still warm, with thin steam rising slowly. He stared at the cup for a long moment, then turned to the clock. The needle was ticking again."
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Citizen Stories",
+          "paragraphs": [
+            "In the morning, Dimas went around the village and asked about his grandmother. An old woman who was drying rice stopped, wiped her hands on a cloth, and said, 'Your grandmother used to have a friend, her name was Pak Tono. He disappeared fifty years ago. People said he went into town, but no one ever saw him again.'",
+            "'That night,' he continued, 'the clock at your grandmother's house stopped at 3:17. Since then, the clock has always stopped at the same time.' Dimas looked at the watch on his own wrist.",
+            "He started to get suspicious. What really happened at 3:17, fifty years ago?"
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Grandma's Diary",
+          "paragraphs": [
+            "Dimas looks for her grandmother's diary. He found it in the attic, in a wooden chest locked with a small padlock, under a pile of sarongs. The pages are written in neat, italic letters, like the writing of someone who is used to writing quickly.",
+            "The last page is dated the evening when Pak Tono disappeared: 'He came again this evening. I'm scared.",
+            "I have to do something.' On the next page, the writing was different, bigger and shakier: 'I've done it. Now he won't come back.' Dimas closed the book. His hands were cold."
+          ]
+        },
+        {
+          "number": 5,
+          "title": "Bones in the Well",
+          "paragraphs": [
+            "Dimas found an old well behind the house, boarded up and overgrown with weeds. He peered in, and at the dark bottom, there was something gleaming, like metal catching the light. He called several residents to help drain the well.",
+            "They found human bones, wrapped in rotting cloth, and a pocket watch that stopped at 3:17.",
+            "Dimas held the pocket watch with trembling hands. He knows who the owner is. On the back, the initials are engraved: 'T.'"
+          ]
+        },
+        {
+          "number": 6,
+          "title": "Grandmother's Confession",
+          "paragraphs": [
+            "That night, Dimas read her grandmother's diary once again, down to the pages she had not yet turned to. Between the two sticky pages, there was a neatly folded letter. 'Pak Tono tried to hurt me,' his grandmother wrote. 'I defended myself. I didn't mean to kill him.'",
+            "'I buried him in the well. I never told anyone. I apologize.' Dimas sat on the floor, holding the letter. His grandmother died ten years ago.",
+            "No one can be judged. He stared at the clock on the wall in the living room, which was ticking quietly, and felt like he had just met his grandmother for the first time."
+          ]
+        },
+        {
+          "number": 7,
+          "title": "Truth",
+          "paragraphs": [
+            "Dimas reported to the police. They examined the bone and determined, through dental records and a pocket watch, that it was Pak Tono. Pak Tono's family, who still lived in the next village, came to Dimas's house. They cried, but were also grateful.",
+            "'We've waited fifty years,' said the child Pak Tono, who was already gray-haired. Dimas handed them the pocket watch.",
+            "'It's his,' he said. The woman received it with both hands, as if receiving something holy."
+          ]
+        },
+        {
+          "number": 8,
+          "title": "The Beating Jam",
+          "paragraphs": [
+            "After Pak Tono's funeral, the wall clock in Dimas's house never stopped again. It beats regularly, like a calm heart. Dimas remained in the house, looked after the clock, cleaned it every week with a soft cloth.",
+            "One night, he woke up and saw the clock showing 3:17. He waited, but the clock was ticking. He smiled.",
+            "'It's finished,' he said. The Jam ticked, as if in answer. Outside, the village breeze blew gently, and the house felt warmer than before."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "my-03",
+      "title": "Doorless Library",
+      "author": "Rendra Mahesa",
+      "genre": "Mystery",
+      "tagline": "Buku-the book is waiting for the right reader.",
+      "synopsis": "A student finds an old library that has no doors, only windows. Inside, there were books that were not recorded in any catalogue, and each book contained a story about someone who had not yet died.",
+      "featured": false,
+      "accentIndex": 4,
+      "chapters": [
+        {
+          "number": 1,
+          "title": "Strange Library",
+          "paragraphs": [
+            "Arif got lost in the back alley of campus, between the moss-covered walls and the clothesline hanging overhead. At the end of the alley, he saw an old building with the words 'Library' above the door, the letters faded. But there is no door. Only the tall windows were open, like a gaping mouth.",
+            "Arif climbed out the window, and when his feet touched the floor, he was stunned. The bookshelves rose to the ceiling, lined up tightly without any gaps.",
+            "There were no librarians, no reading tables, no lamps. Just books, thousands of books, and dust dancing in the beams of light from the windows."
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Buku Untitled",
+          "paragraphs": [
+            "Arif took a book from a nearby shelf. The cover is blank, no title, no author's name. He opened it. The first page contains the name: 'Siti Aminah, born 1990.' The next page contains a story about Siti's life, from the day he was born until today.",
+            "Arif was surprised. Siti is his classmate, the girl who sits on the bench next to him and always borrows his pen.",
+            "Buku tells things that have not yet happened: Siti will graduate with good grades, Siti will be accepted at his dream company. Arif turned page after page, his hands shaking."
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Reading the Future",
+          "paragraphs": [
+            "On the last page, there was a sentence written that made Arif close the book with a bang: 'Siti will die on March 17, motorbike accident.' Tanggal is only a week away. Arif stared at the book for a long time, then put it back on the shelf with trembling hands.",
+            "The next day, he tried to tell Siti. 'You have to be careful when riding a motorbike,' he said. Siti just laughed.",
+            "'What did you dream about last night?' Arif can't explain. He couldn't say that he read books about his life in a library without doors."
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Changing Destiny",
+          "paragraphs": [
+            "Arif decided to prevent the accident. On March 17, he followed Siti wherever he went. Siti annoyed. 'Why are you following me all the time?' Arif did not answer. He just watched, calculating every step, every intersection.",
+            "That afternoon, Siti wanted to cross the road. A motorbike was speeding from the left, it couldn't be seen because it was covered by a truck.",
+            "Arif pulled Siti's hand, and the motorbike passed without touching. Siti stood on the sidewalk, shocked, staring at Arif. 'You...' Arif sighed. 'You're safe now.'"
+          ]
+        },
+        {
+          "number": 5,
+          "title": "Changed Buku",
+          "paragraphs": [
+            "Arif returns to the library. He opened Siti's book, and the last page had turned: 'Siti will live long. He will be a teacher.' Arif smiled, feeling relieved. He succeeded. But when he turned his head, he saw a new shelf that had never been there before, near the window.",
+            "On the shelf, there was a book with its own name: 'Arif Pratama.' Arif stared at him for a long time.",
+            "He didn't want to open it. But his hand moved on its own, took the book, and opened the first page."
+          ]
+        },
+        {
+          "number": 6,
+          "title": "Buku Arif",
+          "paragraphs": [
+            "First page: 'Arif Pratama, born 2001.' The next page tells of his life, from childhood to today, including the day he grabbed Siti's hand at an intersection. Arif read quickly, down to the last page.",
+            "Last page: 'Arif will die on March 24, for trying to change the fate of others.' Arif closed the book. Tanggal that's tomorrow.",
+            "He sat on the library floor, staring at the towering shelves, and felt like he was surrounded by waiting books."
+          ]
+        },
+        {
+          "number": 7,
+          "title": "Choice",
+          "paragraphs": [
+            "Arif sat in the library all night. He can avoid his death by not leaving the house tomorrow. He could stay in his room, lock the door, and wait for March 25 to come. It's an easy choice. It's a safe choice.",
+            "But he remembered Siti. Jika if he doesn't help Siti, the girl will die. Jika he helps, he dies.",
+            "Arif stared at the book for a long time, then put it back on the shelf. 'I've chosen,' he said. He walked out of the library, closing the window behind him."
+          ]
+        },
+        {
+          "number": 8,
+          "title": "Last Page",
+          "paragraphs": [
+            "The next day, Arif left the house as usual. He didn't shy away. He just went through the day quietly, greeting his neighbors, buying coffee at the shop, and looking up at the clear sky. That afternoon, he saw Siti about to cross. A motorbike drives by. Arif pulled Siti's hand, and the motorbike passed.",
+            "Arif stood on the sidewalk, shocked. He's still alive. He returned to the library and opened his book. The last page has changed: 'Arif will come to life.",
+            "He will be a writer.' Underneath, there was another sentence, written in still-wet ink: 'Thank you for choosing correctly.'"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "my-04",
+      "title": "Code Behind Lukisan",
+      "author": "Sekar Ayuningtyas",
+      "genre": "Mystery",
+      "tagline": "Every stroke holds a message.",
+      "synopsis": "An art curator discovers hidden codes behind the paintings of a painter who mysteriously disappeared. The code leads him to a secret room that holds the truth about the painter's disappearance.",
+      "featured": false,
+      "accentIndex": 3,
+      "chapters": [
+        {
+          "number": 1,
+          "title": "Lukisan Last",
+          "paragraphs": [
+            "Aditya's Lukisan-painting Bagas is exhibited in a city gallery, three years after the painter disappeared without a trace. Dozens of never-before-exhibited works, all dark and shadowy, like fragments of an unfinished dream. Maya, the gallery curator, was tasked with tidying up and arranging the paintings.",
+            "While cleaning one of the paintings, Maya noticed something strange: each painting had a small scratch in the bottom right corner.",
+            "Goresan is not a signature. It looks like deliberate dots and lines, like code. Maya took a photo and enlarged it on the computer screen."
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Goresan Strange",
+          "paragraphs": [
+            "Maya tries to match the pattern with various ciphers. He tried the Caesar cipher, a numeric cipher, until he finally found a pattern that matched: the cipher Morse. The dots and dashes, if read correctly, form letters.",
+            "Goresan in the first painting reads: 'Where the light falls.' Maya stared at the sentence for a long time.",
+            "He turned to the other paintings on the wall, looking for one depicting light. There's one: a painting of a window with sunlight streaming in, illuminating a dusty wooden floor."
+          ]
+        },
+        {
+          "number": 3,
+          "title": "First Clue",
+          "paragraphs": [
+            "Maya examines the window painting. In the bottom right corner, the code Morse reads: 'Under frame.' He dismantled the painting frame carefully, removing the small nails at the back of the canvas. Behind the canvas, there was a small piece of paper neatly folded.",
+            "The paper contained one sentence: 'The secret room is behind the north wall.' Maya looked at the paper, then looked at the other paintings.",
+            "He felt like he was reading a map left behind by someone who didn't want to be found, but also didn't want to be forgotten."
+          ]
+        },
+        {
+          "number": 4,
+          "title": "North Wall",
+          "paragraphs": [
+            "Maya goes to Bagas's old studio, which is now empty and dusty. The north wall of the studio is filled with shelves of paintings, lined from floor to ceiling. Maya moved the shelves one by one, coughing up dust, until he found the hidden door behind them.",
+            "Behind the door, there was a small room with a table, chairs, and a pile of mail. On the table, there was a black-covered notebook.",
+            "First page: 'If you're reading this, it means I'm gone.' Maya sat in the chair, and the chair creaked as if complaining."
+          ]
+        },
+        {
+          "number": 5,
+          "title": "Painter's Confession",
+          "paragraphs": [
+            "The notebook contains Bagas's confession: he imitated another painter's painting and sold it as his own work. He wrote about the nights he spent copying other people's drawings, about the guilt that grew like roots in his chest.",
+            "Last page: 'I'm leaving. I can't live with this lie. I apologize.' Maya closed the book.",
+            "He stared at the paintings on the walls of the small room, all of which were unfinished, and felt like he was looking at someone who was lost in his own work."
+          ]
+        },
+        {
+          "number": 6,
+          "title": "The Lost Painter",
+          "paragraphs": [
+            "Maya is looking for the whereabouts of Bagas. He discovered that the painter lived in a remote village, living a simple life as a farmer, with calloused hands and an old face. Maya came to him. The old man was shocked to see him, his shovel fell to the ground.",
+            "'You found that room?' he asked. Maya nodded. 'I found your confession. Why didn't you report it?' Bagas looked down at the ground he had just dug.",
+            "'I'm scared,' he said. 'I'm afraid of losing the only thing that makes me feel worthy.'"
+          ]
+        },
+        {
+          "number": 7,
+          "title": "Truth",
+          "paragraphs": [
+            "Maya persuades Bagas to confess. He helped Bagas write a confession letter, sat in the modest kitchen until midnight, and submitted it to the gallery. The gallery withdrew all Bagas paintings from the exhibition. Some collectors were angry, but many appreciated his honesty.",
+            "Bagas returned to town, not as a famous painter, but as an honest man. He no longer sells paintings.",
+            "He just painted for himself, in a corner of the small studio he rented, and every night he slept soundly."
+          ]
+        },
+        {
+          "number": 8,
+          "title": "Lukisan New",
+          "paragraphs": [
+            "A year later, Bagas held a small exhibition in a cafe. Lukisan-the painting this time is not a copy. They are his own work: portraits of ordinary people, working hands, tired faces, and light falling on wooden floors.",
+            "In the bottom right corner of each painting, there is a small scratch. Maya smiled. He knew it was code Morse.",
+            "This time, the code read: 'Thank you.' Maya bought one painting, the smallest, and hung it in his study, next to a photo of Bagas smiling."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "my-05",
+      "title": "Second Floor Occupant",
+      "author": "Bagas Prasetyo",
+      "genre": "Mystery",
+      "tagline": "No one had seen him, but all heard his steps.",
+      "synopsis": "In a boarding house, residents on the second floor always hear footsteps above them, even though the boarding house only has two floors. A new student decides to investigate and finds a secret hidden on the roof.",
+      "featured": false,
+      "accentIndex": 2,
+      "chapters": [
+        {
+          "number": 1,
+          "title": "Steps Above",
+          "paragraphs": [
+            "Kos Melati has two floors, the walls are painted light green, and room Bima is on the second floor, at the very end, near the emergency stairs. The first night, he heard footsteps above him. Slowly, steadily, like someone walking back and forth from one end to the other.",
+            "Bima thought it was a third floor resident. But when he asked the boarding house owner, the old woman shook her head. 'There's no third floor, son.",
+            "The roof is flat.' Bima stared at the ceiling of his room. The footsteps could still be heard, slow and regular, like a clock that wouldn't stop."
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Other Occupants",
+          "paragraphs": [
+            "Bima asked another resident. They all heard the steps. 'It's been a long time,' said a student who lived in the next room. 'We're used to it. Sometimes we count them, like counting sheep.' Another resident added, 'There used to be students living in the rooms at the very end. He disappeared. Since then, the move has emerged.'",
+            "Bima curious. He decided to check the roof. He climbed the fire escape, opened a creaking iron door, and emerged onto a flat roof, covered with tin, and hot with the sun.",
+            "There was nothing there, except for a few pots of dead flowers and a small door in the corner of the roof, boarded up."
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Roof",
+          "paragraphs": [
+            "Bima opened the board with difficulty. Behind it, there was a narrow, dark, musty-smelling room. He turned on his cell phone flashlight. Inside, there was a thin mattress, stacks of books, and a diary lying on the floor, its cover dusty.",
+            "Bima opened the diary. The first page contains the name: 'Andi.' He read a few pages, and slowly, he began to understand: Andi was a student who disappeared five years ago.",
+            "He didn't go to another city. He did not return to his village. He was here, in this narrow space, above Bima's room."
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Diary",
+          "paragraphs": [
+            "The last page of the diary was written in shaky letters: 'I can't go out. Pemilik boarding house locked me here. He said I couldn't go because I knew his secret.' Bima reread the sentence. Pemilik boarding? Pak Joko?",
+            "Bima stared at the narrow space. A thin mattress, books, and a small boarded up window.",
+            "He imagined Andi sitting here, all these years, waiting for someone to open the board. He felt cold, and not because of the roof breeze."
+          ]
+        },
+        {
+          "number": 5,
+          "title": "Secret Pak Joko",
+          "paragraphs": [
+            "Bima investigates Pak Joko. He discovered that Pak Joko had been involved in a land fraud case, five years ago, in the next village. Andi is a witness who saw Pak Joko falsify documents. Pak Joko locked him up on the roof to keep him from reporting.",
+            "Bima found evidence in Pak Joko's room, when the man went to the market: fake documents, a key to the roof room, and an old photo of Andi tucked in a drawer.",
+            "Bima took a picture of everything with his cell phone, his hands shaking, then rushed out before Pak Joko returned."
+          ]
+        },
+        {
+          "number": 6,
+          "title": "Report",
+          "paragraphs": [
+            "Bima reported to the police. They searched the boarding house and found enough evidence to arrest Pak Joko. The man admitted. 'I didn't mean to hurt him,' he said. 'I just want him to be quiet. I fed him. I never hit him.'",
+            "The police are looking for Andi. He was found at his brother's house in another city, still alive, but traumatized. He didn't speak for days.",
+            "When he finally spoke, he simply said, 'I never stop hearing footsteps above my head.'"
+          ]
+        },
+        {
+          "number": 7,
+          "title": "Return",
+          "paragraphs": [
+            "Andi went back to the boarding house to get his things. He stared at the rooftop room for a long time, from the open door. 'I'm not coming back here,' he said. 'But I want to thank you.' Bima nodded. 'You don't need to thank me. I just did the right thing.'",
+            "Andi smiled faintly, for the first time in five years. He handed his diary to Bima. 'Keep this,' he said.",
+            "'Just so you don't forget that footsteps on someone's head can mean something.' Bima received the book with both hands."
+          ]
+        },
+        {
+          "number": 8,
+          "title": "Silent Rooftop",
+          "paragraphs": [
+            "Kos Melati is now silent. There were no footsteps on the roof. The new residents never heard anything, and they thought the roof was just an ordinary roof. Bima graduated and moved out, but he visited the boarding house often, just to make sure everything was OK.",
+            "One night, he sat on the roof, looking up at the sky. He opened Andi's diary, read the last page, then closed it.",
+            "He smiled. He knew he had changed someone's life, and he knew those footsteps, now, existed only in his memory."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "my-06",
+      "title": "Key Under Pillow",
+      "author": "Aksara Wening",
+      "genre": "Mystery",
+      "tagline": "Every night, the key appears in a different place.",
+      "synopsis": "A woman finds an old key under her pillow every morning. He doesn't know where it came from, until he discovers that it opens a door in his long-abandoned childhood home.",
+      "featured": false,
+      "accentIndex": 3,
+      "chapters": [
+        {
+          "number": 1,
+          "title": "First Key",
+          "paragraphs": [
+            "Lina woke up and felt something hard under his pillow. He lifted the pillow and found an old, rusty, iron key with a flower-shaped handle. Lina had never seen it before. He put it on the table, then went to sleep again.",
+            "The next morning, the key was again under his pillow. Lina stared at him for a long time. He lived alone in a small apartment, the door locked, the windows locked.",
+            "No one can enter. But the key kept coming back, every night, like something waiting to be remembered."
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Childhood Home",
+          "paragraphs": [
+            "Lina begins to remember her childhood home: the old house in the village, which her family abandoned after her grandmother died. He remembered that there was a door in the back room that was always locked. His grandmother never opened it, even when Lina whined to see what was inside.",
+            "He remembered his grandmother saying, 'Later, when you grow up.' Lina decided to return to the house.",
+            "He brought the key, and he also brought the curiosity he had kept since childhood, like the key kept under his pillow."
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Door Locked",
+          "paragraphs": [
+            "The house still stands, but is decaying. The paint was peeling, the roof leaked in several places, and the front yard was knee-high in grass. Lina walked in, through the dusty living room, into the back room.",
+            "The door was still there, locked with an old rusty padlock. Lina entered the key. The lock opened with a loud click, like something that had been waiting for a long time.",
+            "Inside, there's a small room with a table, chairs, and a pile of letters tied with raffia."
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Grandma's Letter",
+          "paragraphs": [
+            "The letters were written by Lina's grandmother, decades ago. They told her about a man she loved, but couldn't marry. The Lelaki died in the war.",
+            "Grandma Lina keeps her things in this room, like she keeps a part of herself.",
+            "In the final letter, Lina's grandmother wrote: 'I will give this key to my grandson, so he will know that love is never lost.' Lina sat in that chair, reading all the letters, and felt like he was listening to his grandmother speak, quietly, from behind time."
+          ]
+        },
+        {
+          "number": 5,
+          "title": "Emergent Key",
+          "paragraphs": [
+            "Lina realizes: the key appeared under his pillow because his grandmother wanted him to find this room. He sat in the small room, read all the letters, and felt connected to his grandmother, even though she had died long ago.",
+            "On the table, there was a photo of a young man in uniform. On the back it says: 'To my grandson, don't forget.' Lina stared at the photo for a long time.",
+            "The Lelaki smiled, his eyes bright, and Lina felt like he had seen that smile, somewhere, at some time."
+          ]
+        },
+        {
+          "number": 6,
+          "title": "Family Secrets",
+          "paragraphs": [
+            "Lina asked her mother about the man. Ibunya was surprised. 'You found that room?' She sat down, wiped her hands on her apron, and said, 'Your grandmother never talked about it. We only know that she loved someone before Grandpa.'",
+            "Lina shows the photo. Ibunya stared at him for a long time, then said quietly, 'He looks like you.' Lina looked at the photo again.",
+            "Lelaki does look like him, especially around the eyes. He felt like he was looking into a mirror that reflected the past."
+          ]
+        },
+        {
+          "number": 7,
+          "title": "Accept",
+          "paragraphs": [
+            "Lina took the photos and letters home. He put it in the family album, on a blank page, among other photos of his grandmother. Since that day, the key never appeared under his pillow again. Lina keeps it in a jewelry box.",
+            "He felt that his grandmother had calmed down. The secret has been discovered.",
+            "Suatu night, he dreamed of his grandmother, sitting in a back room chair, smiling, and saying, 'Thank you, my granddaughter.' Lina woke up with wet eyes, but his heart was warm."
+          ]
+        },
+        {
+          "number": 8,
+          "title": "New Key",
+          "paragraphs": [
+            "Suatu day, daughter Lina found the key in the jewelry box. 'What key is this, ma'am?' he asked, holding the iron key with both small hands. Lina smiled. 'It's the key to unlocking an old story,' he said.",
+            "She sat down with her daughter and started telling stories about her great-grandmother, about the man in the uniform, about the little room behind the house.",
+            "Outside, the wind blew softly, and Lina felt her grandmother smile, from somewhere, beyond time."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "my-07",
+      "title": "Last Guest",
+      "author": "Nara Sastrawijaya",
+      "genre": "Mystery",
+      "tagline": "Every night, there is one uninvited guest.",
+      "synopsis": "An old hotel by the beach has a mysterious guest who comes every night and leaves before dawn. A new receptionist decides to follow him and finds a secret hidden in the room at the very end.",
+      "featured": false,
+      "accentIndex": 4,
+      "chapters": [
+        {
+          "number": 1,
+          "title": "Night Guest",
+          "paragraphs": [
+            "The Pantai Indah Hotel is old, but still busy with tourists. Sari worked as a night receptionist, sitting behind a scratched wooden desk, staring at the entrance that turned slowly every time a guest arrived.",
+            "Every night, an old man arrives at exactly 11 p.m., books the last room, and leaves before dawn.",
+            "He always paid in cash, never spoke, and never ate. Sari recorded his name in the guest book: 'Pak Hasan.'"
+          ]
+        },
+        {
+          "number": 2,
+          "title": "End Room",
+          "paragraphs": [
+            "Sari curious. He checked the room after the old man left. The room was clean, nothing was left behind, the bed was neat as if it had never been used. But there was something strange: his pillow was always wet, like he had been crying.",
+            "Sari asked the hotel manager. The man sighed. 'Oh, that's Pak Hasan. He has been a guest here for a long time.",
+            "Do not disturb.' Sari nodded, but he couldn't stop thinking about the wet pillow."
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Follow",
+          "paragraphs": [
+            "Suatu evening, Sari decided to follow Pak Hasan. He saw the old man walking towards the beach, not towards his room. Pak Hasan stood on the shore, staring at the sea, motionless for hours, like a statue planted in the sand.",
+            "Sari approaches. Pak Hasan turned his head. 'You're the new receptionist, aren't you?' Sari nodded.",
+            "'Why do you come here every night?' Pak Hasan looked at the sea again. 'I'm waiting for someone,' he said. 'Someone who won't come back.'"
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Story Pak Hasan",
+          "paragraphs": [
+            "Pak Hasan tells the story: fifty years ago, he and his wife honeymooned at this hotel. His wife drowned on the beach while swimming at night. Since then, he has come every night to wait for his wife to return.",
+            "'I knew he wouldn't come back,' she said. 'But I can't stop.' Sari feels sorry. 'Why don't you just move?' Pak Hasan shook his head.",
+            "'I've tried. I always come back. My feet always brought me here, like the waves always return to the shore.'"
+          ]
+        },
+        {
+          "number": 5,
+          "title": "Secret Room",
+          "paragraphs": [
+            "Sari checked the hotel archives. He finds a note about the accident: a woman drowned on the beach, fifty years ago. But there was something strange: the note said that her husband also drowned while trying to save her.",
+            "Sari was surprised. If her husband also drowns, who is Pak Hasan? He reread the note, word for word. Husband's name: Hasan.",
+            "Sari closed the file, his hands cold. He looked at the hotel entrance, where the old man always arrived at exactly 23.00."
+          ]
+        },
+        {
+          "number": 6,
+          "title": "Truth",
+          "paragraphs": [
+            "Sari seeks information about Pak Hasan. He discovers that the man died fifty years ago, on the same beach, while trying to save his wife. Pak Hasan is a trapped spirit, repeating the same night, waiting for his wife.",
+            "Sari looked at the sea. He felt sad, but also relieved. He knew now what to do.",
+            "He couldn't return Pak Hasan to his wife, but he could help the old man stop waiting."
+          ]
+        },
+        {
+          "number": 7,
+          "title": "Let go",
+          "paragraphs": [
+            "Sari found the grave of Pak Hasan's wife in the village cemetery. He cleaned the grave, pulled out weeds and planted flowers. That evening, he sat on the beach and spoke to Pak Hasan. 'Your wife has calmed down,' he said. 'You can relax now too.'",
+            "Pak Hasan stared at him for a long time. Then he smiled, for the first time. 'Thank you,' he said.",
+            "He walked towards the sea, and slowly disappeared, like mist touched by the morning sun. Sari sat on the sand, stared at the waves, and cried silently."
+          ]
+        },
+        {
+          "number": 8,
+          "title": "Last Guest",
+          "paragraphs": [
+            "Since that night, Pak Hasan never came again. The end room was now empty, and the pillows were never wet. Sari continues to work at the hotel. Every night, he looks at the beach and remembers Pak Hasan.",
+            "Suatu evening, a new guest arrived. He ordered the room at the end. Sari smiled. 'Go ahead,' he said.",
+            "'The room is waiting.' The guest entered, and Sari stared at the slowly turning door, feeling like he had just released something he had been holding back for a long time."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "my-08",
+      "title": "Map Harta Fake Bounty",
+      "author": "Rendra Mahesa",
+      "genre": "Mystery",
+      "tagline": "Harta the treasure is not gold.",
+      "synopsis": "A group of young men find a treasure map in the attic of an old house. They follow the clues and discover that the treasure is not gold, but a family secret hidden for decades.",
+      "featured": false,
+      "accentIndex": 3,
+      "chapters": [
+        {
+          "number": 1,
+          "title": "Map in the Attic",
+          "paragraphs": [
+            "Rian and his friends are cleaning the attic of his grandfather's old house. Among the piles of books, cardboard and cloth-covered furniture, they found a roll of yellowed paper, tied with hemp rope.",
+            "It was an old map, drawn by hand, with an X in the corner. Underneath it was written: 'Harta family treasure.' They cheered.",
+            "They imagined the gold, jewels, and riches they could share. They didn't know that the treasure was not gold."
+          ]
+        },
+        {
+          "number": 2,
+          "title": "First Clue",
+          "paragraphs": [
+            "The map showed the route: starting from the banyan tree in the yard, then to the old well, then to the basement. They followed that route. Under a banyan tree, they found a stone with strange carvings, like symbols they didn't recognize.",
+            "In the old well, they found a locked iron box. Inside, there is a key and a letter.",
+            "Surat was written by grandfather Rian, in neat, slanted handwriting, like the writing of someone who is used to writing patiently."
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Surat Grandpa",
+          "paragraphs": [
+            "Surat reads: 'If you are reading this, it means you have found the map. Harta This treasure is not gold. This is the truth about our family.' Rian read the letter in confusion. What truth?",
+            "'I hid these letters because I was afraid. But now I'm old. I want you to know.' Rian looked at his friends.",
+            "They all fell silent, waiting. Rian folded the letter and put it in his pocket. 'Come on,' he said. 'We open the basement.'"
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Basement",
+          "paragraphs": [
+            "The key opened the cellar door. Inside, there was a safe filled with old documents, tied with rope and arranged neatly. The document shows that Rian's family once owned a large area of ​​land, but the land was confiscated by a corrupt official decades ago.",
+            "Rian's grandfather tried to fight back, but lost. He hid this evidence so that it could one day be used.",
+            "Rian read all the documents, page by page, and felt something growing in his chest: a quiet anger, like an unquenched ember."
+          ]
+        },
+        {
+          "number": 5,
+          "title": "Truth",
+          "paragraphs": [
+            "Rian reads all documents. He found the name of the official: Pak Surya, who was now a member of the council. Rian feels angry. His family lost everything due to corruption. He stared at the old map, now lying on the basement table.",
+            "He decided to take this evidence to the authorities. His Teman friends support him. 'We're in,' they said. Rian nodded.",
+            "He put the documents in a bag, and for the first time, he felt like the map wasn't about gold, but about courage."
+          ]
+        },
+        {
+          "number": 6,
+          "title": "Oppose",
+          "paragraphs": [
+            "Rian reported to the police. They checked the document and confirmed its authenticity. Pak Surya arrested. The case became big news. The Rian family gets their land back, after decades of waiting.",
+            "Rian stared at the map. 'So this is the treasure,' he said. 'Truth.' His grandfather cried when he heard the news.",
+            "'I've been waiting for this my whole life,' he said. Rian hugged his grandfather, and for the first time, he felt like the map had been read."
+          ]
+        },
+        {
+          "number": 7,
+          "title": "Harta Actually",
+          "paragraphs": [
+            "Rian and his friends cleared the land and planted trees. They built a small house for the family. That land, which once existed only in old documents, is now a place they can touch, they can walk on, they can call home.",
+            "Grandpa Rian stared at the land for a long time, from the terrace of the small house. 'I've been waiting for this my whole life,' he said again, but this time his voice was calmer.",
+            "Rian hugged his grandfather. 'We've got it back,' he said."
+          ]
+        },
+        {
+          "number": 8,
+          "title": "New Map",
+          "paragraphs": [
+            "Rian kept the old map in a frame and hung it on the wall of the house. Underneath, he wrote: 'Harta true treasure is the courage to seek the truth.' Teman-his friends often came to the house, sat in the yard, told stories about their adventures.",
+            "And every time, they look at the map and smile. They no longer imagine gold.",
+            "They imagine the night they opened the dungeon, and found something more precious than gold: a truth that had been waiting to be discovered for a long time."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "my-09",
+      "title": "Chanting on Full Moon Night",
+      "author": "Sekar Ayuningtyas",
+      "genre": "Mystery",
+      "tagline": "This sound can only be heard when the moon is full.",
+      "synopsis": "A sound researcher hears mysterious singing from the forest every full moon night. He records it and discovers that the singing is a message from someone who disappeared many years ago.",
+      "featured": false,
+      "accentIndex": 1,
+      "chapters": [
+        {
+          "number": 1,
+          "title": "Full Moon Song",
+          "paragraphs": [
+            "Dewi is a sound researcher who works in a remote village, recording natural sounds for his research: the sound of wind among bamboo, the sound of frogs in rice fields, the sound of rain on a tin roof. Suatu full moon night, he heard singing from the forest.",
+            "Her voice was beautiful, like a woman singing softly, but the tone was strange, like there were words hidden in it.",
+            "Dewi recorded it with a directional microphone. When he played it back, he realized the singing was not an ordinary song. It's like a message."
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Message in Song",
+          "paragraphs": [
+            "Dewi analyzed the recording on his laptop, slowing down the tempo, magnifying the sound waves. He discovered a pattern: the chant consisted of repeated notes, like a code. He tried to translate it, matching the long and short notes with Morse code.",
+            "The message read: 'Help. I'm here. Well.' Dewi stared at his laptop screen for a long time. He felt cold, even though the bedroom window was closed.",
+            "He turned towards the forest, which was now dark and silent, and felt like he was being stared at."
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Well in the Forest",
+          "paragraphs": [
+            "Dewi looking for a well in the forest. He found an old well that had not been used for a long time, covered with dry leaves and scattered branches. He peeked inside. At the bottom, there was something shiny, like metal catching the moonlight.",
+            "He called for help from residents to drain the well. At the bottom, they found human bones and a silver necklace, which still gleamed faintly in the mud.",
+            "Dewi held the necklace with trembling hands. On the back, a name was engraved: 'Maya'."
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Necklace",
+          "paragraphs": [
+            "Dewi seeks information about Maya. He found old news: 'Maya, 17 year old girl, disappeared in the forest ten years ago.' Keluarga Maya still lives in the village. Dewi came to them and showed them the necklace.",
+            "Maya's mother cried, hugging the necklace like she was hugging her child. 'That's the necklace. We've been looking ten years.' Dewi sat beside him, not knowing what to say.",
+            "He just held the old woman's hand, and felt how hard ten years of waiting was."
+          ]
+        },
+        {
+          "number": 5,
+          "title": "Who Sings",
+          "paragraphs": [
+            "Dewi wonders: who sang the message? Is the spirit Maya? He returned to the forest the next full moon night. He sat by the well and waited, wrapping himself in his jacket, looking up at the bright, round moon.",
+            "The singing was heard again. This time, Dewi followed his voice, stepping slowly between the trees.",
+            "He found an old woman sitting behind a tree, singing softly, her eyes closed, her hands holding a piece of wood as if holding a microphone."
+          ]
+        },
+        {
+          "number": 6,
+          "title": "Old woman",
+          "paragraphs": [
+            "The woman's name was Grandma Sari. He is Maya's neighbor. He saw Maya fall into the well, but did not dare report it for fear of being accused. Since then, he sings every full moon night, hoping that someone will hear and find Maya.",
+            "'I can't forget his face,' said Grandma Sari. 'I apologize.' Dewi stared at him for a long time. He wasn't angry.",
+            "He just felt sad, for Maya, for Grandma Sari, for everyone who kept secrets for too long."
+          ]
+        },
+        {
+          "number": 7,
+          "title": "Truth",
+          "paragraphs": [
+            "Dewi reported to the police. They examined the bone and determined it was Maya. Sari's grandmother was tried, but because of her age and because she did not kill, she received only a light sentence. Keluarga Maya forgive him. 'You've kept this secret for too long,' said Maya's mother.",
+            "Sari's grandmother cried, hugging Maya's mother. Dewi stood beside them, looking at the sky that was starting to lighten.",
+            "He felt like he had just heard the end of a long song, and now, finally, it could stop."
+          ]
+        },
+        {
+          "number": 8,
+          "title": "Last Song",
+          "paragraphs": [
+            "After Maya's funeral, the song was never heard again. The forest was quiet, but peaceful. Dewi kept a recording of the singing in his archives. He named it 'The Maya Chant', and he never played it again.",
+            "Suatu full moon night, he sat on the terrace of his house and looked at the moon. He smiled. He knew Maya had calmed down.",
+            "In the distance, the forest was dark and silent, but Dewi felt like he heard something, slowly, like a quiet hum, like a finished song."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "my-10",
+      "title": "Secret Keluarga Hartono",
+      "author": "Bagas Prasetyo",
+      "genre": "Mystery",
+      "tagline": "Every family has secrets. This Keluarga has too much.",
+      "synopsis": "A young lawyer is tasked with managing the inheritance of a wealthy Hartono family. He discovers that the fortune was built on a crime hidden for three generations.",
+      "featured": false,
+      "accentIndex": 5,
+      "chapters": [
+        {
+          "number": 1,
+          "title": "Inheritance",
+          "paragraphs": [
+            "Pak Hartono died, leaving behind a huge fortune: company, land, and several houses. The family asks a young lawyer, Adi, to handle the inheritance. Adi comes to Hartono's family home: a large mansion on the edge of town, with a high iron fence and a well-kept garden.",
+            "In Pak Hartono's study, he found old documents that caught his attention.",
+            "The Dokumen was kept in a locked desk drawer, under a pile of bills. Adi opened it with a key he found in the deceased's coat pocket."
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Dokumen Old",
+          "paragraphs": [
+            "Dokumen shows that the Hartono family's wealth came from a company that went bankrupt decades ago. The company went bankrupt due to corruption. The workers never received severance pay.",
+            "Adi read more. He found the names of the aggrieved workers, written by hand, on the back page of the document.",
+            "There were dozens of names, and next to some of the names, there were small notes: 'died', 'moved', 'not found'."
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Keluarga",
+          "paragraphs": [
+            "Adi asked children Pak Hartono about the document. They admitted they didn't know. But Adi saw the anxiety on their faces, the way they looked at each other, the way they changed the subject. He suspected they knew more.",
+            "He began to investigate deeper. He discovered that Pak Hartono had bribed officials to close the case.",
+            "The proof was in another document, which was stored in a filing cabinet, among the company's inactive files."
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Victim",
+          "paragraphs": [
+            "Adi looking for the families of the workers who were harmed. He found an old woman who was still alive, living in a small house on the edge of town. Perempuan told the story: her husband worked at company Hartono, but never received severance pay. He died of stress.",
+            "'We lost everything,' he said. 'Keluarga Hartono rich because of us.' Adi stared at him for a long time.",
+            "He felt like he was looking into a mirror that reflected something he didn't want to see: the choice he had to make."
+          ]
+        },
+        {
+          "number": 5,
+          "title": "Option Adi",
+          "paragraphs": [
+            "Adi is faced with a choice: keep this secret and get paid big, or reveal it and lose his job. He thought about the old woman. He thinks about justice. He thought of himself, who had only been a lawyer for three years.",
+            "He sat in his study all night, staring at the documents. By dawn, he made a decision.",
+            "He put it in his bag, and walked out, towards the authorities' office."
+          ]
+        },
+        {
+          "number": 6,
+          "title": "Open",
+          "paragraphs": [
+            "Adi report to authorities. They checked the document and confirmed it was correct. Keluarga Hartono tried. They must return some of their wealth to working families. Adi lost his job, but he felt relieved.",
+            "He walked home from work, through the busy streets, and felt like he had just laid down a heavy burden.",
+            "He's not rich. He doesn't have a job. But he could look at himself in the mirror, and that was enough."
+          ]
+        },
+        {
+          "number": 7,
+          "title": "Justice",
+          "paragraphs": [
+            "Keluarga workers receive compensation. The old Perempuan cried when he received the money. 'Thank you,' he said. 'My husband can finally calm down.' Adi smiled. He knew he had done the right thing.",
+            "He visited the grave of the woman's husband, in a small cemetery on the edge of town.",
+            "He placed the flowers on it, and stood for a long time, looking at the name engraved in the stone. 'We're sorry,' he said quietly. 'We're late, but we're coming.'"
+          ]
+        },
+        {
+          "number": 8,
+          "title": "New Lawyer",
+          "paragraphs": [
+            "Adi opened his own law practice. He specializes in cases of corruption and injustice. His office was small, but he was happy. He wasn't rich, but he slept soundly every night.",
+            "One day, a young woman came to his office. 'I need help,' he said. Adi smiled. 'Please sit.",
+            "Tell me everything.' He closed the door, sat in his chair, and listened. Outside, it was raining, and the small office felt like the perfect place to start something right."
+          ]
+        }
+      ]
+    }
+  ]
+}

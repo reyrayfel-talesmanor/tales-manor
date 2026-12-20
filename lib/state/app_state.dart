@@ -1,6 +1,7 @@
 import 'dart:convert';
 
 import 'package:flutter/foundation.dart';
+import '../core/app_strings.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import '../data/story_repository.dart';
@@ -35,6 +36,8 @@ class ReadingProgress {
 class AppState extends ChangeNotifier {
   final StoryRepository _repository = StoryRepository();
 
+  AppStrings get strings => AppStrings(language);
+
   List<Story> stories = [];
   bool loading = true;
   String? error;
@@ -45,6 +48,7 @@ class AppState extends ChangeNotifier {
   double fontSize = 18.0;
   bool darkReading = true; // mode baca gelap (hitam pekat) vs sepia lembut
   bool adsEnabled = true;
+  String language = 'id';
 
   SharedPreferences? _prefs;
 
@@ -52,12 +56,13 @@ class AppState extends ChangeNotifier {
   static const _kHistory = 'tm_history';
   static const _kFontSize = 'tm_font_size';
   static const _kDarkReading = 'tm_dark_reading';
+  static const _kLanguage = 'tm_language';
 
   Future<void> init() async {
     try {
       _prefs = await SharedPreferences.getInstance();
       _loadPrefs();
-      stories = await _repository.loadStories();
+      stories = await _repository.loadStories(language: language);
     } catch (e) {
       error = 'Gagal memuat perpustakaan cerita.';
       debugPrint('AppState.init error: $e');
@@ -84,6 +89,10 @@ class AppState extends ChangeNotifier {
     fontSize = p.getDouble(_kFontSize) ?? 18.0;
     darkReading = p.getBool(_kDarkReading) ?? true;
     adsEnabled = true;
+    final savedLanguage = p.getString(_kLanguage) ?? 'id';
+    language = ['id', 'en', 'zh_CN'].contains(savedLanguage)
+        ? savedLanguage
+        : 'id';
   }
 
   Future<void> _saveBookmarks() async {
@@ -175,6 +184,30 @@ class AppState extends ChangeNotifier {
   }
 
   // ---------- Pengaturan ----------
+  Future<void> setLanguage(String code) async {
+    if (!['id', 'en', 'zh_CN'].contains(code)) return;
+    if (code == language) return;
+
+    final previousLanguage = language;
+    language = code;
+    loading = true;
+    error = null;
+    notifyListeners();
+
+    try {
+      final newStories = await _repository.loadStories(language: code);
+      stories = newStories;
+      await _prefs?.setString(_kLanguage, code);
+    } catch (e) {
+      language = previousLanguage;
+      error = 'Gagal mengganti bahasa cerita.';
+      debugPrint('AppState.setLanguage error: $e');
+    } finally {
+      loading = false;
+      notifyListeners();
+    }
+  }
+
   Future<void> setFontSize(double size) async {
     fontSize = size.clamp(14.0, 28.0).toDouble();
     notifyListeners();

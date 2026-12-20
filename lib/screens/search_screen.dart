@@ -34,7 +34,7 @@ class _SearchScreenState extends State<SearchScreen> {
   Widget _buildContent(BuildContext context) {
     final results = widget.state.search(_query);
     return Scaffold(
-      appBar: AppBar(title: const Text('Cari Cerita')),
+      appBar: AppBar(title: Text(widget.state.strings.t('searchTitle'))),
       body: Column(
         children: [
           Padding(
@@ -45,7 +45,7 @@ class _SearchScreenState extends State<SearchScreen> {
               style: ManorTheme.body(size: 15, color: ManorColors.ivory),
               onChanged: (v) => setState(() => _query = v),
               decoration: InputDecoration(
-                hintText: 'Judul, penulis, atau genre...',
+                hintText: widget.state.strings.t('searchHint'),
                 prefixIcon: const Icon(Icons.search),
                 suffixIcon: _query.isEmpty
                     ? null
@@ -67,7 +67,7 @@ class _SearchScreenState extends State<SearchScreen> {
                       children: [
                         const Icon(Icons.search_off, size: 44, color: ManorColors.muted),
                         const SizedBox(height: 12),
-                        Text('Tidak ada cerita yang cocok.', style: ManorTheme.body(color: ManorColors.muted)),
+                        Text(widget.state.strings.t('searchEmpty'), style: ManorTheme.body(color: ManorColors.muted)),
                       ],
                     ),
                   )
@@ -92,7 +92,7 @@ class _SearchScreenState extends State<SearchScreen> {
                                   Text(story.title, style: ManorTheme.display(size: 17)),
                                   const SizedBox(height: 2),
                                   Text(
-                                    '${story.genre} · ${story.author}',
+                                    '${widget.state.strings.genre(story.genre)} · ${story.author}',
                                     style: ManorTheme.body(size: 12, color: ManorColors.muted),
                                   ),
                                 ],

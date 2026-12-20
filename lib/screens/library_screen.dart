@@ -49,7 +49,7 @@ class _LibraryScreenState extends State<LibraryScreen> {
             padding: const EdgeInsets.fromLTRB(20, 18, 20, 4),
             child: Row(
               children: [
-                Expanded(child: Text('Perpustakaan', style: ManorTheme.display(size: 26))),
+                Expanded(child: Text(state.strings.t('library'), style: ManorTheme.display(size: 26))),
                 IconButton(
                   onPressed: () => Navigator.of(context).push(
                     MaterialPageRoute(builder: (_) => SearchScreen(state: state)),
@@ -62,7 +62,7 @@ class _LibraryScreenState extends State<LibraryScreen> {
           Padding(
             padding: const EdgeInsets.symmetric(horizontal: 20),
             child: Text(
-              '${state.stories.length} cerita · 6 genre · 480 bab',
+              '${state.stories.length} ${state.strings.t('stories')} · 6 ${state.strings.t('genres')} · 480 ${state.strings.t('chapters')}',
               style: ManorTheme.body(size: 13, color: ManorColors.muted),
             ),
           ),
@@ -89,7 +89,7 @@ class _LibraryScreenState extends State<LibraryScreen> {
                       ),
                     ),
                     child: Text(
-                      g,
+                      g == 'Semua' ? state.strings.t('all') : state.strings.genre(g),
                       style: ManorTheme.body(
                         size: 13,
                         color: selected ? ManorColors.ivory : ManorColors.softWhite,
@@ -134,7 +134,7 @@ class _LibraryScreenState extends State<LibraryScreen> {
                             crossAxisAlignment: CrossAxisAlignment.start,
                             children: [
                               Text(
-                                story.genre.toUpperCase(),
+                                state.strings.genre(story.genre).toUpperCase(),
                                 style: const TextStyle(
                                   fontSize: 9.5,
                                   letterSpacing: 1.4,
@@ -158,7 +158,7 @@ class _LibraryScreenState extends State<LibraryScreen> {
                               ),
                               const SizedBox(height: 4),
                               Text(
-                                '${story.chapters.length} bab · ${story.readingMinutes} menit',
+                                '${story.chapters.length} ${state.strings.t('chapters')} · ${story.readingMinutes} ${state.strings.t('minutes')}',
                                 style: ManorTheme.body(size: 11.5, color: ManorColors.goldSoft.withOpacity(0.8)),
                               ),
                             ],

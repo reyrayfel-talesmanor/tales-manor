@@ -21,7 +21,7 @@ class GenreScreen extends StatelessWidget {
   Widget _buildContent(BuildContext context) {
     final list = state.byGenre(genre);
     return Scaffold(
-      appBar: AppBar(title: Text(genre)),
+      appBar: AppBar(title: Text(state.strings.genre(genre))),
       body: ListView.separated(
         padding: const EdgeInsets.fromLTRB(20, 8, 20, 24),
         itemCount: list.length,
@@ -57,7 +57,7 @@ class GenreScreen extends StatelessWidget {
                         ),
                         const SizedBox(height: 4),
                         Text(
-                          '${story.chapters.length} bab · ${story.readingMinutes} menit',
+                          '${story.chapters.length} ${state.strings.t('chapters')} · ${story.readingMinutes} ${state.strings.t('minutes')}',
                           style: ManorTheme.body(size: 11.5, color: ManorColors.goldSoft.withOpacity(0.8)),
                         ),
                       ],

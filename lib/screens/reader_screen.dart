@@ -111,14 +111,14 @@ class _ReaderScreenState extends State<ReaderScreen> {
                                   style: ManorTheme.display(size: 16, color: titleColor),
                                 ),
                                 Text(
-                                  'Bab ${chapter.number} dari ${widget.story.chapters.length}',
+                                  '${state.strings.t('chapter')} ${chapter.number} / ${widget.story.chapters.length}',
                                   style: ManorTheme.body(size: 11, color: muted),
                                 ),
                               ],
                             ),
                           ),
                           IconButton(
-                            tooltip: 'Pengaturan baca',
+                            tooltip: state.strings.t('readerSettings'),
                             icon: Icon(Icons.text_fields, color: titleColor),
                             onPressed: () => _showReaderSettings(context),
                           ),
@@ -140,7 +140,7 @@ class _ReaderScreenState extends State<ReaderScreen> {
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
                       Text(
-                        'BAB ${chapter.number}',
+                        '${state.strings.t('chapter').toUpperCase()} ${chapter.number}',
                         style: TextStyle(
                           fontSize: 11,
                           letterSpacing: 2.4,
@@ -179,7 +179,7 @@ class _ReaderScreenState extends State<ReaderScreen> {
                         children: [
                           Expanded(
                             child: _NavButton(
-                              label: 'Sebelumnya',
+                              label: state.strings.t('previous'),
                               icon: Icons.chevron_left,
                               enabled: _chapterIndex > 0,
                               dark: isDark,
@@ -189,7 +189,7 @@ class _ReaderScreenState extends State<ReaderScreen> {
                           const SizedBox(width: 12),
                           Expanded(
                             child: _NavButton(
-                              label: _chapterIndex < widget.story.chapters.length - 1 ? 'Bab Berikutnya' : 'Selesai',
+                              label: _chapterIndex < widget.story.chapters.length - 1 ? state.strings.t('nextChapter') : state.strings.t('finished'),
                               icon: Icons.chevron_right,
                               iconAfter: true,
                               enabled: _chapterIndex < widget.story.chapters.length - 1,
@@ -204,7 +204,7 @@ class _ReaderScreenState extends State<ReaderScreen> {
                           padding: const EdgeInsets.only(top: 20),
                           child: Center(
                             child: Text(
-                              '— Tamat —',
+                              '— ${state.strings.t('end')} —',
                               style: ManorTheme.display(size: 18, color: muted),
                             ),
                           ),
@@ -251,7 +251,7 @@ class _ReaderScreenState extends State<ReaderScreen> {
                     ),
                   ),
                   const SizedBox(height: 18),
-                  Text('Ukuran Teks', style: ManorTheme.display(size: 19)),
+                  Text(state.strings.t('textSize'), style: ManorTheme.display(size: 19)),
                   const SizedBox(height: 10),
                   Row(
                     children: [
@@ -293,7 +293,7 @@ class _ReaderScreenState extends State<ReaderScreen> {
                   Row(
                     children: [
                       Expanded(
-                        child: Text('Mode Baca Gelap', style: ManorTheme.body(size: 15, color: ManorColors.ivory)),
+                        child: Text(state.strings.t('darkMode'), style: ManorTheme.body(size: 15, color: ManorColors.ivory)),
                       ),
                       Switch(
                         value: state.darkReading,
@@ -309,8 +309,8 @@ class _ReaderScreenState extends State<ReaderScreen> {
                   const SizedBox(height: 4),
                   Text(
                     state.darkReading
-                        ? 'Latar hitam pekat, nyaman untuk malam hari.'
-                        : 'Latar kertas sepia lembut.',
+                        ? state.strings.t('darkModeDescription')
+                        : state.strings.t('sepiaDescription'),
                     style: ManorTheme.body(size: 12.5, color: ManorColors.muted),
                   ),
                 ],

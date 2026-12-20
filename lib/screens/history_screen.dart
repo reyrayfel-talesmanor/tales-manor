@@ -11,10 +11,10 @@ class HistoryScreen extends StatelessWidget {
 
   String _timeAgo(DateTime dt) {
     final diff = DateTime.now().difference(dt);
-    if (diff.inMinutes < 1) return 'baru saja';
-    if (diff.inMinutes < 60) return '${diff.inMinutes} menit lalu';
-    if (diff.inHours < 24) return '${diff.inHours} jam lalu';
-    if (diff.inDays < 30) return '${diff.inDays} hari lalu';
+    if (diff.inMinutes < 1) return state.strings.t('justNow');
+    if (diff.inMinutes < 60) return '${diff.inMinutes} ${state.strings.t('minutesAgo')}';
+    if (diff.inHours < 24) return '${diff.inHours} ${state.strings.t('hoursAgo')}';
+    if (diff.inDays < 30) return '${diff.inDays} ${state.strings.t('daysAgo')}';
     return '${dt.day}/${dt.month}/${dt.year}';
   }
 
@@ -37,11 +37,11 @@ class HistoryScreen extends StatelessWidget {
             padding: const EdgeInsets.fromLTRB(20, 18, 20, 4),
             child: Row(
               children: [
-                Expanded(child: Text('Riwayat Membaca', style: ManorTheme.display(size: 26))),
+                Expanded(child: Text(state.strings.t('readingHistory'), style: ManorTheme.display(size: 26))),
                 if (list.isNotEmpty)
                   TextButton(
                     onPressed: () => _confirmClear(context),
-                    child: const Text('Hapus semua', style: TextStyle(color: ManorColors.goldSoft)),
+                    child: Text(state.strings.t('clearAll'), style: const TextStyle(color: ManorColors.goldSoft)),
                   ),
               ],
             ),
@@ -49,7 +49,7 @@ class HistoryScreen extends StatelessWidget {
           Padding(
             padding: const EdgeInsets.symmetric(horizontal: 20),
             child: Text(
-              '${list.length} cerita pernah dibaca',
+              '${list.length} ${state.strings.t('historySubtitle')}',
               style: ManorTheme.body(size: 13, color: ManorColors.muted),
             ),
           ),
@@ -63,7 +63,7 @@ class HistoryScreen extends StatelessWidget {
                         const Icon(Icons.history, size: 48, color: ManorColors.muted),
                         const SizedBox(height: 14),
                         Text(
-                          'Belum ada riwayat membaca.',
+                          state.strings.t('emptyHistory'),
                           style: ManorTheme.body(size: 15, color: ManorColors.muted),
                         ),
                       ],
@@ -106,7 +106,7 @@ class HistoryScreen extends StatelessWidget {
                                     Text(story.title, style: ManorTheme.display(size: 17)),
                                     const SizedBox(height: 2),
                                     Text(
-                                      'Bab ${ch.number}: ${ch.title}',
+                                      '${state.strings.t('chapter')} ${ch.number}: ${ch.title}',
                                       maxLines: 1,
                                       overflow: TextOverflow.ellipsis,
                                       style: ManorTheme.body(size: 12.5, color: ManorColors.softWhite),
@@ -140,22 +140,22 @@ class HistoryScreen extends StatelessWidget {
       context: context,
       builder: (ctx) => AlertDialog(
         backgroundColor: ManorColors.charcoal,
-        title: Text('Hapus riwayat?', style: ManorTheme.display(size: 20)),
+        title: Text(state.strings.t('deleteHistoryTitle'), style: ManorTheme.display(size: 20)),
         content: Text(
-          'Semua riwayat membaca akan dihapus. Bookmark tidak terpengaruh.',
+          state.strings.t('deleteHistoryMessage'),
           style: ManorTheme.body(size: 14),
         ),
         actions: [
           TextButton(
             onPressed: () => Navigator.pop(ctx),
-            child: const Text('Batal', style: TextStyle(color: ManorColors.muted)),
+            child: Text(state.strings.t('cancel'), style: const TextStyle(color: ManorColors.muted)),
           ),
           TextButton(
             onPressed: () {
               state.clearHistory();
               Navigator.pop(ctx);
             },
-            child: const Text('Hapus', style: TextStyle(color: ManorColors.gold)),
+            child: Text(state.strings.t('delete'), style: const TextStyle(color: ManorColors.gold)),
           ),
         ],
       ),

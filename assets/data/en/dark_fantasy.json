@@ -1,0 +1,853 @@
+{
+  "genre": "Dark Fantasy",
+  "stories": [
+    {
+      "id": "df-01",
+      "title": "Lentera in the Tower of Bones",
+      "author": "Aksara Wening",
+      "genre": "Dark Fantasy",
+      "tagline": "Each lantern flame demands a memory.",
+      "synopsis": "At the top of the Tower of Bones, a guard named Ilan lights a lantern that protects the city of Kaldren from the fog. But the fire does not consume oil, but memory. When he begins to forget his own sister's face, Ilan must choose between saving the city or himself.",
+      "featured": true,
+      "accentIndex": 0,
+      "chapters": [
+        {
+          "number": 1,
+          "title": "Penjaga Last",
+          "paragraphs": [
+            "Every dusk, Ilan climbs the three hundred steps to the top of the Tower of Bones. He had been making the journey for so many years that his feet knew every crack in the rock and his hands knew the coldness of the rusty iron railings. Outside the tower, the sun slowly set behind the rooftops of Kaldren. From up high, the city looked like a stretch of ash that occasionally glinted in the light of the windows. In his hand he held a small bottle of oil. He always carried the bottle with him, even though he knew its contents had never been used.",
+            "The Lentera at the top of the tower was already on before Ilan even arrived. The pale blue flames inside moved silently, sometimes shrinking as if they were about to die, then growing as if they were taking a breath. Ilan placed his palm on the glass. The surface was warm, a far cry from the night air that bit at the skin. In the reflection of the fire, he saw several faces flash by. There was a man with a white beard, a woman with braided hair, and a small child who smiled at him. Ilan recognized that the faces once meant something, but not a single name came to mind.",
+            "He remembered the message from Penjaga Orin, the teacher who taught him to care for the tower. Orin once said that a lantern does not need oil, because its flame comes from something much more valuable. The Saat Ilan thought the teacher was just scaring a young student. But that night, when he tried to remember his mother's face, he discovered something terrible. He still knows that every human being has a mother, but he cannot remember the face of the woman who gave birth to him. His voice disappeared from memory, as did the way the woman called his name.",
+            "Ilan took a step back. He reached into his coat pocket, looking for something that would prove that his memory wasn't playing tricks on him. His fingers only found an old key and a worn piece of red cloth. He stared at them for a long time, but didn't know why he kept them. From behind the glass, blue flames pulsed once. The images of the faces appeared again, this time closer. Ilan swallowed hard and whispered that he didn't want to lose anything anymore. Lentera remained on, as if he didn't care about her pleas."
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Indebted City",
+          "paragraphs": [
+            "Morning in Kaldren always comes with gray colors. Smoke from house chimneys mixed with the salty air brought in from the sea, while market bells tolled lazily amidst the voices of traders. Ilan walked through the main street with his guard's coat still on his body. Orang-people gave way when they saw the tower emblem on his chest. Sebagian lowered their heads, some just looked at him with odd looks. They showed a respect that was more like fear, as if Ilan was not a living person, but someone who had been buried for a long time but didn't realize it yet.",
+            "At the market, an old woman suddenly grabbed his arm. His fingers were thin and cold, but his grip was strong enough to stop Ilan in his tracks. The Perempuan looked at his face with teary eyes. 'You're the new guard, aren't you?' he asked. Ilan frowned and was about to explain that he had been on duty long enough. But the woman continued first, 'Your sister used to wait for you at the foot of the tower. A little boy with black hair, always carrying a red ribbon.' Ilan fell silent. He doesn't remember ever having a younger sibling.",
+            "The old Perempuan looked disappointed at his confusion. He let go of Ilan's hand, then shook his head slowly. 'That's how the tower takes a person,' he muttered before disappearing among the crowd. Ilan wanted to chase him, but a cart passed by and cut off his vision. When he looked back at where the woman was standing, all that was left was a few apples fallen on the road. Ilan looked down and realized that her hand was holding a piece of red cloth. He didn't know when it came out of his pocket.",
+            "On the cloth that was starting to fray, there was an embroidered name: Sera. He rubbed the red strings with his thumb, trying to find a connection between the name and the emptiness in his chest. All the way home, he repeated the name silently. Sera. The name felt familiar, like a song someone had sung when he was little. When he got home, he put the cloth on the table and stared at it until the afternoon light turned orange. 'Sera,' he said slowly. For a moment, his chest felt warm. Then the warmth disappeared, leaving a longing that had no face."
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Notebook Orin",
+          "paragraphs": [
+            "The lower rooms of the tower have not been used for a long time since Penjaga Orin disappeared. Dust covered the table, the wooden shelves were filled with cobwebs, and the smell of damp lingered in every corner of the room. Ilan went down there after remembering that his teacher had kept records of lantern maintenance at that place. He turned on the small lamp and examined the shelves one by one. Sebagian large book only contains a change of guard list and inventory records. But behind a slightly protruding brick, he found a narrow space that was deliberately hidden.",
+            "Inside lay a dark leather-bound book. The binding was nearly broken and some of the pages had yellowed, but Orin's handwriting was still recognizable. Ilan opened it carefully. Page after page was filled with human names, some crossed out in black ink, others circled with signs he didn't understand. Among the records are dates indicating that sacrifices took place long before Ilan was born. The longer he read, the stronger the feeling that the entire history of Kaldren was built on something that was deliberately hidden.",
+            "On the last page there is writing made with pen pressure so strong that it almost tears the paper. 'Lentera does not protect the city from fog. Lentera keeps the fog hungry, so that it doesn't come down to eat all of Kaldren. We give him memories as tribute.' Ilan read the sentence over and over again. During his life, he believed the blue flame was the protector of the city. He had heard stories about people who got lost in the fog and never came back. But it never occurred to him that the light they worshiped might actually be part of the curse.",
+            "Below the writing there is a name that has not been crossed out: Sera. Beside it was written a short statement, 'Adik Ilan. Handed over on a winter's night, seven years ago.' The book slipped from his hand and fell to the floor. The lost memories did not return, but his body reacted as if he had just received a blow. He looked at his palms. It was these hands that once handed someone over to the tower. The same hand that touches the lantern glass every evening. Ilan tries to deny the writing, but he recognizes the signature under the note. His own name."
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Fog on the Doorstep",
+          "paragraphs": [
+            "That night the fog fell earlier than usual. From her window, Ilan saw a layer of white creeping between the buildings, swallowing the walkways and wooden fences. The fog did not move like normal fog. He seemed to be looking for a way, along the wall, touching the window, then leaving cold dew on the surface. Dogs barked from a distance before suddenly falling silent. One by one the house lights were turned off. The citizens of Kaldren know that when the fog comes before the evening bell, they must stay indoors.",
+            "At the end of the alley, a child stood without moving. He may not be more than seven years old. His mother ran over, calling his name several times, but the child did not turn around. His eyes fell on something in the fog. 'Don't listen to them!' shouted the mother while trying to pull her hand away. The child actually raised his index finger to his lips and whispered, 'Someone is calling from inside.' His voice was so calm that it sounded more terrifying than crying. A moment later, mist rolled around his feet.",
+            "Ilan ran towards the tower. He left the door open and didn't have time to take his thick coat. Along the road, he saw several residents covering their windows with wooden boards. An old man prays in front of a cracked stone statue. When Ilan passed him, the man grabbed his sleeve and asked if the lantern was still burning. Ilan did not answer. He only quickened his pace, because from a distance he saw the blue light at the top of the tower expand in a way he had never seen before.",
+            "Arriving at the top, Ilan found the lantern flame rising higher than usual. The Nyala beat like a running heart, while the image in the glass moved in all directions. He knew what it meant: the lanterns were hungry, much earlier than the tribute schedule written in the book Orin. Ilan approached and placed his palm on the glass surface. Instantly blue flames jumped towards his hand. The heat spread to his wrists, but he didn't pull away. From within the flame came the faint voice of a girl calling his name. 'Ilan...' The sound made his whole body freeze."
+          ]
+        },
+        {
+          "number": 5,
+          "title": "Forgotten Tribute",
+          "paragraphs": [
+            "Ilan stood before the lantern with Orin's notebook still open in his hand. The last sentence on the page feels like a threat: every flame needs something of value. Outside the tower, the mist was moving closer, seeping through the cracks in the rock like a living creature looking for a way in. Ilan knew he had to do something before the fog reached people's homes.",
+            "He looked at the small cloth he had always carried. There was the embroidered name Sera, made by their mother when they were children. Ilan gripped the cloth tightly, trying to remember the sound of his sister's laughter, the way Sera ran in the yard, and her habit of hiding wildflowers in her pockets. However, every time he tried to capture those memories, something like a cold hand pulled him away.",
+            "Lentera pulsates. The blue Cahaya grew bigger, reflecting on the tower walls and forming a shadow that did not resemble Ilan's body. He felt that something was asking for payment. Not blood, not treasure, but a part of himself that he has been protecting. With a heavy breath, he brought the embroidered cloth closer to the flame. Cahaya touched the thread, and the letters of Sera's name slowly faded.",
+            "Ilan staggered. He still knew that fabric was important, but no longer understood why. His chest felt empty, as if a door had been closed from the inside. From under the tower came the cry of a child. The sound made him turn around quickly. The fog had reached the first stairs. He looked at the lantern which had returned to calm and realized that the sacrifice just now was not enough to stop everything."
+          ]
+        },
+        {
+          "number": 6,
+          "title": "Remaining Names",
+          "paragraphs": [
+            "Ilan woke up on the stone floor of the tower with a heavy head. He couldn't remember the last time he sat down, let alone when he fell asleep. Lentera was still burning nearby, but the light was much smaller now. All around the room, Orin books were scattered like dry leaves. The air smelled of dust and burning candles. For a moment, Ilan just stared at the ceiling, trying to gather his thoughts.",
+            "On the wall near the stairs there is writing made with charcoal. A name was written repeatedly: Sera. The writing was slanted and sloppy, as if it had been written by someone who was afraid they would soon forget it. Ilan touches the letters. He didn't recognize the name, but his hands shook when he read it. There was a sadness that appeared without explanation, like an echo from a long-empty room.",
+            "From outside I heard the sound of children calling. They didn't scream for help. They just said someone's name, one after another, in a voice that was almost lost in the fog. Among the sounds, Ilan heard a call that felt so close. He closed his eyes, hoping to recognize her. A small image appeared in his mind: a red ribbon, dark hair, and a pair of waiting eyes.",
+            "Ilan took a small yellow lantern from an old shelf. The Nyala inside isn't powerful, but it's enough to light up a few steps. He tucked Orin's notebook into his coat, then went down the stairs. Every step felt like leaving something behind that would never return. Saat reached the tower door, mist greeted him. This time he didn't back down. He had to find the owner of the name written on the wall."
+          ]
+        },
+        {
+          "number": 7,
+          "title": "Down into the Mist",
+          "paragraphs": [
+            "Fog swallowed the streets of Kaldren until the houses looked like islands of stone in a sea of ​​white. Ilan walked slowly, holding a small lantern in front of his chest. The yellow Cahaya vibrated every time the wind passed through the alley. He didn't know where to go. However, every time it stopped, the call sounded again, always from a further direction. It was as if someone was leading him through a city that had lost its face.",
+            "Near the old well, he saw a small figure standing with his back to him. The child's dress was dull, and a red ribbon was tied to her hair. Ilan stops. There was something about the shape of his shoulders that felt familiar, something that memory could not explain. The child turned his head slowly. His face was pale, but his eyes were warm and full of sadness.",
+            "“You're taking too long, Sis,” he said. “I've been waiting here since you forgot.” Ilan grasped the lantern handle. The word brother sounded like a nickname that had been part of his life. He wanted to ask who the child was, but his lips instead spoke a name. “Sera?” The child smiled slightly. That smile made Ilan's chest ache, although he still didn't understand why.",
+            "Sera approached and touched his hand. The touch was cold, but real. Ilan looked at the red ribbon in her hair, then back at her face. Fragments of memories emerge like images behind foggy glass: two children running in the yard, a simple song, and the small hand that once held her finger. He hasn't gotten it all back yet. However, for the first time, he didn't feel like he was talking to a stranger."
+          ]
+        },
+        {
+          "number": 8,
+          "title": "The Choosing Fire",
+          "paragraphs": [
+            "Ilan took Sera back to the tower of bones. The journey felt longer than when he came down. The mist followed them from behind, but it no longer moved like a crashing wave. At several street corners, Ilan saw the doors of houses open. Orang-people stood on the threshold, looking at the figure of a girl walking beside the lantern keeper. No one dared to ask who he was.",
+            "When they arrived at the top of the tower, the main lantern was still burning with a weak blue flame. Ilan opens notebook Orin. On the last page there was writing that he had previously missed reading: fire will last as long as humans are willing to give up the thing they are most afraid of losing. Ilan looked at Sera. He began to understand the price the city had paid over the years. He wasn't the only one who lost his memories. The entire Kaldren has given up part of its past.",
+            "Lentera beats faster. His blue Cahaya spread across the walls, as if asking for one final sacrifice. Ilan felt the memories of Sera drifting away again. He could have let the fire take him, then let himself forget the child forever. But this time he chose differently. It won't give you any other memories. He took Sera's hand and let the blue flame die out.",
+            "Darkness enveloped the tower. For a moment there was no sound other than their breathing. Then the fog outside began to recede, slowly leaving the roofs and streets of Kaldren. From behind the clouds emerged the morning light that had not been seen for a long time. Ilan still can't remember every memory about his sister. There are parts of the past that may never return. But he knew who was standing beside him. “I may have to learn to remember you again,” he whispered, “but starting today, I will choose not to forget you.”"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "df-02",
+      "title": "Red Dew Covenant",
+      "author": "Nara Sastrawijaya",
+      "genre": "Dark Fantasy",
+      "tagline": "Fertile land always has a price.",
+      "synopsis": "The village of Sembalun always has abundant harvests, but every season one family has to plant something in the northern fields. When a young man named Danu inherits the field, he discovers that what was planted was not a seed, but a promise.",
+      "featured": false,
+      "accentIndex": 1,
+      "chapters": [
+        {
+          "number": 1,
+          "title": "Ladang North",
+          "paragraphs": [
+            "Danu stood in front of the northern field, looking at the bamboo fence tied with black hair. The grass inside was wet with red dew, as if it had just been doused with blood. He opened his father's notebook. The first page contained harvest records, and in the rightmost column, there was a single name written in red ink.",
+            "He turned page after page. The names were people he knew: a neighbor who had disappeared, a young man who he said had wandered away, even his own grandfather.",
+            "On the last page there was unfinished writing: 'This season is our family's turn. I've planted the seeds. All that's left is—' The sentence stopped in the middle, as if it had been written in a hurry."
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Warm Dew",
+          "paragraphs": [
+            "The first night, Danu woke up because warm air infiltrated the window. He came out and saw the northern fields glowing faintly, as if there were embers underground. He touched a drop of dew on a corn leaf. The liquid was warm and sticky, and it smelled like iron. Danu withdrew his hand quickly.",
+            "In the distance, in the middle of the fields, stood a tall, thin figure who did not move. When Danu blinked, the figure was gone, but his footprints were still visible on the wet ground.",
+            "Danu returned home and locked the door. He sat in the kitchen until morning, staring at his father's book open on the table."
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Dad's book",
+          "paragraphs": [
+            "Three days before the harvest, a woman came to Danu's house. He wore a moss-green robe and carried a basket filled with fruit that did not grow in Sembalun. 'I have come to collect,' he said softly. 'Your father promised one soul for one season. He already paid with himself. Now it's your turn to choose.'",
+            "Danu swallowed hard. 'Choose what?' The Perempuan smiled and put the basket on the table. 'Who are you going to plant.' Danu stared at the basket.",
+            "The fruits inside sparkled like jewels, and the smell was sweet, like flowers blooming at night. 'I wouldn't vote for anyone,' he said. The Perempuan shrugged. 'Then the fields will choose themselves.'"
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Guests on Harvest Night",
+          "paragraphs": [
+            "Danu dug the northern field that night. At a depth of two cubits, he found white roots that pulsed like veins. Each root is connected to an object: a ring, a shirt button, a piece of cloth. He pulled a root and heard the sound of someone breathing underground. The voice said his name, slowly and patiently, like someone who had been waiting for a long time.",
+            "Danu closed the hole again with trembling hands. He understood now: this field was not growing rice. It saves people.",
+            "He sat on the ground, looked down at his hands dirty with dirt, and thought about his father. Had his father also knelt here, heard that voice, and decided to plant himself?"
+          ]
+        },
+        {
+          "number": 5,
+          "title": "Remembering Roots",
+          "paragraphs": [
+            "Danu sat in the kitchen with the green-robed woman until dawn. He didn't plant anyone. He just asked, 'If I refuse, what will happen to the village?' 'The harvest has stopped,' the woman answered. 'Not because the land died, but because you stopped feeding it. Ladang lives from what you sacrifice. Stop giving, and he will take for himself.'",
+            "Danu looked down at his hands. 'Then I'll give you something else. Not people.' The Perempuan raised an eyebrow. 'What can you give besides people?' Danu opened his father's book.",
+            "'These names,' he said. 'Everything that has ever been grown here. I will return them to the fields, as stories, not as bodies.'"
+          ]
+        },
+        {
+          "number": 6,
+          "title": "Option Danu",
+          "paragraphs": [
+            "That night Danu dug a hole in the middle of the north field and planted his father's notebook, along with all the names written in it. He covered the hole with soil and sprinkled ordinary rice seeds on top. Then he sat and waited, while the white roots beneath the ground moved slowly, reading the names one by one.",
+            "By morning, the ground stopped pulsating. The red dew on the corn leaves faded to clear, and for the first time in thirty years, the northern fields smelled like rainy soil.",
+            "The green-robed Perempuan stood at the edge of the field, staring at Danu for a long time. 'You're a strange child,' he said. 'Your father wouldn't do this.' Danu nodded. 'I know. That's why I did it.'"
+          ]
+        },
+        {
+          "number": 7,
+          "title": "What is Planted",
+          "paragraphs": [
+            "The harvest that year was not abundant. The rice grew mediocre, and the traders who came from far away returned with disappointed faces. But no one was missing from Sembalun that year. There are no new names in the notebook, because the book is already embedded in the field.",
+            "Danu stood at the edge of the northern field every morning, examining the leaves wet with clear dew. Sometimes he heard the sound of people breathing underground, but the voices no longer called his name.",
+            "He just breathed, like someone who could finally sleep soundly. Danu smiled and watered the rice with plain water."
+          ]
+        },
+        {
+          "number": 8,
+          "title": "Regular Harvest",
+          "paragraphs": [
+            "Years later, Danu gets married and has children. He taught his children to plant rice in the usual way: plowing, sowing seeds, weeding, harvesting. There were no tributes, no names written in red ink. The northern Ladang is now a regular field, alternately planted with corn and soybeans.",
+            "One night, child Danu asked, 'Daddy, why don't we ever plant anything in the middle of the field?' Danu stared at the dark field. 'Because there's a story there,' he said.",
+            "'Stories about people who once sacrificed everything for the harvest. We don't need to repeat it. We just need to remember that.' The child nodded, then went back to sleep. Danu sat on the terrace until morning, listening to the wind."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "df-03",
+      "title": "The Last Knight of the City Kaca",
+      "author": "Rendra Mahesa",
+      "genre": "Dark Fantasy",
+      "tagline": "A city that is too beautiful never survives.",
+      "synopsis": "The city of Kaca is built from crystals that reflect its inhabitants' every wish. When the first crack appeared, only an old knight who still remembered how to fight had no magic left to protect him.",
+      "featured": false,
+      "accentIndex": 4,
+      "chapters": [
+        {
+          "number": 1,
+          "title": "First Crack",
+          "paragraphs": [
+            "The city of Kaca is never dark. The walls absorb daylight and release it slowly throughout the night, so the streets always sparkle like a frozen river. The morning the first crack appeared, a child discovered it on the water tower: a line of needle-thin hairs running from the top to the base.",
+            "The news spread quickly. Orang-people gathered and stared at the crack with pale faces. They know the legend: if Kaca is cracked, the city will reflect something that has been hidden.",
+            "An old woman covers her child's eyes. 'Don't look,' he said. 'Kaca is opening his eyes.'"
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Knights Without Magic",
+          "paragraphs": [
+            "Bram sat on the veranda of his house, sharpening a sword that he hadn't used for twenty years. He is the only remaining knight of the Guardian Order Kaca. A messenger came rushing in. 'Captain, the council summons you. They say the cracks are the work of dark magic.' Bram laughed softly. 'Not dark magic. It's a tired mirror.'",
+            "He left with a sword on his back and a bottle of water. Along the way, he saw residents staring at their own reflections on the walls, as if searching for something they had lost.",
+            "A child cries in front of a wall that reflects his scarred face. 'I'm not ugly,' he said. 'Kaca said I was ugly.' Bram stopped and stared at the wall for a long time."
+          ]
+        },
+        {
+          "number": 3,
+          "title": "What's Hidden Behind Kaca",
+          "paragraphs": [
+            "Under the city, Bram finds a space that is not on the map. The walls were black crystal, and within them were the slowly moving shadows of humans. An old woman pressed her face against the crystal. 'That's my husband,' she whispered. 'Dewan said he was going north. It turns out they kept it here.'",
+            "Bram realizes Kaca does not store light. He keeps the people the city no longer wants, so that the city still looks perfect. He walked among the crystals, looking at the imprisoned faces.",
+            "A young man looked back at him, his mouth moving to form the words: 'Help.' Bram nodded slowly. 'I'll get you guys out,' he said."
+          ]
+        },
+        {
+          "number": 4,
+          "title": "The Perfect Dewan",
+          "paragraphs": [
+            "Dewan The city of Kaca gathered in a round hall, surrounded by tall mirrors. Each board member has a different reflection of himself. 'You know too much, Bram,' said Ketua Dewan. 'The city survives because no one sees its ugliness. You'll ruin everything.'",
+            "Bram drew his sword. 'A city that can only survive by burying people is not worthy of being called a city.' The mirrors around him started shaking. Ketua Dewan smiled.",
+            "'You think you can fight the mirror? Your every slash will come back to you.' Bram raised his sword. 'Then I won't slash the mirror. I will cut down what is behind him.'"
+          ]
+        },
+        {
+          "number": 5,
+          "title": "Broken",
+          "paragraphs": [
+            "The battle was short and strange. Every time Bram slashes, the mirror reflects the slash in another direction. He had to fight without looking at the reflection, relying only on memory and courage. He closed his eyes and listened: breathing, steps, the clink of metal. When he opened his eyes, his sword had already hit the main mirror.",
+            "The whole city shook. Cracks ran from the water tower to every wall, and for the first time Kaldren saw its true face: dull, cracked, and honest.",
+            "Bram stood in the crystal ruins, his breath ragged. In the distance, people started coming out of their houses, looking up at the now completely dark sky, and feeling free for the first time."
+          ]
+        },
+        {
+          "number": 6,
+          "title": "Orang-Returnee",
+          "paragraphs": [
+            "When the main mirror broke, the shadows beneath the city shattered along with the crystal. One by one, the people who had been hidden in the walls appeared on the street, confused and pale, but alive. An elderly woman ran to hug her husband who emerged from the rubble. He cried so hard that the people around him cried too.",
+            "Bram stood in their midst, his sword still in hand. He didn't feel like a hero. He felt like someone who had just opened the cage door and saw animals who didn't know where to go.",
+            "He sheathed his sword and began to help: lifting old people, leading children, distributing water."
+          ]
+        },
+        {
+          "number": 7,
+          "title": "City Without Mirrors",
+          "paragraphs": [
+            "Dewan City Kaca disbanded. The residents gathered in the square and decided to rebuild the city with ordinary stones instead of crystals. The work was slow and tiring. Without walls to absorb light, nights in the city are dark and cold. Orang-people light candles in windows, and the light is imperfect, flickering, and sometimes going out.",
+            "Bram helps carry rocks every day. He no longer sharpened his sword. He keeps it above the fireplace, as a reminder that there are things that must be solved in order to be repaired.",
+            "One night, a child asked him, 'Captain, why don't we have mirrors anymore?' Bram smiled. 'Because we don't need a mirror to know who we are,' he said."
+          ]
+        },
+        {
+          "number": 8,
+          "title": "Honest Crack",
+          "paragraphs": [
+            "Years later, a child finds a piece of crystal on the edge of town. He took it home and placed it on the windowsill. The crystal reflected the child's face as it was: messy hair, missing teeth, and mud stains on his cheeks. The child laughed and loved it.",
+            "In the distance, Bram looked up from his porch and smiled. An honest city, he thought, is not as beautiful as a perfect city.",
+            "But the city doesn't need to bury anyone to look good. He looked up at the dark sky, then lit a candle in his window. The light was small, but sufficient."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "df-04",
+      "title": "Chant Rusa Silver",
+      "author": "Sekar Ayuningtyas",
+      "genre": "Dark Fantasy",
+      "tagline": "The forest holds voices that must not be answered.",
+      "synopsis": "At the edge of Forest Wiraga, a hunter named Laras heard a song that only those who had lost could hear. He follows the voice and finds a silver deer that asks one thing: return what the humans have taken.",
+      "featured": false,
+      "accentIndex": 1,
+      "chapters": [
+        {
+          "number": 1,
+          "title": "The Voice Behind the Mist",
+          "paragraphs": [
+            "Laras never believed in folklore. He was a hunter, and hunters only believed in the trail, the wind, and the accuracy of the shot. But that night, at the edge of Forest Wiraga, he heard singing. Her voice was like a woman crying in a beautiful tone, and every note made his chest tight.",
+            "He looked in all directions. There's no one. Only the mist drifted slowly between the pine trunks, and a pair of silver eyes stared at him from the darkness.",
+            "Laras raised his bow, but his hands were shaking. Those eyes didn't move, didn't blink, just stared at him with strange patience."
+          ]
+        },
+        {
+          "number": 2,
+          "title": "The Talking Rusa",
+          "paragraphs": [
+            "The Rusa stood as tall as a sapling, its feathers shining like silver wire. Between its horns hung small bells that tolled without wind. 'You heard my singing,' he said. 'That means you've lost something you love.' Laras lowered her bow slowly. 'Everyone loses.'",
+            "'Not everyone can hear me,' said the deer. 'Only those whose loss is not complete. I have a task for you, hunter.' Laras stared at him for a long time.",
+            "'I don't work for the forest.' Rusa is smiling, or something that looks like a smile. 'You don't work for the forest. You work for yourself. You just don't know yet.'"
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Three Bulu Silver",
+          "paragraphs": [
+            "The Rusa plucked three feathers from its neck and placed them on the ground. 'Take this to three places. In every place, you will find something that humans have taken from the forest.' Laras picked up the feather. It felt cold, like holding a piece of ice that wouldn't melt. 'And if I refuse?'",
+            "'Then you will continue to hear my singing, until you cannot distinguish my voice from your own.' Laras put the feathers in his pocket.",
+            "He stared at the dark forest in front of him. 'Okay,' he said. 'But after this, I want answers.' The Rusa nodded. 'You'll get it. That's my promise.'"
+          ]
+        },
+        {
+          "number": 4,
+          "title": "First Place: Old Well",
+          "paragraphs": [
+            "Bulu first took him to the old well behind the village. At its base, Laras found animal bones that residents had thrown away over the years. He climbed down and collected the bones one by one. When he put silver feathers on them, the bones turned into white butterflies that flew towards the forest.",
+            "A small child looked at him from behind the fence. 'You made the butterfly?' he asked. Laras nodded, and for the first time since her husband died, she felt something was right.",
+            "'You're a hunter, aren't you?' asked the child. 'Why do you help animals?' Laras stared at the butterfly disappearing between the trees. 'Because I owe it,' he said."
+          ]
+        },
+        {
+          "number": 5,
+          "title": "Second Place: Slaughterhouse",
+          "paragraphs": [
+            "The second Bulu led him to the slaughterhouse at the edge of town. In the back room, he found cramped cages containing fawns waiting to be sold. Laras opens all cages. The fawns ran towards the forest, and the silver fur in his hands warmed.",
+            "The slaughterhouse owner ran out with a machete. 'You are crazy! It's all mine!' Laras looked at him calmly. 'No. It belongs to the forest.",
+            "And the forest is charging.' The Lelaki raised his machete, but Laras had already raised his bow. 'Don't,' he said. 'I don't want to hurt you. I just want you to listen.' Lelaki lowered his machete, slowly."
+          ]
+        },
+        {
+          "number": 6,
+          "title": "Third Place: Old House",
+          "paragraphs": [
+            "The third Bulu took him to an old house at the edge of the forest, where a shaman once lived. Inside, Laras found a cupboard filled with preserved deer skins, dozens, maybe hundreds. He opened the cupboard and burned everything in the yard. The smoke rose high and smelled like a forest after rain.",
+            "When the fire died down, the silver deer stood in the doorway. 'You're done,' he said. 'Now I will answer your question.' Laras looked at him. 'My husband,' she said.",
+            "'He disappeared in this forest five years ago. Is he still around?' The Rusa lowered its head, and the bells on its horns rang softly."
+          ]
+        },
+        {
+          "number": 7,
+          "title": "Missing",
+          "paragraphs": [
+            "'He's not missing. He came to me and asked that you never know how he died. I preserved his memory, so that you may remember him as the one who left, not the one who suffered.' Laras was silent for a long time. 'I wonder,' he said finally. 'I haven't known for quite a while.'",
+            "The Rusa touched his horns to Laras's forehead, and the memories came all at once: her husband falling, her husband calling her name, her husband not being alone.",
+            "Laras cried in the yard of the old house until the sun rose. When he woke up, the silver deer was gone, and the forest felt different, calmer, like a house whose inhabitants had gone home."
+          ]
+        },
+        {
+          "number": 8,
+          "title": "The Song that Stops",
+          "paragraphs": [
+            "Since that day, Laras no longer heard singing at the edge of the forest. He hung his bow on the wall and began planting trees where the old house had been, one each season, until the forest was again as the silver deer remembered it. The village children came to his aid, and he taught them the names of the trees.",
+            "One evening, a child asked, 'Mrs Laras, why have you stopped hunting?' Laras looked at the forest which was starting to grow lush. 'Because I found something more important than hunting,' he said.",
+            "'I found a way to thank you.' The child nodded, not yet understanding, then ran after the butterfly. Laras smiled and continued planting."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "df-05",
+      "title": "Maps that Eat Roads",
+      "author": "Bagas Prasetyo",
+      "genre": "Dark Fantasy",
+      "tagline": "The further you go, the less of the world remains.",
+      "synopsis": "A cartographer named Arka finds an ancient map that changes every time it is folded. Every path he drew disappeared from the real world. He must find the center of the map before his hometown disappears.",
+      "featured": false,
+      "accentIndex": 3,
+      "chapters": [
+        {
+          "number": 1,
+          "title": "Map of Flea Market",
+          "paragraphs": [
+            "Arka bought the map from a flea dealer in the corner of the market, among a pile of broken clocks and cups without handles. It was cheap, the paper was yellow, and the ink smelled of burning wood. That night, when he folded the map to put it away, he noticed something strange: the road he had drawn in red ink had moved.",
+            "He opened it again. The road now went in a completely different direction, and at the end of it was a small sign he had never seen before: 'You've started.' Arka stared at the map for a long time.",
+            "He is a map maker. He knew the map hadn't changed. But the map was changing, and he felt like it was waiting for him."
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Lost Path",
+          "paragraphs": [
+            "The next morning, Arka walked to the market to make sure. Gang where he bought the map is no longer there. In its place stood an unfinished brick wall. He asked the bread seller next to him. 'Gang? Gang what? This wall has been here ten years.'",
+            "Arka opened the map with shaking hands. There, the alley was still drawn, but the ink was fading like it was being erased by something invisible.",
+            "He looked at the brick wall, then at the map, then at his hands. Tangan it draws a map. Tangan was also the one who bought this map. He felt like he had just signed something he didn't read."
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Map Law",
+          "paragraphs": [
+            "Arka noticed a pattern: every time he added a new road to the map, an old road in the real world disappeared. The map does not record the world. He exchanged it. He tried to tear the map, but the paper came back intact like water flowing back into place.",
+            "On the back page of the map, he found an old handwritten note: 'The center of the map is a door. Whoever reaches the center can choose which world to keep.' Arka closed the map.",
+            "He thought about his hometown, his mother, the road to his house. He knew he had to find the center of the map before everything was lost."
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Shrinking Village",
+          "paragraphs": [
+            "Arka returned to his hometown and found that the road to his house was no longer there. The house still stands, but cut off from the world, surrounded by empty grasslands. His mother sat on the terrace, staring blankly. 'I can't get out,' he said. 'Every time I take a step, the path disappears.'",
+            "Arka hugged his mother and promised to return the road. He opened the map and began searching for the center, even though every step on the map meant erasing something else.",
+            "He drew a small path towards the center, and in the distance, he heard the sound of a tree falling. 'I'm sorry,' he whispered to a world that couldn't hear him."
+          ]
+        },
+        {
+          "number": 5,
+          "title": "Map Center",
+          "paragraphs": [
+            "The center of the map turned out to be a city he had never drawn: a city with tall towers and sparkling streets, full of people walking aimlessly. An old man greeted him at the gate. 'Welcome, mapmaker. I used to be like you. I chose to keep my city and delete everything else.'",
+            "Arka looked around. The city was beautiful, but quiet. No birdsong, no children playing, no escape.",
+            "'You saved the city, but you lost the world,' said Arka. The old Lelaki smiled. 'The world is noisy. The city is quiet. You'll love it.'"
+          ]
+        },
+        {
+          "number": 6,
+          "title": "Old Lelaki Offer",
+          "paragraphs": [
+            "The old Lelaki took Arka to the highest tower in the city center. From his window, Arka could see all that was left of the world: small villages, short rivers, and in the distance, his small hometown. 'You can stay here,' said the old man. 'This city will never change. Nothing is lost here.'",
+            "Arka stared at the map in his hand. 'Nothing is lost,' he said, 'because there is nothing left to lose.' He sat down on the floor of the tower and began to erase the map with charcoal, street by street.",
+            "Every path he erased reappeared in the real world, like threads being pulled out of cloth."
+          ]
+        },
+        {
+          "number": 7,
+          "title": "Deleting a Map",
+          "paragraphs": [
+            "The old Lelaki screamed and tried to snatch the map, but his body started to fade. 'You will wipe out my city!' 'Your city is long gone,' said Arka. 'You just haven't admitted it.' When the last road on the map was erased, the paper became empty and light like a dry leaf. Arka folded it and put it in his pocket.",
+            "He walked out of the tower and found himself in the market alley where it all started. Gang is there again, full of traders and smelling of spices. He returned to his hometown.",
+            "The road to his house was back, and his mother was waiting on the terrace. 'You're taking too long,' he said. Arka sat beside him and stared at the road in front of the house which was now intact. 'I went far,' he said. 'But I'm going home.'"
+          ]
+        },
+        {
+          "number": 8,
+          "title": "Way Home",
+          "paragraphs": [
+            "Arka never made another map. He kept the blank map in a desk drawer, as a reminder. He started teaching children in his village to read maps, but he always said, 'Maps are just pictures. Never let a picture take the place of what you love.'",
+            "One day, a student asked, 'Teacher, why don't you make maps anymore?' Arka smiled. 'Because I've found a place that doesn't need to be drawn,' he said.",
+            "'A place you remember quite well.' He looked out the window, at the street in front of his house which was now full of people passing by, and felt that he had had enough."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "df-06",
+      "title": "Mahkota from Abu",
+      "author": "Aksara Wening",
+      "genre": "Dark Fantasy",
+      "tagline": "The king who rose from the ashes never truly lived.",
+      "synopsis": "The kingdom of Veldan collapsed in one night. From the ashes, a girl named Mirela found a still warm crown and put it on. Mahkota gives him power, but every night he must burn one memory to light the lost palace.",
+      "featured": false,
+      "accentIndex": 0,
+      "chapters": [
+        {
+          "number": 1,
+          "title": "Still Warm Ashes",
+          "paragraphs": [
+            "Veldan burned for seven days. On the eighth day, the rain came and extinguished everything, leaving a black field that smelled of smoke and metal. Mirela walked among the rubble aimlessly. He lost everything overnight: home, family, name. In the middle of the square, he found a golden crown half buried in ashes.",
+            "Mahkota was still warm when he picked it up. It was as if another head had just removed it. Mirela put it on his head, and for a moment he heard the sound of thousands of people cheering.",
+            "He looked in every direction, but there was only ash and rubble. The sound remained, low, like an echo that wouldn't go away."
+          ]
+        },
+        {
+          "number": 2,
+          "title": "The Returning Istana",
+          "paragraphs": [
+            "That night, Mirela dreamed about Veldan's palace. The towers rose, the lights flashed, and in the halls there was a never-ending party. When he woke up, he was no longer in the field of ashes. He stood in front of the palace gate which was majestic, intact, and silent. There were no guards, no servants, only lamps burning without oil.",
+            "Inside, he found the throne room. The throne was empty, and on its backrest was engraved a single sentence: 'Every flame asks for a memory.' Mirela touched the carving.",
+            "Cold. He sat on the throne, and the lights in the hall burned brighter, as if welcoming him."
+          ]
+        },
+        {
+          "number": 3,
+          "title": "First Flame",
+          "paragraphs": [
+            "Mirela didn't understand the meaning of that sentence until the next night. Istana began to dim, and the lights in the hallway went out one by one. A voice whispered from the crown: 'Give me something you remember.' Mirela thought of his father's face, and the lights came back on.",
+            "The next morning, he couldn't remember his father's voice. He knew he had a father, but his voice had disappeared like dust in the wind. He sat on the edge of the bed, looking at his hands.",
+            "'I will stop,' he said to the crown. The Mahkota was warm against his head, like a purring cat. 'If you stop,' he whispered, 'this palace will be extinguished, and you will return to the ashes.'"
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Silent Party",
+          "paragraphs": [
+            "Every night, the palace holds a party. Guests came from the mist: dead Veldan nobles, sitting at a long table with pale faces and frozen smiles. They didn't eat, didn't drink, just stared at Mirela with a reverence that made the hairs on the back of his neck stand up. 'Our Queen,' they said in unison.",
+            "Mirela sat on the throne and smiled. He's starting to get used to it. She began to forget that she was once the girl who walked in the field of ashes.",
+            "Suatu that night, she turned to the mirror on the wall of the hall and saw her reflection: a woman with a crown, cold eyes, and a smile she had never made. He looked away."
+          ]
+        },
+        {
+          "number": 5,
+          "title": "The Price of a Face",
+          "paragraphs": [
+            "Suatu morning, Mirela looked at his reflection in the mirror. His face was still the same, but his eyes had changed: older, colder, like the eyes of someone who had ruled for a long time. He tried to remember his mother's face. There isn't any. He tried to remember his house. There isn't any. All that remained was the palace and the silent party.",
+            "The Mahkota in his head pulsed warmly, like a satisfied cat. 'You are a good queen,' he whispered. 'You give, and the palace lives.' Mirela looked down at his hands.",
+            "That hand once held his mother's hand. Now he doesn't remember what it felt like. Ia menutup mata dan mencoba mengingat, tetapi yang muncul hanya lampu-lampu istana."
+          ]
+        },
+        {
+          "number": 6,
+          "title": "Living Guests",
+          "paragraphs": [
+            "Suatu evening, a young man entered the hall. It doesn't come from the fog. His clothes were dirty, his eyes were red, and he was carrying a sword. 'Aku datang untuk mengakhiri ini,' katanya. 'My sister is missing in Veldan. I know you keep it here.'",
+            "Mirela stared at him for a long time. There was something in the young man's face that felt familiar, like a memory almost returning. 'What's your name?' he asked. 'Rian,' answered the young man.",
+            "'Your brother.' Mirela came down from the throne with shaking legs. Rian. The name opened a door in his head, and for a moment he saw a small house on the edge of a rice field, two children running around, a woman calling them to eat."
+          ]
+        },
+        {
+          "number": 7,
+          "title": "Remaining Memories",
+          "paragraphs": [
+            "The Mahkota in his head was hot, compelling. 'Give me those memories,' he whispered. 'Then the palace will last forever.' Mirela lifted the crown from his head. 'Tidak,' katanya. 'I've given too much.'",
+            "Istana dimmed, then collapsed into cold ash. The mist guests disappeared silently, and Mirela stood in the black field with Rian.",
+            "He doesn't remember many things. He doesn't remember his father's face, or his mother's voice, or the name of his village. But he remembered his brother's name, and that was enough to start again."
+          ]
+        },
+        {
+          "number": 8,
+          "title": "Cold Ash",
+          "paragraphs": [
+            "They walked out of Veldan as the sun rose. Behind them, the crown lay buried in ash, waiting for the next hand hungry enough to wear it. Rian took Mirela by the hand. 'We're going to build a new house,' he said. Mirela nodded. 'I don't remember what it was like to have a house,' he said. 'But I want to study more.'",
+            "Years later, Mirela lives in a small village with Rian and his family. She never became queen again.",
+            "He becomes a reading teacher for village children, and every night he writes in his diary the things he remembers: his brother's name, the taste of the rain, the smell of the earth, the sound of children's laughter. He didn't want to forget again."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "df-07",
+      "title": "Guardian Gerbang Moon",
+      "author": "Nara Sastrawijaya",
+      "genre": "Dark Fantasy",
+      "tagline": "Gerbang is only open to those who dare to lose their way.",
+      "synopsis": "Every full moon night, a gate appears on the northern cliffs and beckons one person to pass through. When his younger brother was elected, a young man named Sena decided to take his place, not knowing what was waiting on the other side.",
+      "featured": false,
+      "accentIndex": 4,
+      "chapters": [
+        {
+          "number": 1,
+          "title": "Gerbang on the Cliff",
+          "paragraphs": [
+            "The people in Lembah Bulan village never called the gate by name. They just say, 'Don't go to the cliffs during the full moon.' Gerbang was made of frozen moonlight, standing between two large rocks without support. Every full moon, it opens for one hour.",
+            "That night, the name of Sena's sister, Nia, appeared on the surface of the gate like writing in dew. The girl cried, but did not fight back. He already knew what it meant.",
+            "Sena stood in the doorway of the house, looking at his sister who was packing small things. 'I'll go,' said Nia. 'Don't follow me.'"
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Replace",
+          "paragraphs": [
+            "Sena waited until midnight, then ran to the cliff. Gerbang was open, and Nia stood on the threshold, ready to move. 'Don't,' said Sena. He grabbed his sister's hand and pushed her back. 'I'll go.'",
+            "Gerbang it does not refuse. The light washed over Sena's body like water, and for a moment he felt a bone-chilling cold.",
+            "Nia screamed his name, but the sound was far away, like a voice from behind a wall. Sena turned once, saw his sister kneeling in the grass, then stepped into the light."
+          ]
+        },
+        {
+          "number": 3,
+          "title": "The other side",
+          "paragraphs": [
+            "On the other side of the gate, Sena stood in an endless field of silver grass. The sky was dark, but there were no stars. Only the moon hung low, big and silent. A woman in a white robe was waiting for him. 'You are not the chosen one,' he said. 'But the gate accepted a replacement. That rarely happens.'",
+            "'What should I do?' asked Sena. The Perempuan points towards the horizon. 'Guard the gate. Don't let anything pass.' Sena looked down at his hands.",
+            "The hand still felt warm from his sister's hand. 'How long?' he asked. Perempuan smiled faintly. 'Until someone replaces you.'"
+          ]
+        },
+        {
+          "number": 4,
+          "title": "First Guard",
+          "paragraphs": [
+            "Sena spent his first days learning about gates. He didn't need to eat or sleep on this side. Time passes strangely, sometimes fast, sometimes stopping. Every night, something tries to creep in from the dark side: long shadows that creep across the silver grass. Sena had to push them back with his hands.",
+            "The white-robed Perempuan only appears once a week, bringing water and stories about the world Sena left behind. 'Your brother is all right,' he said one day.",
+            "'He's married. He has children.' Sena nodded. He wanted to ask more, but he knew he shouldn't. He could only guard the gate and wait."
+          ]
+        },
+        {
+          "number": 5,
+          "title": "The Talking Bayangan",
+          "paragraphs": [
+            "One night, one of the shadows stopped in front of Sena and spoke in a human voice. 'I was a guard like you,' he said. 'I'm tired. I want to go home.' Sena lowered his hand. 'If you pass, what happens?' The Bayangan laughed. 'I'm going home. And you will replace me here, forever.'",
+            "Sena took a step back. He saw the shadow's face: tired, old, and full of longing. He almost felt sorry. 'I won't let you pass,' he said.",
+            "The Bayangan nodded. 'I know. I used to say that too.' It retreated into the darkness, and Sena stood there for a long time, staring at the place where the shadow had disappeared."
+          ]
+        },
+        {
+          "number": 6,
+          "title": "Letter from Home",
+          "paragraphs": [
+            "A white-robed Perempuan was carrying something unusual: a folded piece of paper. 'Your brother left this,' he said. Sena opened the letter. Nia's writing was messy because it was rushed. 'Sis, I'm married. I have children. His name is Sena. I tell him about you every night.'",
+            "Sena read the letter over and over again until the paper was worn out. For the first time since passing through the gate, he cried. He looked up at the moon hanging low.",
+            "'Sena,' he said quietly, testing the name on his tongue. 'Good boy.' He folded the letter and kept it in his pocket, near his heart."
+          ]
+        },
+        {
+          "number": 7,
+          "title": "Guardian's Choice",
+          "paragraphs": [
+            "The Bayangan came back every night, weaker, more pleading. Sena knew he couldn't hold on forever. He sat on the silver grass and talked to the shadow. 'I won't let you pass,' he said. 'But I can hear you. Tell me about the world you left behind.'",
+            "Night after night, Sena listened. Bayangan tells about the sea, about rain, about his children. Slowly, it began to fade, not because it passed, but because it finished.",
+            "On the last night, the shadow smiled. 'Thank you,' he said. 'I haven't been listened to in a long time.' Then he disappeared, and the silver grass in his place grew greener."
+          ]
+        },
+        {
+          "number": 8,
+          "title": "The Quiet Gerbang",
+          "paragraphs": [
+            "Years later, a girl appeared on the other side of the gate. He was scared, but his eyes were sharp. 'I was chosen,' he said. 'I came to guard.' Sena smiled and handed over his assignment. 'Don't let anything pass,' he said. 'But don't forget to listen.'",
+            "He stepped through the gate and felt the wind of the real world on his face. In the distance, in the village of Lembah Bulan, an old woman was sitting on the terrace with her grandson, telling about her brother who guarded the gate of the moon.",
+            "Sena walked slowly towards the village, and for the first time in a long time, he felt like he was home."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "df-08",
+      "title": "Shadow Locksmith",
+      "author": "Rendra Mahesa",
+      "genre": "Dark Fantasy",
+      "tagline": "Every door has a key. Every key has a price.",
+      "synopsis": "In the port city of Varn, a locksmith named Toma can open any door, including invisible ones. Suatu day, a mysterious customer asks him to open a door that shouldn't be opened, and Toma discovers that his own reflection is the key.",
+      "featured": false,
+      "accentIndex": 3,
+      "chapters": [
+        {
+          "number": 1,
+          "title": "Workshop in Narrow Alley",
+          "paragraphs": [
+            "Toma Workshop is located in an alley that doesn't even have a name. He makes keys for houses, chests, and sometimes for things his customers don't mention. He inherited this skill from his father, who inherited it from his grandfather. The Toma family believes that every door, even the invisible ones, has a key.",
+            "Suatu night, a woman in a black robe entered his workshop. Wajahnya was covered in a veil, and her voice was a whisper. 'I need a key for a door that doesn't exist.' Toma laughed.",
+            "'There are all the doors, madam. If it's not there, there's no need to lock it.' The Perempuan put a bag of coins on the table. The amount was enough to make Toma stop laughing."
+          ]
+        },
+        {
+          "number": 2,
+          "title": "The Door That Doesn't Exist",
+          "paragraphs": [
+            "'The door is under the city,' he said. 'At the end of a tunnel that was never finished. I need you to open it.' Toma looked at the coin, then looked at the woman. 'I'm a locksmith, not an explorer.' The Perempuan smiled behind the veil. 'You're the only one who can.'",
+            "Toma weighed the coin in his hand. He thought about his leaky workshop, his debts, and the coming winter.",
+            "'Okay,' he said. 'But I want to know what's behind that door.' The Perempuan shrugged. 'You'll see for yourself.'"
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Down City Hallway",
+          "paragraphs": [
+            "The next night, Toma descends into the old aqueduct below Varn. The halls were dark and smelled of moss, and the walls were covered in strange carvings. He walked for hours, but the passage never ended. Every time he turned around, the entrance he had come through was no longer visible.",
+            "At the end of the hall, he found an iron door with no handle, no keyhole, no hinges. On its surface was engraved a single word: 'Toma'.",
+            "He touched the door and felt something strange: his shadow was moving slower than him, as if it had been left behind on the wall."
+          ]
+        },
+        {
+          "number": 4,
+          "title": "The Key to the Shadows",
+          "paragraphs": [
+            "A black-robed Perempuan appeared behind him. 'The key is your reflection,' he says. 'The Toma family is always key. Itulah is why you exist.' 'My father never said that,' said Toma. 'Your father doesn't dare. He refused to open this door, and the image disappeared. Do you see that wall? There he is.'",
+            "Toma stared at the wall next to him. There was a human shadow stuck there, frozen in a running position. Wajahnya looks like his father. He stepped back, but his shadow remained in place, clinging to the metal door like a key fitting in the lock.",
+            "'If I open this door, what happens?' asked Toma. The Perempuan shrugged. 'The city will see what it has been hiding beneath.'"
+          ]
+        },
+        {
+          "number": 5,
+          "title": "What Lies Behind",
+          "paragraphs": [
+            "Toma put his hand on the door. Bayangannya began to move, creeping towards the invisible keyhole. He took his hand back. 'I won't open it,' he said. 'If my father refuses, there must be a reason.' The Perempuan laughed softly. 'Your father refused because he was afraid. You're scared too. Itulah that makes you useful.'",
+            "Toma turned and walked away from the door. But his shadow did not follow him. He remained pressed against the door, waiting. In the hallway, Toma finds a small mirror hanging on the wall.",
+            "He saw his reflection: his own face, but without a shadow. 'You can go,' said the woman from a distance. 'But you will live without a shadow. Orang-people will forget you ever existed.'"
+          ]
+        },
+        {
+          "number": 6,
+          "title": "The Price of a Door",
+          "paragraphs": [
+            "Toma looked at the mirror for a long time. Then he smiled. 'Then I'll make a new shadow.' He walked back to his workshop and started working. He forges new keys, not for doors, but for people who have lost their shadows.",
+            "The black-robed Perempuan never returned. The door beneath the city remained closed, and his father's shadow remained stuck there, waiting for someone brave enough to open it.",
+            "Toma never opened it. But every night, he sat in the workshop and talked to the shadow, as if his father were still there. And for the first time, he felt like he wasn't alone."
+          ]
+        },
+        {
+          "number": 7,
+          "title": "The Choosing Shadow",
+          "paragraphs": [
+            "Suatu evening, an old man came to Toma workshop. Wajahnya was pale, and he had no shadow. 'I heard you can cast shadows,' he said. Toma nodded. 'I can make a key. Shadows don't.' The Lelaki looked down. 'I lost my reflection because I opened the wrong door. Now I can't be seen by anyone.'",
+            "Toma stared at him for a long time. 'I can't bring back your shadow,' he said. 'But I can make a key for the door you open.",
+            "Maybe you can close it again.' The Lelaki raised its head. 'You want to help me?' Toma took the hammer and iron. 'I'm a locksmith,' he said. 'This is my job.'"
+          ]
+        },
+        {
+          "number": 8,
+          "title": "New Key",
+          "paragraphs": [
+            "They descended into the underground passages of the city together. The old Lelaki showed me the door he had once opened. Toma made a new key for the door, and when the key was turned, the door closed with a soft thud. The old Lelaki looked down at his hands. Bayangannya began to appear again, slowly, like ink soaking into paper.",
+            "From that day on, Toma became a locksmith for things unseen. Orang-people came to him with strange stories: doors that wouldn't close, lost keys, shadows that went away.",
+            "Toma listened to everything, then got to work. He never opened the door beneath the city. But he helps others close their doors."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "df-09",
+      "title": "Child of the Northern Mist",
+      "author": "Sekar Ayuningtyas",
+      "genre": "Dark Fantasy",
+      "tagline": "The Mist never loses its child.",
+      "synopsis": "A child is found on the edge of the northern swamp, not remembering who he is. He was raised by a fishing family, but every night the fog came to pick him up. When he grows up, he must choose between the human world and the world that gave birth to him.",
+      "featured": false,
+      "accentIndex": 1,
+      "chapters": [
+        {
+          "number": 1,
+          "title": "Found Child",
+          "paragraphs": [
+            "An old fisherman named Karto found the child at the edge of a swamp, wrapped in a thick fog that wouldn't go away. The child didn't cry, just looked at Karto with gray eyes. Karto took him home and named him Mist, because no other name would fit. His wife accepted the child with open arms, although neighbors whispered that the child from the swamp brought bad luck.",
+            "Mist grew up to be a quiet child. He didn't like playing during the day, but at night he sat at the window, staring at the mist that always came just as the sun was setting.",
+            "Karto often looked at him from the kitchen and felt like something wasn't finished, like a sentence was broken off in the middle."
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Friends of the Mist",
+          "paragraphs": [
+            "One night, Mist saw a small figure standing outside the window. Sosok doesn't have a face, just mist in the shape of children. 'You haven't been home for a long time,' said the figure. 'Mom is waiting for you.' The fog is not afraid. He felt warm, like he heard a long lost voice. 'Who is my mother?' he asked. The Sosok points towards the swamp. 'He made you.'",
+            "Since that night, Mist often dreams about the swamp. In his dream, he walked on water, and the mist formed a bridge under his feet. Karto started to worry.",
+            "He saw Mist sitting at the window more and more often, talking to something invisible. 'Don't go into the swamp,' said Karto one morning. 'I've lost a lot there.' Mist looked at him with gray eyes. 'I have to know who I am.'"
+          ]
+        },
+        {
+          "number": 3,
+          "title": "The Swamp that Calls",
+          "paragraphs": [
+            "The fog goes over the swamp at dusk. The thick fog greeted him like a hug, and for the first time he felt not cold. In the middle of the swamp, he saw a tall female figure made of mist. 'My son,' he said. 'You're back.'",
+            "'Kenapa kau meninggalkanku?' asked Misty. Perempuan looked down. 'Aku tidak meninggalkanmu. I left you with the humans, because you can't live here forever.' Mist looked down at his hand.",
+            "Tangan once held Karto's hand. Tangan also once held Karto's wife's hand. 'I don't feel like a fog child,' he said. 'I feel like a human child.'"
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Mother Mist",
+          "paragraphs": [
+            "Perempuan mist explains: children of the mist are born from the mist, but must be raised by humans to be able to choose. At adulthood, they must return to the swamp to vote. 'If you choose the human world, you will lose the fog forever. If you choose the fog, you will forget about humans.'",
+            "Mist looked down at his hand. He remembered Karto's hands that lifted him from the swamp, Karto's wife's hands that fed him, the hands of the village children who had laughed at him.",
+            "'I can't choose now,' he said. Perempuan fog nodded. 'I will wait. I've been waiting for years. I can wait a little longer.'"
+          ]
+        },
+        {
+          "number": 5,
+          "title": "Two worlds",
+          "paragraphs": [
+            "Mist went home to the village to think. Karto waited for him on the terrace, his face worried. 'You've been to the swamp, haven't you?' Mist nodded. 'I have to choose.' Karto was silent for a long time, then said, 'I won't arrest you. But remember, the door to this house is always open.'",
+            "That night, Mist sat at the window as usual. The fog outside no longer calls. She just waited, patiently, like a mother waiting for her child to come home.",
+            "Mist stared at him for a long moment, then closed the window. He took a notebook and began to write: 'My name is Mist. I don't know who I am. But I know who loves me.'"
+          ]
+        },
+        {
+          "number": 6,
+          "title": "Return to Village",
+          "paragraphs": [
+            "The mist returns to the swamp at the next full moon. Perempuan mist waited in the middle, his hand outstretched. 'I choose humans,' said the Mist. 'They taught me to eat, speak and love. I can't forget them.'",
+            "Perempuan the mist smiled, and for a moment his face looked like a human face.",
+            "'Then you'll have to take some of us with you.' He blew mist into Mist's chest, and from that day on, Mist could see things that were invisible: spirits in the corners of the house, shadows behind doors, and the mist that always followed his steps."
+          ]
+        },
+        {
+          "number": 7,
+          "title": "Mist Choice",
+          "paragraphs": [
+            "Mist grows into a respected adult in the village. People call him the 'Guardian of the Swamp,' and they come to him when there are strange things in the night. He helps them find lost things, calms children who cry for no reason, and listens to stories they dare not tell others.",
+            "Every dusk, Mist sits at the window and stares at the incoming mist. He no longer felt divided. He is a child of two worlds, and that makes him whole.",
+            "Karto, who was old, sat beside him. 'You're a good boy,' he said. Mist smiled. 'I'm a lucky kid,' he said. 'I have two mothers.'"
+          ]
+        },
+        {
+          "number": 8,
+          "title": "Children of Two Worlds",
+          "paragraphs": [
+            "Years later, the Mist finds another child at the edge of the swamp, wrapped in a thick fog that won't go away. The child looked at him with gray eyes. The mist picked him up and took him home. 'Your name is Mist,' he said. 'And you will grow up to be a good person.'",
+            "The child didn't cry. He just looked at Mist with calm eyes, as if recognizing someone he had been waiting for a long time.",
+            "Mist stared at the swamp in the distance, and for a moment, he saw the mist woman standing among the trees, smiling. Mist nodded slowly, then took the child into the house."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "df-10",
+      "title": "The Last Book of Magic",
+      "author": "Bagas Prasetyo",
+      "genre": "Dark Fantasy",
+      "tagline": "The last words in the book no one has ever read.",
+      "synopsis": "In the forbidden library of the city of Alder, a student named Vina found a magic book whose last page was blank. Every time he reads a page, a part of the world disappears. He had to find a way to close the book before everything disappeared.",
+      "featured": false,
+      "accentIndex": 2,
+      "chapters": [
+        {
+          "number": 1,
+          "title": "Forbidden Library",
+          "paragraphs": [
+            "The Alder library stands in the middle of the city like a cathedral that has forgotten how to pray. The doors were always locked, and only selected students were allowed to enter. Vina is the best student of his class. He knew all the titles on the first shelf by heart, but there was one shelf he should never touch: the black shelf in the west corner.",
+            "Suatu night, when the librarian was asleep, Vina slipped into the black shelf. There, there was only one book: leather-bound, without a title, and the last page was blank.",
+            "Vina opened the book and read the first sentence: 'At the beginning, there was a word. And that word is everything.'"
+          ]
+        },
+        {
+          "number": 2,
+          "title": "First Page",
+          "paragraphs": [
+            "As he finished reading, he heard the sound of something cracking in the distance, like glass breaking softly. He ignored it. The next morning, the clock tower in the town square was gone. People walk past without asking. Only Vina remembered the tower ever standing there.",
+            "Vina read the second page, and this time what was missing was the stone bridge over the river. Third page: flower garden behind the school.",
+            "Every page he reads removes something from the world, and no one notices except Vina. He started to get scared. He tried to close the book, but the pages kept opening by themselves, like a mouth wanting to speak."
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Missing",
+          "paragraphs": [
+            "An old man appeared in his room that night. He wore library robes and carried a lantern. 'You've read it,' he said. 'I expected it.' 'Who are you?' asked Vina. Lelaki was sitting on a chair. 'I am the keeper of this book. It's been three hundred years. Every generation, there is one student who discovers it.'",
+            "'How do I stop it?' The Lelaki looked at him sadly. 'You have to read the last page. But no one knows what is written there.' Vina opens the last page.",
+            "Empty. There was no ink, no writing, just yellow paper that smelled old. He tried to write on it, but the ink disappeared as soon as it touched the paper."
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Penjaga Books",
+          "paragraphs": [
+            "'The page awaits its author,' said the bookkeeper. 'This book is incomplete. Someone has to write the ending.' Vina stared at the blank page for a long time. 'If I write there, what happens?' Penjaga book shook his head. 'I don't know. Nobody ever dared.'",
+            "In the following days, Vina saw the world increasingly empty. The market is gone, the school is gone, even the faces of his friends are starting to fade from his memory. He tried to tell other people, but they didn't understand.",
+            "'Clock tower? What tower?' their teacher said. Vina sat in his room, holding the book. He knew he had to write something on the last page, before everything was lost."
+          ]
+        },
+        {
+          "number": 5,
+          "title": "Blank Page",
+          "paragraphs": [
+            "Vina took a pen and wrote a sentence on the last page: 'And the word stopped.' The book shook, then closed itself. For the first time, the pages no longer opened. Outside the window, the world is starting to return. A clock tower appears on the square, a stone bridge stretches over the river, a flower garden blooms behind the school. No one remembers it ever being lost.",
+            "Penjaga old book handed his lantern to Vina. 'Now it's your turn,' he said. 'Take care of this book.",
+            "Don't let the next student read too far into it.' Vina kept the book on a black shelf, among other books that were not to be touched. Every night, he patrolled the library with a lantern in hand."
+          ]
+        },
+        {
+          "number": 6,
+          "title": "A Shrinking World",
+          "paragraphs": [
+            "Suatu night, he saw a young student sneak into the black shelf. Vina smiled and came closer. 'You want to know what's in that book?' he said. 'Sit down. I'll tell you a story.' The Murid stared at him with wide eyes. 'You're the librarian?' Vina nodded. 'I'm the book keeper. And I'll tell you something your teachers won't tell you.'",
+            "Vina sat next to the student and told him about a book that could erase the world, about a blank page waiting for its author, about the price of a word.",
+            "Murid listens attentively. 'So I can't read it?' asked the student. Vina shook his head. 'You can read. But you have to know what you're reading.'"
+          ]
+        },
+        {
+          "number": 7,
+          "title": "Final Word",
+          "paragraphs": [
+            "Years later, Vina becomes a respected librarian. He turned the black shelf into a shelf of lessons: books about words, about stories, about how words can build and destroy. Murid-students came to him to learn to write, not to read forbidden books.",
+            "Suatu night, he opened the book again. The final page still bears the sentence: 'And the word stopped.' Underneath, there was a new text that had never been there before: 'Thank you for writing finally.",
+            "Now this book can be read safely.' Vina smiled and closed the book. He put it on the front shelf, where everyone could see it."
+          ]
+        },
+        {
+          "number": 8,
+          "title": "Penjaga New",
+          "paragraphs": [
+            "Vina grow old and retire. He handed his lantern to his best student, a girl who liked to write stories. 'Keep this book,' he said. 'And don't forget: words are powerful. Use with caution.' The girl nodded and accepted the lantern with both hands.",
+            "That evening, Vina sat on the library veranda, looking at the city still intact: the clock tower, the stone bridge, the flower gardens. It's all there, because someone once dared to write one sentence.",
+            "Vina smiled and closed his eyes. He felt enough. He has guarded the words, and those words have guarded the world."
+          ]
+        }
+      ]
+    }
+  ]
+}

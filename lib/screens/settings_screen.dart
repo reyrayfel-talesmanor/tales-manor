@@ -21,12 +21,52 @@ class SettingsScreen extends StatelessWidget {
       child: ListView(
         padding: const EdgeInsets.fromLTRB(20, 18, 20, 28),
         children: [
-          Text('Pengaturan', style: ManorTheme.display(size: 26)),
+          Text(state.strings.t('settings'), style: ManorTheme.display(size: 26)),
           const SizedBox(height: 4),
-          Text('Sesuaikan pengalaman membaca Anda', style: ManorTheme.body(size: 13, color: ManorColors.muted)),
+          Text(state.strings.t('settingsSubtitle'), style: ManorTheme.body(size: 13, color: ManorColors.muted)),
           const SizedBox(height: 22),
 
-          _SectionLabel('TAMPILAN BACA'),
+          _SectionLabel(state.strings.t('languageSection').toUpperCase()),
+          _SettingCard(
+            child: Row(
+              children: [
+                const Icon(Icons.language, color: ManorColors.goldSoft, size: 20),
+                const SizedBox(width: 12),
+                Expanded(
+                  child: Text(
+                    state.strings.t('language'),
+                    style: ManorTheme.body(size: 15, color: ManorColors.ivory),
+                  ),
+                ),
+                DropdownButton<String>(
+                  value: state.language,
+                  dropdownColor: ManorColors.charcoal,
+                  underline: const SizedBox(),
+                  style: ManorTheme.body(size: 13, color: ManorColors.goldSoft),
+                  items: const [
+                    DropdownMenuItem(
+                      value: 'id',
+                      child: Text('Indonesia'),
+                    ),
+                    DropdownMenuItem(
+                      value: 'en',
+                      child: Text('English'),
+                    ),
+                    DropdownMenuItem(
+                      value: 'zh_CN',
+                      child: Text('简体中文'),
+                    ),
+                  ],
+                  onChanged: (value) {
+                    if (value != null) state.setLanguage(value);
+                  },
+                ),
+              ],
+            ),
+          ),
+          const SizedBox(height: 22),
+
+          _SectionLabel(state.strings.t('readingAppearance').toUpperCase()),
           _SettingCard(
             child: Column(
               children: [
@@ -35,7 +75,7 @@ class SettingsScreen extends StatelessWidget {
                     const Icon(Icons.format_size, color: ManorColors.goldSoft, size: 20),
                     const SizedBox(width: 12),
                     Expanded(
-                      child: Text('Ukuran Teks', style: ManorTheme.body(size: 15, color: ManorColors.ivory)),
+                      child: Text(state.strings.t('textSize'), style: ManorTheme.body(size: 15, color: ManorColors.ivory)),
                     ),
                     Text(
                       '${state.fontSize.round()} pt',
@@ -55,7 +95,7 @@ class SettingsScreen extends StatelessWidget {
                 Padding(
                   padding: const EdgeInsets.symmetric(horizontal: 4),
                   child: Text(
-                    'Contoh teks: Malam turun perlahan di atas Manor, dan lampu-lampu lorong mulai berbisik.',
+                    state.language == 'en' ? 'Sample text: Night slowly falls over the Manor, and the corridor lights begin to whisper.' : state.language == 'zh_CN' ? '示例文本：夜幕缓缓降临庄园，走廊里的灯光开始低语。' : 'Contoh teks: Malam turun perlahan di atas Manor, dan lampu-lampu lorong mulai berbisik.',
                     style: ManorTheme.body(size: state.fontSize, color: ManorColors.softWhite, height: 1.6),
                   ),
                 ),
@@ -73,10 +113,10 @@ class SettingsScreen extends StatelessWidget {
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
-                      Text('Mode Baca Gelap', style: ManorTheme.body(size: 15, color: ManorColors.ivory)),
+                      Text(state.strings.t('darkMode'), style: ManorTheme.body(size: 15, color: ManorColors.ivory)),
                       const SizedBox(height: 2),
                       Text(
-                        state.darkReading ? 'Latar hitam pekat' : 'Latar kertas sepia',
+                        state.darkReading ? state.strings.t('darkModeDescription') : state.strings.t('sepiaDescription'),
                         style: ManorTheme.body(size: 12, color: ManorColors.muted),
                       ),
                     ],
@@ -92,7 +132,7 @@ class SettingsScreen extends StatelessWidget {
           ),
 
           const SizedBox(height: 22),
-          _SectionLabel('TENTANG'),
+          _SectionLabel(state.strings.t('about').toUpperCase()),
           _SettingCard(
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
@@ -106,13 +146,18 @@ class SettingsScreen extends StatelessWidget {
                 ),
                 const SizedBox(height: 8),
                 Text(
-                  'Perpustakaan cerita gothic gelap. ${state.stories.length} cerita orisinal, '
-                  '${state.stories.fold<int>(0, (s, e) => s + e.chapters.length)} bab, 6 genre. '
-                  'Seluruh konten tersimpan di perangkat — dapat dibaca tanpa internet.',
+                  state.language == 'en'
+                      ? 'A dark gothic story library. ${state.stories.length} original stories, ${state.stories.fold<int>(0, (s, e) => s + e.chapters.length)} chapters, 6 genres. All content is stored on your device and can be read offline.'
+                      : state.language == 'zh_CN'
+                          ? '一座黑暗哥特风格的故事图书馆。收录 ${state.stories.length} 个原创故事，${state.stories.fold<int>(0, (s, e) => s + e.chapters.length)} 个章节，6 种类型。所有内容均保存在设备上，无需联网即可阅读。'
+                          : 'Perpustakaan cerita gothic gelap. ${state.stories.length} cerita orisinal, ${state.stories.fold<int>(0, (s, e) => s + e.chapters.length)} bab, 6 genre. Seluruh konten tersimpan di perangkat — dapat dibaca tanpa internet.',
                   style: ManorTheme.body(size: 13.5, color: ManorColors.softWhite, height: 1.55),
                 ),
                 const SizedBox(height: 10),
-                Text('Versi 1.1.0', style: ManorTheme.body(size: 12, color: ManorColors.muted)),
+                Text(
+                  '${state.language == 'en' ? 'Version' : state.language == 'zh_CN' ? '版本' : 'Versi'} 1.1.0',
+                  style: ManorTheme.body(size: 12, color: ManorColors.muted),
+                ),
               ],
             ),
           ),

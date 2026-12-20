@@ -38,7 +38,7 @@ class StoryDetailScreen extends StatelessWidget {
             ),
             actions: [
               IconButton(
-                tooltip: bookmarked ? 'Hapus dari tersimpan' : 'Simpan cerita',
+                tooltip: bookmarked ? state.strings.t('removeSaved') : state.strings.t('saveStory'),
                 icon: Icon(
                   bookmarked ? Icons.bookmark : Icons.bookmark_border,
                   color: bookmarked ? ManorColors.gold : ManorColors.ivory,
@@ -48,7 +48,7 @@ class StoryDetailScreen extends StatelessWidget {
                   if (context.mounted) {
                     ScaffoldMessenger.of(context).showSnackBar(
                       SnackBar(
-                        content: Text(bookmarked ? 'Dihapus dari tersimpan' : 'Disimpan ke bookmark'),
+                        content: Text(bookmarked ? state.strings.t('removedMessage') : state.strings.t('savedMessage')),
                         duration: const Duration(seconds: 1),
                       ),
                     );
@@ -83,7 +83,7 @@ class StoryDetailScreen extends StatelessWidget {
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   Text(
-                    story.genre.toUpperCase(),
+                    state.strings.genre(story.genre).toUpperCase(),
                     style: const TextStyle(
                       fontSize: 11,
                       letterSpacing: 2,
@@ -95,21 +95,21 @@ class StoryDetailScreen extends StatelessWidget {
                   Text(story.title, style: ManorTheme.display(size: 30)),
                   const SizedBox(height: 6),
                   Text(
-                    'oleh ${story.author}',
+                    '${state.strings.t('by')} ${story.author}',
                     style: ManorTheme.body(size: 14, color: ManorColors.muted),
                   ),
                   const SizedBox(height: 14),
                   Row(
                     children: [
-                      _MetaPill(icon: Icons.menu_book_outlined, label: '${story.chapters.length} bab'),
+                      _MetaPill(icon: Icons.menu_book_outlined, label: '${story.chapters.length} ${state.strings.t('chapters')}'),
                       const SizedBox(width: 8),
-                      _MetaPill(icon: Icons.schedule, label: '${story.readingMinutes} menit'),
+                      _MetaPill(icon: Icons.schedule, label: '${story.readingMinutes} ${state.strings.t('minutes')}'),
                       const SizedBox(width: 8),
-                      _MetaPill(icon: Icons.text_snippet_outlined, label: '${story.totalWords} kata'),
+                      _MetaPill(icon: Icons.text_snippet_outlined, label: '${story.totalWords} ${state.strings.t('words')}'),
                     ],
                   ),
                   const SizedBox(height: 20),
-                  Text('Sinopsis', style: ManorTheme.display(size: 20)),
+                  Text(state.strings.t('synopsis'), style: ManorTheme.display(size: 20)),
                   const SizedBox(height: 8),
                   Text(
                     story.synopsis,
@@ -143,13 +143,13 @@ class StoryDetailScreen extends StatelessWidget {
                       icon: Icon(progress != null ? Icons.play_arrow_rounded : Icons.auto_stories),
                       label: Text(
                         progress != null
-                            ? 'Lanjutkan · Bab ${story.chapters[progress.chapterIndex.clamp(0, story.chapters.length - 1).toInt()].number}'
-                            : 'Mulai Membaca',
+                            ? '${state.strings.t('continue')} · ${state.strings.t('chapter')} ${story.chapters[progress.chapterIndex.clamp(0, story.chapters.length - 1).toInt()].number}'
+                            : state.strings.t('readNow'),
                       ),
                     ),
                   ),
                   const SizedBox(height: 26),
-                  Text('Daftar Bab', style: ManorTheme.display(size: 20)),
+                  Text(state.strings.t('chapterList'), style: ManorTheme.display(size: 20)),
                   const SizedBox(height: 8),
                 ],
               ),

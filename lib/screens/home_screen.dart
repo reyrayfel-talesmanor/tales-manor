@@ -56,7 +56,7 @@ class HomeScreen extends StatelessWidget {
                         Text('TALES MANOR', style: ManorTheme.display(size: 26).copyWith(letterSpacing: 3)),
                         const SizedBox(height: 2),
                         Text(
-                          'Perpustakaan cerita kelam',
+                          state.strings.t('homeSubtitle'),
                           style: ManorTheme.body(size: 13, color: ManorColors.muted),
                         ),
                       ],
@@ -67,7 +67,7 @@ class HomeScreen extends StatelessWidget {
                       MaterialPageRoute(builder: (_) => SearchScreen(state: state)),
                     ),
                     icon: const Icon(Icons.search, color: ManorColors.goldSoft),
-                    tooltip: 'Cari cerita',
+                    tooltip: state.strings.t('search'),
                   ),
                 ],
               ),
@@ -92,6 +92,7 @@ class HomeScreen extends StatelessWidget {
               child: Padding(
                 padding: const EdgeInsets.fromLTRB(20, 18, 20, 0),
                 child: _ContinueCard(
+                  state: state,
                   story: lastStory,
                   chapterIndex: last.chapterIndex,
                   onTap: () => Navigator.of(context).push(
@@ -113,11 +114,11 @@ class HomeScreen extends StatelessWidget {
               padding: const EdgeInsets.fromLTRB(20, 26, 20, 10),
               child: Row(
                 children: [
-                  Text('Jelajahi Genre', style: ManorTheme.display(size: 21)),
+                  Text(state.strings.t('exploreGenres'), style: ManorTheme.display(size: 21)),
                   const Spacer(),
                   TextButton(
                     onPressed: onOpenLibrary,
-                    child: const Text('Semua', style: TextStyle(color: ManorColors.goldSoft)),
+                    child: Text(state.strings.t('all'), style: const TextStyle(color: ManorColors.goldSoft)),
                   ),
                 ],
               ),
@@ -148,7 +149,7 @@ class HomeScreen extends StatelessWidget {
           SliverToBoxAdapter(
             child: Padding(
               padding: const EdgeInsets.fromLTRB(20, 26, 20, 12),
-              child: Text('Dari Rak Tertua', style: ManorTheme.display(size: 21)),
+              child: Text(state.strings.t('oldestShelf'), style: ManorTheme.display(size: 21)),
             ),
           ),
           SliverToBoxAdapter(
@@ -289,7 +290,7 @@ class _FeaturedBanner extends StatelessWidget {
                         border: Border.all(color: ManorColors.gold.withOpacity(0.4)),
                       ),
                       child: Text(
-                        'UNGGULAN · ${story.genre.toUpperCase()}',
+                        '${state.strings.t('featured')} · ${state.strings.genre(story.genre).toUpperCase()}',
                         style: const TextStyle(
                           fontSize: 10,
                           letterSpacing: 1.4,
@@ -318,7 +319,7 @@ class _FeaturedBanner extends StatelessWidget {
                         const Icon(Icons.menu_book_outlined, size: 15, color: ManorColors.goldSoft),
                         const SizedBox(width: 6),
                         Text(
-                          '${story.chapters.length} bab · ${story.readingMinutes} menit',
+                          '${story.chapters.length} ${state.strings.t('chapters')} · ${story.readingMinutes} ${state.strings.t('minutes')}',
                           style: ManorTheme.body(size: 12.5, color: ManorColors.goldSoft),
                         ),
                         const Spacer(),
@@ -337,10 +338,11 @@ class _FeaturedBanner extends StatelessWidget {
 }
 
 class _ContinueCard extends StatelessWidget {
+  final AppState state;
   final Story story;
   final int chapterIndex;
   final VoidCallback onTap;
-  const _ContinueCard({required this.story, required this.chapterIndex, required this.onTap});
+  const _ContinueCard({required this.state, required this.story, required this.chapterIndex, required this.onTap});
 
   @override
   Widget build(BuildContext context) {
@@ -363,7 +365,7 @@ class _ContinueCard extends StatelessWidget {
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   Text(
-                    'LANJUTKAN MEMBACA',
+                    state.strings.t('continueReading'),
                     style: TextStyle(
                       fontSize: 10,
                       letterSpacing: 1.6,
@@ -375,7 +377,7 @@ class _ContinueCard extends StatelessWidget {
                   Text(story.title, maxLines: 1, overflow: TextOverflow.ellipsis, style: ManorTheme.display(size: 18)),
                   const SizedBox(height: 2),
                   Text(
-                    'Bab ${chapter.number}: ${chapter.title}',
+                    '${state.strings.t('chapter')} ${chapter.number}: ${chapter.title}',
                     maxLines: 1,
                     overflow: TextOverflow.ellipsis,
                     style: ManorTheme.body(size: 12.5, color: ManorColors.muted),

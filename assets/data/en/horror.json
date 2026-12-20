@@ -1,0 +1,845 @@
+{
+  "genre": "Horror",
+  "stories": [
+    {
+      "id": "hr-01",
+      "title": "The House That Counts",
+      "author": "Aksara Wening",
+      "genre": "Horror",
+      "tagline": "Every night, the house counts its occupants.",
+      "synopsis": "A family moves into an old house on the edge of town. Every midnight, they heard consecutive knocking sounds from upstairs, like someone was counting. When the count reaches the wrong number, one of them disappears.",
+      "featured": true,
+      "accentIndex": 5,
+      "chapters": [
+        {
+          "number": 1,
+          "title": "New Home",
+          "paragraphs": [
+            "Dad opened each door upstairs one by one. The rooms are empty, containing only an old cupboard and a mattress without sheets. At the end of the hall, there is a door that cannot be opened. 'Later,' he said to his wife. 'Maybe the key is lost.'",
+            "That night, Sari woke up to see her father standing at the foot of the bed, staring at the ceiling. 'Did you hear?' he whispered. Dad nodded.",
+            "From above, the sound kept beating, regular, like a heart that wouldn't stop. Nobody slept again until morning."
+          ]
+        },
+        {
+          "number": 2,
+          "title": "First Count",
+          "paragraphs": [
+            "In the morning, Dad checked the entire top floor with a tape measure and paper. He drew a floor plan, marked each room, and calculated the area. The result left him speechless: there was an empty space one room wide between room Dika and room Sari that had no door.",
+            "He knocked on the wall. It sounds hollow. Inside, something knocked back, three times, softly, as if in answer. Dad withdrew his hand quickly and covered Sari's ears.",
+            "'Don't tell anyone,' he said. 'We'll look for another house.' But the rental contract has been signed for a year."
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Wrong Numbers",
+          "paragraphs": [
+            "Mother sat in the kitchen long after Sari went to school. He opened the family photo album and looked at page after page. There is a photo of a holiday on the beach: three people. There are birthday photos: three people. In each photo, there is a blank space next to Sari, like someone was cut out of the picture on purpose.",
+            "He closed the album and cried silently. Dad hugged him from behind. 'We have two children,' he said, his voice breaking. 'I know.",
+            "I know.' The two of them stood in the kitchen, holding each other, while upstairs, the knocking started again, earlier than usual, as if impatient."
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Empty Room",
+          "paragraphs": [
+            "In the room, Dad found a small bicycle in the corner, still new, with the auxiliary wheels not yet removed. On the wall, there are crayon drawings: a house, a mango tree, and four people holding hands. Under the picture, the children wrote: 'Wijaya Family'.",
+            "The father sat on the child's bed and held his pillow. The pillow still smelled of children's hair, soap and morning sweat.",
+            "He pressed his face into the pillow and cried like a child. In the doorway, Sari stood, looking at him confused. 'Dad, why are you crying?' Dad couldn't answer."
+          ]
+        },
+        {
+          "number": 5,
+          "title": "House Rules",
+          "paragraphs": [
+            "They read the diary together at the kitchen table. The pages are full of images: houses with eyes, counting stairs, and boys hiding under beds. On one of the pages, there were pictures of four people with numbers above their heads: 1, 2, 3, 4.",
+            "On the final page, the child's writing is larger and more italic: 'I don't want to be counted. I'm hiding.",
+            "If the house doesn't find me, maybe it will stop.' Mother closed the book. 'He's hiding,' he whispered. 'He's hiding somewhere in this house.'"
+          ]
+        },
+        {
+          "number": 6,
+          "title": "Third Night",
+          "paragraphs": [
+            "Mom ran upstairs, opened every cupboard, peeked under every bed. Dad followed, calling out names he couldn't pronounce. Sari stood in the middle of the hall, holding a doll, and said quietly, 'He's in the room that doesn't have a door.'",
+            "They stared at the empty wall. Dad took the hammer and hit it once, twice, until the wooden plank broke.",
+            "Beyond it, there was a narrow, dusty room, and in the corner, a boy sat hugging his knees, looking at them with eyes that had not blinked for a long time. 'I told you not to count,' he said."
+          ]
+        },
+        {
+          "number": 7,
+          "title": "Count down",
+          "paragraphs": [
+            "They counted down together, their voices joining in the dark living room. Every number they spoke made the house vibrate softly, like an engine running out of fuel. The tapping above slowed, then stopped altogether.",
+            "When the number zero is spoken, silence. Then there was the sound of small steps on the stairs. Dika came down slowly, rubbed his eyes, and asked, 'Why are the lights off?' Mother ran to hug him.",
+            "Sari joined in the hug. Dad stood behind them, crying, and for the first time since they moved in, the house felt like home."
+          ]
+        },
+        {
+          "number": 8,
+          "title": "Zero",
+          "paragraphs": [
+            "They packed their things that very night, without waiting for morning. Dika and Sari slept in the car, while mom and dad carried boxes. Before leaving, Dad returned upstairs and closed the bedroom door tightly. 'We have calculated correctly,' he said to the house. 'Don't bother other families.'",
+            "The house was resold three months later to another family. The same real estate agent handed over the keys with the same smile.",
+            "In the diary left under the mattress, on the last page, there was new writing that had never been there before: 'Thank you for calculating correctly. I'll wait for the next one.'"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hr-02",
+      "title": "Room 304 Mirror",
+      "author": "Nara Sastrawijaya",
+      "genre": "Horror",
+      "tagline": "Your reflection in the room doesn't always follow your movements.",
+      "synopsis": "An intern nurse at an old hospital finds a mirror in room 304 that does not reflect the room, but rather another version of the room. Every night, the reflection in the mirror begins to move on its own.",
+      "featured": false,
+      "accentIndex": 5,
+      "chapters": [
+        {
+          "number": 1,
+          "title": "Room 304",
+          "paragraphs": [
+            "Nadia stood in the doorway of room 304 with a bucket and mop. The air inside was colder than the hallway, and the dust on the floor was thick as snow. He turned on the light, but it blinked twice and then went out. He was forced to work by light from a window covered with a black cloth.",
+            "When he pulled the cloth, the afternoon light came in and hit the mirror on the north wall.",
+            "For a moment, Nadia saw his own reflection standing in the middle of the room, but the room in the reflection seemed brighter, cleaner, like a room that someone had just tidied up."
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Wrong Bounce",
+          "paragraphs": [
+            "Nadia finished his work quickly and went out. In the hallway, he met a senior nurse who looked at him with a worried face. 'You are okay?' asked the woman. 'That room...' Nadia shook his head. 'Just dusty.' Perawat senior nodded, but his eyes followed Nadia until he disappeared at the end of the hall.",
+            "That night, Nadia couldn't sleep. He kept thinking about the chair in the mirror, the figure sitting with its back to him. He tried to convince himself that it was just a shadow, tiredness, the reflection of the lights.",
+            "But he still remembered the shape of those shoulders, and the way the head was bowed, like someone who had waited a long time."
+          ]
+        },
+        {
+          "number": 3,
+          "title": "The first night",
+          "paragraphs": [
+            "Nadia stood in the doorway of room 304, flashlight in hand. Inside the mirror, the room was bright with lights that didn't exist in the real world. Perempuan in a nurse's uniform sat in a chair, her back straight, her hands folded in her lap. Nadia waiting. Perempuan is not moving.",
+            "After a few minutes, Nadia dared to step inside. When her feet crossed the threshold, the woman in the mirror turned her head slowly, like someone who had just heard the door open.",
+            "His face was pale, his eyes were tired, and his uniform looked wet at the chest. Nadia stepped back and closed the door with a bang."
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Perawat Other",
+          "paragraphs": [
+            "Perawat the senior stared at Nadia for a long time before speaking. 'Rina worked here ten years ago. She's a good nurse. One night, he went into room 304 to check on a patient. The patient has been dead since the afternoon. We only found his uniform on a chair, folded neatly, as if it had been left there on purpose.'",
+            "'Since then, room 304 has been locked. We said the room was damaged. But actually we are afraid. Every night, someone heard the sound of chairs shifting from inside.",
+            "We never opened it. Until you came.' Perawat senior holds Nadia's hand. 'If you see it, don't stare too long. He's not evil. He's just... trapped.'"
+          ]
+        },
+        {
+          "number": 5,
+          "title": "Invitation",
+          "paragraphs": [
+            "Nadia pressed his palm against the glass. Cold, like touching ice. On the other side, the woman did the same, and for a moment Nadia felt something strange: like two hands joining together, like two heartbeats hearing each other.",
+            "The Perempuan opened his mouth and spoke, but his voice did not come out. Nadia read his lip movements: 'I can't go out. The door is locked from here.' Nadia turned to the door of room 304.",
+            "The door was closed, but not locked. He pushed, and the door opened easily. When he looked back at the mirror, the woman was standing right in front of the mirror, looking at him with expectant eyes."
+          ]
+        },
+        {
+          "number": 6,
+          "title": "Behind the Glass",
+          "paragraphs": [
+            "Nadia realized something that made his blood run cold: in the mirror, the door to room 304 was open, but outside the door there was only darkness, not a hospital hallway. That Perempuan couldn't come out because on his side, there was no world to go to.",
+            "Nadia closed the bedroom door, then opened it again. In the mirror, the door still showed darkness. He tried to turn on the bedroom light, and in the mirror, the light didn't come on.",
+            "'You need the right door,' said Nadia quietly. Perempuan in the mirror nodded, then pointed at Nadia, then at herself. Nadia understood: he had to change places, just for a moment."
+          ]
+        },
+        {
+          "number": 7,
+          "title": "Interchange",
+          "paragraphs": [
+            "Nadia woke up in his own room with a pounding heart. He dreamed he was in a mirror version of room 304: the same walls, the same chairs, but the door opened into cold darkness. The Perempuan sat in a chair, looking at him with a face that resembled his own, only older and more tired.",
+            "'If you want, we can exchange,' said the woman in her dream. 'You're here, I'm outside. Only a while.",
+            "I just want to see the hallway one more time.' Nadia woke up in a cold sweat and looked at the mirror in his own room. The reflection is normal. But for a moment, he saw her smile."
+          ]
+        },
+        {
+          "number": 8,
+          "title": "Broken Mirror",
+          "paragraphs": [
+            "Nadia brought a hammer to room 304 at noon, when the sun came in through the window which was no longer covered by a cloth. Perempuan in the mirror shook his head in panic, pressing both hands against the glass. 'Don't! If you break it, I can't get out forever!'",
+            "Nadia stopped the hammer. He stared at the woman for a long time, then turned to the open bedroom door. 'If I open this door, can you come out?' The Perempuan nodded. Nadia put down the hammer, walked to the door, and opened it wide.",
+            "The wind from the hallway came in, hitting the mirror. When Nadia turned his head, the mirror was empty, reflecting only a dusty and silent room. For the first time in ten years, room 304 felt calm."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hr-03",
+      "title": "Sound in Old Sumur",
+      "author": "Rendra Mahesa",
+      "genre": "Horror",
+      "tagline": "Sumur is not deep. The deep is what waits at the bottom.",
+      "synopsis": "In a dry village, an old well returns to water after decades. Warga began to fetch the water, but every night they heard the voice of a child calling from the bottom of the well. A young man decided to go down and find out.",
+      "featured": false,
+      "accentIndex": 1,
+      "chapters": [
+        {
+          "number": 1,
+          "title": "Juicy Sumur",
+          "paragraphs": [
+            "Joko stood at the edge of the well with other residents, staring at the overflowing water. The water was so clear that he could see the bottom of the deep well, and at the bottom, something gleamed like a coin. An old man held out a bucket, drew water, and drank it. 'Fresh,' he said. Warga cheered again.",
+            "Grandma Joko pulled her arm. 'Don't drink that water,' he whispered. 'Remember the story I told you? Sumur this is no ordinary well.' Joko looked at the water in the bucket.",
+            "On the surface, the reflection of his face looked a little different, younger, like a child's face. He looked away and lowered the bucket."
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Night Voices",
+          "paragraphs": [
+            "Joko sat on the edge of the well until the sound stopped. He lit an oil lamp and looked inside. The water was calm, black, reflecting his face. 'Who is there?' he asked. No answer. Only the echo of his own voice came back from the stone walls, low, like a whisper.",
+            "When he got up to go home, he saw something at the bottom of the well: a small, white hand, stuck to the stone wall, then disappeared into the water.",
+            "Joko ran home without looking back. That night, he locked the door and sat in the kitchen until morning, accompanied by an oil lamp that burned until the end."
+          ]
+        },
+        {
+          "number": 3,
+          "title": "The Drawn",
+          "paragraphs": [
+            "Warga gathered at the village hall. The mother of the missing child cried hysterically, hugged by her husband. 'He was just playing by the well,' he said. 'He never goes far.' A man suggested that the well be covered again with boards. 'Too late,' said Grandma Joko from the corner of the room. 'The Sumur has opened its mouth.'",
+            "That night, Joko sat at the window, staring at the well in the distance. The children's voices were numerous now, overlapping each other, like a chorus out of tune.",
+            "Among those voices, he heard one voice that was clearer: 'Brother... help...' The voice called out to him in a tone that made his chest tight, like the voice of a long-lost brother."
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Grandma's story",
+          "paragraphs": [
+            "Grandma Joko covered her face with both hands. 'In the past, whenever a child was born without a father, we took him to this well. We said the child was taken to town. We never mentioned his name again.' He cried. 'I was still small at that time. I'm just looking. I dare not speak.'",
+            "Joko holds her grandmother's hand. 'Now I will speak,' he said. He took a rope, a flashlight and a knife.",
+            "Joko's grandmother tried to hold him back, but Joko was already walking to the door. 'If I don't come back,' he said, 'tell the people to cover this well with stones, not boards.'"
+          ]
+        },
+        {
+          "number": 5,
+          "title": "Get Down to Basics",
+          "paragraphs": [
+            "Joko descended slowly, his feet stepping on the smooth stone wall. The water beneath him was black and cold, but when he touched it, it didn't wet his clothes. He could breathe, like he was in the open air. In the depths, the walls of the well opened up into a small cave, and inside, small bones lay scattered across the mossy floor.",
+            "A girl sat in the middle of the cave, hugging her knees. Her hair was long and wet, and her dress had faded to gray.",
+            "He looked up when Joko entered. 'You came,' he said. 'I've been calling for a long time. But others also call, and they are stronger.'"
+          ]
+        },
+        {
+          "number": 6,
+          "title": "The Waiting Child",
+          "paragraphs": [
+            "Wati pointed to the corners of the cave. In the darkness, Joko saw many pairs of small eyes, blinking slowly. 'They're angry,' said Wati. 'They never had names. They were never buried. They just want someone to remember.' Joko nodded. 'I will remember,' he said. 'All of you.'",
+            "He took a notebook out of his pocket and started writing. 'What's your name?' he asked the spy in the dark.",
+            "One by one, a small voice said the names: Wati, Slamet, Rini, Bayu, Lastri. Joko wrote it all down, his hands shaking, but he didn't stop until there were no more voices answering."
+          ]
+        },
+        {
+          "number": 7,
+          "title": "Removing Bones",
+          "paragraphs": [
+            "Joko lifted the bones one by one to the surface, assisted by a rope and a basket. Warga, who had refused, finally helped when Grandma Joko stood at the edge of the well and said, 'If you don't help, you will be the same as those who drowned the children.'",
+            "They buried the bones in the village cemetery, one by one, with the names written Joko on wooden boards. Last night, Wati appeared in Joko's dream.",
+            "'Thank you,' he said. 'Now I can go. Them too.' Joko woke up with wet eyes and saw that the sky in the window was already bright."
+          ]
+        },
+        {
+          "number": 8,
+          "title": "Sumur Dry",
+          "paragraphs": [
+            "The next morning, the well was dry again. Warga stood around him, disappointed but no one dared to complain. The missing child was found sitting on the edge of a well, wet and confused, but alive. He didn't remember anything, only said, 'There was a girl who led me home.'",
+            "Joko covered the well with a new board and planted flowers on it. Every night, he sat near her, not because he was afraid, but because he promised to take care of her.",
+            "Sometimes, when the wind blew, the flowers swayed gently, and Joko felt that there were children playing around him, this time with laughter, not tears."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hr-04",
+      "title": "Lift Thirteenth Floor",
+      "author": "Sekar Ayuningtyas",
+      "genre": "Horror",
+      "tagline": "Gedung has twelve floors. His Lift has thirteen.",
+      "synopsis": "A night security guard at an office building discovered that the elevator in his building had a button for the thirteenth floor that was not on the floor plan. Every time someone presses them, they never come back the same way.",
+      "featured": false,
+      "accentIndex": 4,
+      "chapters": [
+        {
+          "number": 1,
+          "title": "Missing Buttons",
+          "paragraphs": [
+            "Rudi stared at the button for a long time. The writing was faint, like it had been scratched with a fingernail, and the color was darker than the other buttons. He took out his cell phone and took a photo of the panel. In the photo, button 13 is clearly visible. He sent the photo to a senior security guard, but there was no reply.",
+            "Pukul two in the morning, Rudi completed patrol and returned to post. He opened the handover notebook. On the last page, there was handwriting that wasn't his: 'Don't go up to 13.",
+            "Kalau you rise, you must be remembered.' Rudi looked at the writing, then looked at the elevator at the end of the lobby. The elevator door opened slowly, as if calling."
+          ]
+        },
+        {
+          "number": 2,
+          "title": "First Pressure",
+          "paragraphs": [
+            "The hallway on the 13th floor was long and quiet. The yellow lights on the ceiling flickered slowly, and the air smelled of chalk and old paper. Rudi walked slowly, flashlight in hand, and each step sounded like two steps: hers, and something following behind.",
+            "At the end of the hall, the door marked 'Archive Room' was half open. The light of the table lamp leaked from the gap. Rudi pushed the door and entered.",
+            "Shelves full of files rose to the ceiling, and on the table, the guest book was open. The last Nama on the page: 'Rudi', with tonight's date. Underneath, the small print: 'Not back yet.'"
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Archive Room",
+          "paragraphs": [
+            "Rudi turned the page of the guest book. Nama-the names are from different years: 1998, 2004, 2011, 2019. Next to each name, there is the writing 'Not yet back', except for a few that say 'Back'. Nama-the returned name is written in lighter ink.",
+            "He heard footsteps in the hallway. He quickly closed the book and hid behind the shelf. A well-dressed man passed by, carrying a briefcase, walking towards the elevator.",
+            "His face was blank, his eyes staring straight ahead. Rudi didn't know him, but he was sure the man wasn't on the 13th floor. Lelaki had just gotten lost."
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Return",
+          "paragraphs": [
+            "Rudi went home with shaking hands. He sat in the kitchen, turned on the light, and looked at the clock. Pukul 03.00. He only got into the elevator at 01.00. Two hours were gone, like they were erased from his life. He checked his phone: there was no signal, and the battery had dropped from 80 percent to 12 percent.",
+            "The next morning, he asked the senior security guard. The Lelaki looked at him with a strange face. 'Thirteenth floor? Gedung is only twelve floors, Rudi.",
+            "You're dreaming.' Rudi shows a photo of the elevator panel on his cell phone. The photo no longer exists. The phone gallery is empty, as if it had just been formatted."
+          ]
+        },
+        {
+          "number": 5,
+          "title": "The One Who Didn't Return",
+          "paragraphs": [
+            "Rudi checked the CCTV footage repeatedly. The employee entered the elevator at 23.52, pressed the button, then the elevator went up. Numbers on screen: 12... 13. The door opens, the employee leaves, and the door closes. Lift went back down to the lobby. The door is open. Empty.",
+            "Rudi recorded the time in his little book. He also noted the employee's name: Pak Hendra, finance.",
+            "That night, he sat at the post and wrote the name over and over on the paper, like someone who was afraid of forgetting. 'Pak Hendra,' he whispered. 'Pak Hendra. Financial department. Have two children.'"
+          ]
+        },
+        {
+          "number": 6,
+          "title": "Guest Book",
+          "paragraphs": [
+            "Rudi returned to the 13th floor the next night. The guestbook was still on the table, and the name Pak Hendra was written on the last page, with the words 'Not yet back'. On the back page of the book, there is a note: 'This floor holds people who are not remembered. Kalau you want to go out, you have to be remembered by someone downstairs.'",
+            "Rudi closed the book and stared at the archive shelves. On one of the shelves, there is a folder with the name Pak Hendra. He opened it: family photo, copy of KTP, work certificate.",
+            "On the back of the family photo, there is a small child's handwriting: 'To Dad, I hope you come home soon.' Rudi kept the photo in his pocket."
+          ]
+        },
+        {
+          "number": 7,
+          "title": "Remembered",
+          "paragraphs": [
+            "Rudi called Pak Hendra's wife. The Perempuan answered in a tired voice. 'My husband has been missing since two days ago,' he said. 'The police said maybe he went alone. But he couldn't possibly leave. The children are waiting for him.' Rudi took a breath. 'Mom, I need you to remember your husband. Every day. Say his name out loud. Never forget.'",
+            "The Perempuan cried, but promised. Every morning, she says her husband's name in front of the children, like a prayer. Every night, she puts a photo of her husband on the dining table.",
+            "A week later, Pak Hendra appeared in the building lobby, confused, as if he had just woken up from a long sleep. He didn't remember anything about the 13th floor."
+          ]
+        },
+        {
+          "number": 8,
+          "title": "Missing Button",
+          "paragraphs": [
+            "Rudi checked the lift panel the next day. Button 13 is no longer there. The panel is smooth, like it has never been scratched. He stared at his reflection in the shiny elevator doors, and for a moment, he saw a long hallway with yellow lights behind him. He blinked, and the reflection returned to normal.",
+            "He never told anyone what happened. But every night, he goes on patrol with a list of employee names, and he calls them out loud one by one.",
+            "Gedung Wisma Cakra still has twelve floors. But Rudi knew, somewhere between the numbers 12 and 14, there was a space waiting to be remembered."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hr-05",
+      "title": "Whispering Gardens",
+      "author": "Bagas Prasetyo",
+      "genre": "Horror",
+      "tagline": "The Tanaman in the garden grew from something that wasn't supposed to be buried.",
+      "synopsis": "A botanist inherits his grandmother's garden in a remote village. He discovered strange plants that whispered in the night, and their roots grew from unregistered graves.",
+      "featured": false,
+      "accentIndex": 1,
+      "chapters": [
+        {
+          "number": 1,
+          "title": "Heritage Gardens",
+          "paragraphs": [
+            "Dimas walked between the plant beds, touching the warm leaves. The soil in the garden was loose and dark, as if it had just been plowed. In the corner, there was a tree whose trunk was as big as an adult's thigh, with dark red fruit hanging low. He picked one and cut it open. Inside, the seed is black and pulsates slowly.",
+            "He threw the fruit away and wiped his hands on his trousers. That night, he slept in his grandmother's room, under a blanket that smelled of chalk and wood.",
+            "Before going to bed, he closed the window tightly. But the whispering voice still came in, slowly, like water seeping through a crack in the wall."
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Bisikan",
+          "paragraphs": [
+            "Dimas stood at the window, looking out at the dark garden. The Bisikan now sounded like the words: 'Take it out...' 'We're cramped...' 'The ground is heavy...' He closed the window and drew the curtains. But the voice was still there, as if it came from inside his own head.",
+            "In the morning, he checked the soil around the plants. At a depth of half a meter, he discovered a different layer of soil: blacker, damper and sweet-smelling.",
+            "Inside, there were pieces of cloth, buttons, and a silver ring that was still intact. Dimas stared at the ring for a long time. On the inside is engraved the name: 'Siti'."
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Wrong Roots",
+          "paragraphs": [
+            "Dimas digs deeper and wider. Each hoe uncovered a layer of soil filled with human remains: bones, teeth, pieces of clothing. He gathered them on a tarp and covered his mouth with his hand. The garden is not a garden. That's a grave.",
+            "He sat on the ground, staring at the pile of bones. The surrounding Bisikan grew louder, like people talking at once.",
+            "'We can't leave,' said one of the voices, clearer than the others. 'The roots are holding us back. Pull out the roots, and we can go.'"
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Unnamed Grave",
+          "paragraphs": [
+            "Dimas read her grandmother's diary late at night. The pages are full of notes about plants, the weather, and the names of people. 'The year is 1972. The village has no cemetery. We buried them in the garden. Tanaman thrives. They never really go away.'",
+            "On the next page: 'I planted red flowers on top of every grave. Bunga it grows out of them. Every night, they whisper. I can't listen anymore.",
+            "I will leave this village.' Dimas closed the book. Her grandmother left the village, left this garden, and never returned. Now he understood why."
+          ]
+        },
+        {
+          "number": 5,
+          "title": "The Whispering One",
+          "paragraphs": [
+            "Dimas sat in the middle of the garden with an oil lamp beside him. The Bisikan was now clear: 'Get us out...' 'We can't move...' 'Please...' He looked at the plants around him. The trunks pulsed softly, like pulses, and the leaves swayed without wind.",
+            "He touched one of the stems. Beneath the bark, he felt something warm and throbbing. 'I'll get you guys out,' he said.",
+            "The Bisikan stopped for a moment, then there was a sound like a long sigh, many people sighed at the same time."
+          ]
+        },
+        {
+          "number": 6,
+          "title": "Revoke",
+          "paragraphs": [
+            "Dimas started pulling out the plants one by one. Each root that was pulled out made a long gasping sound, like a person was finally able to breathe. He worked all night, his hands were raw, his back was sore, but he didn't stop. When the sun rose, the garden was empty, only loose soil and bones that he had collected in one corner.",
+            "Bisikan it stops. For the first time, the garden was silent. Dimas sat on the ground, staring at the pile of bones, and cried silently.",
+            "He didn't know who they were, but he felt like he had just released a lot of people from a long prison."
+          ]
+        },
+        {
+          "number": 7,
+          "title": "Burial",
+          "paragraphs": [
+            "Dimas buried the bones in the village cemetery, with a simple ceremony. Villagers came, although no one claimed to know him. An old woman cries in front of the grave. 'That's my brother,' he said. 'He disappeared in 1972. We said he wandered away.'",
+            "Dimas laid flowers on the grave. Bunga is normal, not the crimson flower from the garden. 'Forgive us,' he said to the graves.",
+            "'You will not be forgotten again.' The old woman held his hand. 'Thank you,' he said. 'I've waited fifty years to say that.'"
+          ]
+        },
+        {
+          "number": 8,
+          "title": "New Gardens",
+          "paragraphs": [
+            "Dimas planted vegetables in the garden. Tomatoes, chilies, kale. A regular Tanaman that doesn't whisper. Every evening, he sat on the terrace and looked out at his garden. There was no sound, just the wind and crickets. He started sleeping soundly again.",
+            "One night, he saw a small shoot growing in the corner of the garden. The leaves are dark green, the flowers are dark red. Dimas stared at it for a long moment, then pulled it out carefully. 'Not anymore,' he said.",
+            "'You are free.' He planted a white flower in that place, and it grew quietly, without a whisper, without a beat, just an ordinary flower that bloomed every morning."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hr-06",
+      "title": "Rekaman Lastly",
+      "author": "Aksara Wening",
+      "genre": "Horror",
+      "tagline": "Kamera it records something that is invisible to the eye.",
+      "synopsis": "A film student finds an old camera at a flea market. Every time he records, a figure appears in the recording but is not visible in the real world. The figure gets closer with each recording.",
+      "featured": false,
+      "accentIndex": 2,
+      "chapters": [
+        {
+          "number": 1,
+          "title": "Kamera Flea",
+          "paragraphs": [
+            "Rafi took the camera to his room and put it on the table. The Kamera was heavy, made of black metal with large lenses that stared like eyes. He turned it on, and the small screen beside him lit up a pale green. On the screen, it said: 'REC 00:00:00'.",
+            "He films his room for a minute: table, bookshelf, bed, window. When he replayed it, everything was normal. He smiled and put the camera on the shelf.",
+            "That night, he slept soundly, not knowing that the camera was still on, recording the darkness, and something in the darkness began to move."
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Figure in Rekaman",
+          "paragraphs": [
+            "Rafi replayed the recording over and over again. The Perempuan was standing by the door, her back to him, her long hair falling to her waist. Her clothes were white, like a nightgown. Rafi turned to the door. There's no one. He turned on the lights, checked the entire room, even opened the cupboard. Empty.",
+            "He sat in front of the camera, staring at the screen. 'Who are you?' he asked. The Kamera did not answer.",
+            "But on the screen, the woman turned her head slightly, as if listening. Rafi turned off the camera with shaking hands. That night, he slept with the light on."
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Closer",
+          "paragraphs": [
+            "Rafi tried to delete the recording, but the files reappeared. He tried to turn off the camera, but it turned on by itself every night, at exactly two in the morning. He tried to throw it in the cupboard, but the next morning the camera was on the table, its lens staring at him.",
+            "Every night, the woman got closer. The fifth night, he stood beside Rafi's table, his face still blurry. The sixth night, he sat on the edge of the bed, looking at Rafi who was pretending to sleep.",
+            "Rafi felt a chill beside him, and for a moment, he heard her voice whisper, 'I just want to be seen.'"
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Previous Owner",
+          "paragraphs": [
+            "Rafi looked for information about the camera on old film forums. He found a post uploaded five years ago: 'I bought this camera from my friend. He said he was recording something. Since then he never left the room. Does anyone know how to turn this camera off?' No replies. The uploader's account is no longer active.",
+            "Rafi sent a private message to that account. No answer. He looked for the account name on other social media, and found an account that had not been updated for a long time.",
+            "His profile photo is a portrait of a young man with a camera around his neck. Her bio says: 'Don't record alone.'"
+          ]
+        },
+        {
+          "number": 5,
+          "title": "The Unmade Rekaman",
+          "paragraphs": [
+            "One morning, Rafi discovered a new file on the camera. He didn't record anything last night. He turned it around. Rekaman shows his room, from the same angle, but Rafi is sleeping in bed. The Perempuan sat beside him, looking at him. At the end of the recording, the woman turned to the camera and smiled.",
+            "For the first time, his face was clearly visible. It was Rafi's own face, but older and paler, with tired eyes and a smile he never made.",
+            "Rafi dropped the camera. He looked at his reflection in the mirror. His face is still young. But he felt that something inside him was aging."
+          ]
+        },
+        {
+          "number": 6,
+          "title": "Same Face",
+          "paragraphs": [
+            "Rafi realized something: the camera wasn't recording the ghost. He records another version of himself, the version that lives inside the camera, waiting to come out. Each recording brings that version closer. And every night, he gets closer to replacing Rafi.",
+            "He tried to smash the camera with a hammer. The hammer bounced, as if it had hit a rock. He tried to burn it, but the fire did not touch the metal.",
+            "He tried to bury it in the yard, but the next morning the camera was on the table, clean, as if it had just been washed."
+          ]
+        },
+        {
+          "number": 7,
+          "title": "Destroying Kamera",
+          "paragraphs": [
+            "Rafi took the camera to the river and threw it into the deep water. The Kamera sinks, and the bubbles rise to the surface and disappear. Rafi felt relieved. He went home and slept soundly for the first time in a week.",
+            "The next morning, the camera was on his bedroom table. Dry, intact, and the lens looked at him like an eye. On the small screen, it said: 'You can't throw me away.",
+            "I am you.' Rafi sat in front of the camera for a long time, staring into the lens, and for the first time, he felt unafraid. He felt tired."
+          ]
+        },
+        {
+          "number": 8,
+          "title": "Rekaman Lastly",
+          "paragraphs": [
+            "Rafi sits in front of the camera. 'What do you want?' he asked. The Kamera turns on by itself. On the screen, the woman smiled. 'I just wanted to get out,' he said. 'You've recorded quite a lot. Now it's my turn.'",
+            "Rafi nodded slowly. 'Okay,' he said. 'But promise me one thing. Don't record other people.' The Perempuan stared at him for a long moment, then nodded. The camera screen flashed, and Rafi felt himself being pulled in, as if falling into water.",
+            "The last Rekaman found on the camera shows an empty Rafi room. At the table, there was an old man looking at the camera with a tired face. He raised his hand and waved. Then the recording stops."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hr-07",
+      "title": "Uninvited Guests",
+      "author": "Nara Sastrawijaya",
+      "genre": "Horror",
+      "tagline": "Each party has one more chair.",
+      "synopsis": "A family is having a birthday party at their old house. When they counted the guests, the number was always one more. No one knew who the extra guests were, until he started choosing who would go home.",
+      "featured": false,
+      "accentIndex": 5,
+      "chapters": [
+        {
+          "number": 1,
+          "title": "Birthday party",
+          "paragraphs": [
+            "Sinta stood in the kitchen, counting the dirty dishes. Dua twenty-two. He counted again. Dua twenty-two. He looked at the pile of plates, then looked at the empty dining table. In the corner of the dining room, the extra chair is still there, with seat marks on the cushions.",
+            "She called her husband. 'Kursi what?' her husband asked, looking at the corner in confusion. 'I don't see any extra seats.' Sinta turned to that corner.",
+            "The chair is still there, obviously, with the carved wooden back. He rubbed his eyes. The Kursi stays there. 'Maybe I'm tired,' he said, but he didn't believe his words."
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Kursi Blank",
+          "paragraphs": [
+            "Sinta opened the small book. The list of party guests' names was neatly written, and at the bottom, his own name: 'Sinta', with a check mark. On the next page, there is a list of other names with older dates. Some names have been crossed out, some have not.",
+            "He turned page after page. Nama-the names crossed out are family members who disappeared: uncles, aunts, cousins. It's all gone after the party.",
+            "On the last page, there was a note: 'The guest chose the happiest. He wants to feel that happiness.' Sinta closed the book and looked at Lala who was sleeping in his room."
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Who Counts",
+          "paragraphs": [
+            "Sinta asked her mother-in-law. The old woman looked at the book in Sinta's hand with a pale face. 'That's the family guest book. Every party, there is one uninvited guest. He chose one person to take home.'",
+            "'Take it home where?' Mother-in-law shook her head. 'No one knows. Those who leave never return. But they didn't die. They just... don't exist.' Sinta looked at Lala who was playing in the yard.",
+            "'Why did I never know?' Mother-in-law lowered her head. 'Because we promised not to talk about it. But now you've found the book.'"
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Previous Guests",
+          "paragraphs": [
+            "Sinta checked the book again. Nama-the name crossed out is the family member who disappeared. On the last page, there was a note: 'The guest chose the happiest. He wants to feel that happiness.'",
+            "Sinta looked at Lala, who was sleeping soundly in his room. The child smiled in his sleep, as if he had just had a sweet dream.",
+            "Sinta closed the door to Lala's room quietly, then sat on the hallway floor, holding the book. 'Don't take my child,' he whispered. 'Take me.'"
+          ]
+        },
+        {
+          "number": 5,
+          "title": "Crossed Out Nama",
+          "paragraphs": [
+            "Seven nights after the party, Sinta woke up to the sound of chairs shifting in the dining room. He went down and saw that the extra chair had been pulled out. Above him, there was an indistinct, shadow-like figure sitting. The Sosok turned to look at him. 'I choose,' he said. The sound was like the sound of many people talking at once.",
+            "Sinta stood in front of the figure. 'Don't take my child,' he said. 'Take me.' The Sosok fell silent. 'You're not happy,' he said.",
+            "'I only take the happy ones.' Sinta swallowed hard. 'Then I will make myself happy,' he said. 'I'll be happy every day, until you can't tell the difference.'"
+          ]
+        },
+        {
+          "number": 6,
+          "title": "Seventh Night",
+          "paragraphs": [
+            "The Sosok stared at Sinta for a long time. 'You can't pretend to be happily ever after,' he said. 'I can,' said Sinta. 'I have children. I have a reason to be happy every day.' The Sosok fell silent, then slowly faded away, like smoke blown by the wind.",
+            "Sinta stood in the dining room until morning. When Lala came down for breakfast, Sinta smiled and prepared pancakes.",
+            "'Mother is very happy today,' said Lala. Sinta nodded. 'Mum is always happy,' he said. And for the first time, he felt that the smile wasn't fake."
+          ]
+        },
+        {
+          "number": 7,
+          "title": "Choose",
+          "paragraphs": [
+            "Sinta threw another party, but this time he didn't invite anyone. He sat in the dining room with Lala, eating cake, and laughing. The additional Kursi remains empty. There was no figure sitting there. The guestbook was missing from the drawer.",
+            "Since that day, Sinta always smiled. The neighbors thought it was strange, but Lala didn't care. Her mother was happy, and that was enough.",
+            "One night, Lala asked, 'Mom, why don't we ever have big parties anymore?' Sinta stroked his son's hair. 'Because small parties are more fun,' he said. 'And because Mother doesn't want any uninvited guests.'"
+          ]
+        },
+        {
+          "number": 8,
+          "title": "Last Party",
+          "paragraphs": [
+            "Years later, Lala grows into an adult woman. He found the guestbook in the attic, hidden in his old toy box. On the last page, there was new writing: 'The guest never returned. He couldn't find anyone happy enough to take.'",
+            "Lala took the book to his mother. Sinta read it, then smiled. 'I told you,' he said. 'Happiness is not something that can be stolen.",
+            "It has to be made by yourself, every day.' He closed the book and placed it on the shelf, among the family photo albums. Outside, the sun was shining brightly, and Sinta prepared tea for the two of them."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hr-08",
+      "title": "Jembatan Fog",
+      "author": "Rendra Mahesa",
+      "genre": "Horror",
+      "tagline": "Jembatan only appears in fog. And not everyone who crosses reaches it.",
+      "synopsis": "In a small town, there is an old bridge that is only visible in thick fog. Residents believe the bridge connects the worlds of the living and the dead. A young man who lost his older brother decides to cross over and bring him back.",
+      "featured": false,
+      "accentIndex": 1,
+      "chapters": [
+        {
+          "number": 1,
+          "title": "Jembatan Appears",
+          "paragraphs": [
+            "Adit stood on the riverbank, staring at the bridge that appeared slowly from the mist. Jembatan is made of rotten wood, with hanging ropes. At the end, the fog swallowed everything. He remembered the words of his parents: 'Never cross. You're not coming back.'",
+            "But he also remembered the smiling face of his older brother, Rina, in the photos in the living room.",
+            "He remembered the way Rina called his name, the way Rina set aside food for him, the way Rina cried when he fell off his bicycle. 'I will return,' he said to the river. 'I'll take him home.'"
+          ]
+        },
+        {
+          "number": 2,
+          "title": "First Mist",
+          "paragraphs": [
+            "Adit stepped onto the bridge. The wood creaked, but held its weight. He walked slowly, one step after another, and each step felt like he was pressing something soft under his feet. In the middle of the bridge, the fog began to thicken, and the sound of the river below disappeared.",
+            "He saw people walking in the same direction. They didn't turn around, didn't speak. Their Wajah is empty. An old woman walked beside him. 'You're alive,' he said.",
+            "'Why are you here?' 'I'm looking for my brother,' said Adit. The woman shook her head. 'Those who have crossed cannot return. They have become part of the mist.'"
+          ]
+        },
+        {
+          "number": 3,
+          "title": "People in Jembatan",
+          "paragraphs": [
+            "Adit arrived at the end of the bridge. Ahead, there was a city that looked like his own, but silent and gray. People wander aimlessly, like shadows. Among them, Adit saw a familiar figure: Rina, sitting on a park bench, staring blankly.",
+            "Adit ran towards him. 'Sis!' Rina turned his head. His eyes were blank, but there was something in them that recognized Adit.",
+            "He raised his hand, slowly, like someone who was just learning to move his body. 'Adit?' he said. His voice was like a whisper. 'You... here?' Adit held his hand. Cold, but real."
+          ]
+        },
+        {
+          "number": 4,
+          "title": "End Jembatan",
+          "paragraphs": [
+            "Adit took Rina by the hand. 'Let's go home,' he said. Rina followed, but his steps were slow, like a heavy person leaving something behind. In the middle of the bridge, the fog began to thicken. Whispering sounds came from all directions: 'Give it back... give it back...'",
+            "Adit holds Rina's hand harder. 'Don't let go,' he said. 'I'm taking you home.' Rina looked at him.",
+            "'I can't,' he said. 'I have become part of the mist.' Adit shook his head. 'You're still Rina. You're still my older brother. Come on.'"
+          ]
+        },
+        {
+          "number": 5,
+          "title": "Bringing It Home",
+          "paragraphs": [
+            "When they almost reached the edge, the fog closed the bridge in front of them. A tall figure stood there, made of mist. 'You brought something that wasn't yours,' he said. 'If you want to take him, you have to give something in return.'",
+            "'What?' asked Adit. The Sosok pointed at his chest. 'Your memories of him. If you take him home, you won't remember who he is.' Adit looked at Rina.",
+            "Wajah her brother was still the same, but his eyes were starting to show signs of life. 'If I don't remember who he is, what's the point of bringing him home?' he asked."
+          ]
+        },
+        {
+          "number": 6,
+          "title": "Price Crossing",
+          "paragraphs": [
+            "The Sosok shrugged. 'You'll have someone at home. You won't know who.' Adit was silent for a long time. He looked at Rina, then at the bridge behind him, then at the gray city in the distance. 'I can't,' he said. 'I want to remember it.'",
+            "He let go of Rina's hand. Rina looked at him, and for a moment, there was sadness in his eyes. 'Thanks for coming,' he said.",
+            "'I don't want you to forget me.' Adit cried. 'I will never forget you,' he said. 'I will remember you every day.'"
+          ]
+        },
+        {
+          "number": 7,
+          "title": "Option Adit",
+          "paragraphs": [
+            "Adit walked back to the river bank alone. The fog covered the bridge behind him, and when he turned around, it was gone. He came home with tears on his cheeks. He remembered Rina: his laugh, his voice, the way he called Adit's name. It was worth more than bringing it home with no memory.",
+            "Since that night, Adit never crossed again. But whenever the fog fell, he sat on the bank and spoke to the fog, as if Rina was still listening.",
+            "He told me about school, about his work, about his family. Sometimes, he felt the mist move slowly, as if answering."
+          ]
+        },
+        {
+          "number": 8,
+          "title": "Back Alone",
+          "paragraphs": [
+            "Years later, Adit gets married and has children. He named his child Rina. Every time the fog fell, he took his son to the river bank and told him about his kind aunt, who loved to laugh and always set aside food for his little brother.",
+            "The child stared at the mist with big eyes. 'Auntie is there?' he asked. Adit nodded. 'Aunts are everywhere,' he said.",
+            "'In the mist, in the river, in your heart.' The child smiled and waved at the mist. Adit waved too, and for a moment, he felt the mist wave back."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hr-09",
+      "title": "Boneka from Night Market",
+      "author": "Sekar Ayuningtyas",
+      "genre": "Horror",
+      "tagline": "Boneka doesn't like being left behind.",
+      "synopsis": "A girl buys an old doll at the night market. Since then, the doll has always moved, and every night he hears the sound of a small child crying in his room. He had to return the doll before he himself was made into a doll.",
+      "featured": false,
+      "accentIndex": 0,
+      "chapters": [
+        {
+          "number": 1,
+          "title": "Boneka at the Night Market",
+          "paragraphs": [
+            "Mila took the doll home and put it on her study table. The Boneka sat there, looking at him with shiny black button eyes. Mila smiled and stroked the doll's hair. 'You're my new friend,' he said. 'My name is Mila.'",
+            "That night, Mila slept soundly. The next morning, the doll was in the window seat, facing outside. Mila thought her mother moved it.",
+            "'I didn't touch him,' said his mother. Mila put it back on the table. The next morning, the doll was on her bed, looking up at her with shiny button eyes."
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Changing Places",
+          "paragraphs": [
+            "Mila started to feel uncomfortable. He put the doll on the top shelf, where no one could reach it. The next morning, the doll was on the floor, next to her bed, as if it had just come down on its own.",
+            "That night, Mila woke up to the sound of a small child crying. The sound came from the corner of the room, where the doll was sitting. Mila turns on the light. The Boneka was silent, staring at him.",
+            "But the crying continued, low and sad. 'Who are you?' Mila whispered. The sound stopped. Then came a whisper: 'I used to be like you.'"
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Crying Voice",
+          "paragraphs": [
+            "Mila dreamed about a girl named Sari, who lived in an old house and liked playing with dolls. Suatu days, Sari sick and died. His beloved Boneka was placed in the coffin with his body. But the doll was not buried. He returned to the night market, waiting for other children to play with.",
+            "Mila woke up in a cold sweat. The Boneka was beside him, and for a moment, he saw the little girl's face in her button eyes.",
+            "'You're Sari?' Mila whispered. The Boneka didn't answer, but his head moved slightly, as if nodding."
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Story Boneka",
+          "paragraphs": [
+            "Since that night, the doll started moving more frequently. Mila found it on the floor, on a shelf, under a table. Sometimes he heard the sound of a child laughing. Mila started to get scared. He tried to throw the doll in the trash, but the next morning it was in his room again.",
+            "He tried to burn it, but the fire wouldn't touch the cloth. The Boneka just stared at him with cold button eyes.",
+            "Mila sat on the floor of the room, hugged his knees, and cried. 'I don't want to be a puppet,' he said. The Boneka stared at him, and for a moment, Mila saw sadness in the button's eyes."
+          ]
+        },
+        {
+          "number": 5,
+          "title": "Playmates",
+          "paragraphs": [
+            "Mila took the doll back to the night market. The stall was still there, but the seller was different: an old woman with white hair. 'You're carrying a Sari doll,' he said. 'He has chosen you.'",
+            "'I don't want to,' said Mila. The old Perempuan shook his head. 'If you don't want to, you should give him another friend.",
+            "Or you yourself will become a puppet.' Mila looked down at the doll in her hands. 'Why did he choose me?' The old Perempuan smiled. 'Because you are a sweet child. He likes cute children.'"
+          ]
+        },
+        {
+          "number": 6,
+          "title": "Back to Market",
+          "paragraphs": [
+            "Mila looked at the doll. He remembers a dream about Sari, a lonely and sick girl. He felt sorry. 'I won't give you friends,' said Mila. 'But I will play with you. Every day. Until you're not lonely anymore.'",
+            "Boneka was silent. Then, slowly, his eyes blinked. For the first time, he looked like a normal doll. The old Perempuan stared at Mila for a long time, then nodded.",
+            "'You're a brave boy,' he said. 'Maybe that's what Sari needs. Not a friend. But someone who wants to stay.'"
+          ]
+        },
+        {
+          "number": 7,
+          "title": "Option Mila",
+          "paragraphs": [
+            "Mila took the doll home. He put it on the bedroom shelf, where he could see it every day. Every night, he talked to the doll, telling stories about school, about his friends, about his dreams. The Boneka never moved again.",
+            "Suatu morning, Mila found the doll was no longer on the shelf.",
+            "In its place, there was a piece of dark red cloth and a small note: 'Thanks for playing with me.' Mila read the note and smiled. She folded the cloth and kept it in her jewelry box."
+          ]
+        },
+        {
+          "number": 8,
+          "title": "The Quiet Boneka",
+          "paragraphs": [
+            "Years later, Mila grows into an adult woman. She opened her jewelry box and found the dark red cloth. He smiled and told the story of the Sari doll to his child. 'So the doll is gone?' asked his son. Mila nodded. 'He left because he wasn't lonely anymore.'",
+            "The child stared at the dark red cloth in his mother's hand. 'I won't be lonely either,' he said. 'Because I have a mother.' Mila hugged her child.",
+            "Outside, the wind blew gently, and for a moment, Mila felt like there was a smiling little girl in the distance, playing with her dolls, finally happy."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hr-10",
+      "title": "Last Night at Asrama",
+      "author": "Bagas Prasetyo",
+      "genre": "Horror",
+      "tagline": "Asrama was closed for a reason.",
+      "synopsis": "The old Asrama will close at the end of the month. A student living alone there started hearing noises from the empty rooms. He discovers that the dormitory holds secrets about residents who never leave.",
+      "featured": false,
+      "accentIndex": 2,
+      "chapters": [
+        {
+          "number": 1,
+          "title": "Asrama to be Closed",
+          "paragraphs": [
+            "Bima sat in room 12, staring at the ceiling. Asrama was quiet, too quiet for a building that was once full of students. He heard the door open downstairs, then footsteps in the hallway. He thought it was the wind. The second night, he heard footsteps in the hallway, closer.",
+            "He opened his bedroom door and peered into the hallway. The hallway was empty, lit by slowly flashing neon lights.",
+            "At the end of the hall, the door to room 7 was ajar, and light leaked out from the gap. Bima closed the door and locked it. That night, he slept with the light on."
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Empty Room",
+          "paragraphs": [
+            "Bima checked the empty rooms. Everything was dusty, except for one: room 7. The bed was neat, the study table was clean, and there was an open book on it. The book contains daily notes. Tulisan the hand of a student named Andi. The last page is dated two years ago: 'Tonight I will go. I'm not coming back.'",
+            "Bima closed the book. On the back page, there was another sign: 'If you're reading this, don't stay in room 12.' Bima looked at his bedroom door.",
+            "Why room 12? He stayed there for a week, and nothing happened. He put the book back on the table and left room 7."
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Room 12",
+          "paragraphs": [
+            "That night, Bima woke up to the sound of knocking on the door. Tok, knock, knock. Pelan, but clear. He opened the door. Empty hallway. At the end of the hall, the door to room 7 was ajar, and light leaked out from the gap.",
+            "Bima walked into room 7. Inside, a young man sat at a table, writing. He turned as Bima entered. 'You're the new resident?' he asked. 'I'm Andi.",
+            "I lived here for a long time.' Bima frowned. 'Didn't you leave already?' Andi smiled. 'I'm leaving, but I can't get out. This Asrama does not allow.'"
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Old Residents",
+          "paragraphs": [
+            "Andi explained: the dormitory was built on the land of a former hospital. Any resident who dies there cannot leave. They were trapped in their respective rooms. 'Room 12 is the last room. The newest occupant. If you stay too long, you'll be like us.'",
+            "Bima back off. 'I'll go tomorrow.' Andi shook his head. 'You've stayed a week. You're already tied up.' Bima looked down at his hands.",
+            "He felt like something was sticking to his skin, like a fine, invisible thread. He rubbed it, but the thread remained."
+          ]
+        },
+        {
+          "number": 5,
+          "title": "The One Who Can't Get Out",
+          "paragraphs": [
+            "The next morning, Bima tries to leave. The main door of the hostel is locked from the outside. The windows couldn't be opened. He tried calling, but there was no signal. He tried to scream, but no one heard.",
+            "In the hallway, the bedroom doors began to open one by one. The old residents stood at the threshold, looking at him with blank faces.",
+            "Bima counted them: one, two, three... ten. Ten people, including Andi. They didn't move, just stared. Bima retreated to room 12 and locked the door."
+          ]
+        },
+        {
+          "number": 6,
+          "title": "Door Locked",
+          "paragraphs": [
+            "Bima go back to room 12. On the desk, there is a new notebook, empty. On the cover his name was written: 'Bima'. He opened the first page. Tulisan own hand, but he hasn't written yet: 'I live here. I can't get out.'",
+            "Bima closed the book. He sat on the bed and looked at the window. Outside, the morning was bright, but he couldn't reach it. He heard a knock on the door.",
+            "Tok, knock, knock. Pelan, but clear. He didn't open it. The knocking stopped, then Andi's voice came from behind the door: 'We just want someone to talk to.'"
+          ]
+        },
+        {
+          "number": 7,
+          "title": "Room 12",
+          "paragraphs": [
+            "Bima opens the door. Andi stood there, smiling. 'I used to be like you,' he said. 'I'm angry, I'm scared, I'm trying to get out. But I finally understood: we can't get out. We can only wait.' Bima looked at him. 'What are you waiting for?' Andi shrugged. 'Someone who will listen.'",
+            "Bima sat in the doorway. Andi sat beside him. They talked until morning: about family, about dreams, about the things they missed.",
+            "For the first time in the past week, Bima felt less alone. When the sun rose, he no longer felt trapped. He felt... accompanied."
+          ]
+        },
+        {
+          "number": 8,
+          "title": "New Residents",
+          "paragraphs": [
+            "A year later, a new student moved into the dormitory. He opened the door to room 12 and found a notebook on the table. On the first page, it says: 'If you're reading this, don't stay in room 12.'",
+            "The student shrugged and put his bag down. In the corner of the room, Bima stood, looking at him silently. He had tried to warn. Now he can only wait.",
+            "But this time, he didn't wait alone. Andi stood beside him, and in the hallway, the other residents waited together. They wait for someone who will listen."
+          ]
+        }
+      ]
+    }
+  ]
+}

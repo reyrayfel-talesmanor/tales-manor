@@ -30,3 +30,7 @@ android/app/*.keystore
 .DS_Store
 Thumbs.db
 *.bak
+.cache/
+
+__pycache__/
+*.pyc

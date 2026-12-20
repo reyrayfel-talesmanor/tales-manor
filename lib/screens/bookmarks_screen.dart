@@ -26,12 +26,12 @@ class BookmarksScreen extends StatelessWidget {
         children: [
           Padding(
             padding: const EdgeInsets.fromLTRB(20, 18, 20, 4),
-            child: Text('Tersimpan', style: ManorTheme.display(size: 26)),
+            child: Text(state.strings.t('saved'), style: ManorTheme.display(size: 26)),
           ),
           Padding(
             padding: const EdgeInsets.symmetric(horizontal: 20),
             child: Text(
-              '${list.length} cerita disimpan untuk dibaca nanti',
+              '${list.length} ${state.strings.t('bookmarksSubtitle')}',
               style: ManorTheme.body(size: 13, color: ManorColors.muted),
             ),
           ),
@@ -47,12 +47,12 @@ class BookmarksScreen extends StatelessWidget {
                           const Icon(Icons.bookmark_border, size: 48, color: ManorColors.muted),
                           const SizedBox(height: 14),
                           Text(
-                            'Belum ada cerita tersimpan.',
+                            state.strings.t('emptyBookmarks'),
                             style: ManorTheme.body(size: 15, color: ManorColors.muted),
                           ),
                           const SizedBox(height: 6),
                           Text(
-                            'Tekan ikon bookmark di halaman cerita untuk menyimpannya.',
+                            state.strings.t('emptyBookmarksHint'),
                             textAlign: TextAlign.center,
                             style: ManorTheme.body(size: 13, color: ManorColors.muted.withOpacity(0.8)),
                           ),
@@ -88,7 +88,7 @@ class BookmarksScreen extends StatelessWidget {
                                     Text(story.title, style: ManorTheme.display(size: 18)),
                                     const SizedBox(height: 3),
                                     Text(
-                                      '${story.genre} · ${story.chapters.length} bab',
+                                      '${state.strings.genre(story.genre)} · ${story.chapters.length} ${state.strings.t('chapters')}',
                                       style: ManorTheme.body(size: 12.5, color: ManorColors.muted),
                                     ),
                                   ],
