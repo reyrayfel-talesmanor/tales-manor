@@ -33,8 +33,8 @@ class AdsService {
 
       debugPrint('Start.io SDK terhubung. Versi: $_startIoVersion');
 
-      await _startAppSdk.setTestAdsEnabled(true);
-      debugPrint('Start.io mode pengujian aktif.');
+      await _startAppSdk.setTestAdsEnabled(false);
+      debugPrint('Start.io mode produksi aktif.');
     } catch (e) {
       debugPrint('Start.io gagal diperiksa: $e');
     }
