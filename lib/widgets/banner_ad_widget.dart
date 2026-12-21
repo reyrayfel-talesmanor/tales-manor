@@ -1,13 +1,12 @@
 import 'package:flutter/material.dart';
-import 'package:google_mobile_ads/google_mobile_ads.dart';
+import 'package:startapp_sdk/startapp.dart';
 
-import '../core/ads_service.dart';
 import '../core/theme.dart';
 
-/// Banner AdMob yang aman: jika iklan gagal dimuat, widget menyusut
-/// menjadi kotak kosong sehingga tidak mengganggu tata letak.
+/// Banner Start.io untuk halaman TALES MANOR.
 class BannerAdWidget extends StatefulWidget {
   final bool enabled;
+
   const BannerAdWidget({super.key, this.enabled = true});
 
   @override
@@ -15,62 +14,57 @@ class BannerAdWidget extends StatefulWidget {
 }
 
 class _BannerAdWidgetState extends State<BannerAdWidget> {
-  BannerAd? _ad;
-  bool _loaded = false;
+  final StartAppSdk _sdk = StartAppSdk();
+
+  StartAppBannerAd? _bannerAd;
+  bool _loading = false;
 
   @override
   void initState() {
     super.initState();
-    if (widget.enabled) _load();
+    if (widget.enabled) _loadBanner();
   }
 
   @override
   void didUpdateWidget(covariant BannerAdWidget oldWidget) {
     super.didUpdateWidget(oldWidget);
-    if (widget.enabled && !oldWidget.enabled) _load();
+
+    if (widget.enabled && !oldWidget.enabled) {
+      _loadBanner();
+    }
   }
 
-  void _load() {
-    if (_ad != null) return;
-    final ad = BannerAd(
-      adUnitId: AdIds.bannerUnitId,
-      size: AdSize.banner,
-      request: AdRequest(),
-      listener: BannerAdListener(
-        onAdLoaded: (_) {
-          if (mounted) setState(() => _loaded = true);
-        },
-        onAdFailedToLoad: (ad, error) {
-          ad.dispose();
-          _ad = null;
-          if (mounted) setState(() => _loaded = false);
-        },
-      ),
-    );
-    _ad = ad;
-    ad.load();
-  }
+  Future<void> _loadBanner() async {
+    if (_loading || _bannerAd != null || !widget.enabled) return;
 
-  @override
-  void dispose() {
-    _ad?.dispose();
-    super.dispose();
+    _loading = true;
+
+    try {
+      final ad = await _sdk.loadBannerAd(StartAppBannerType.BANNER);
+
+      if (!mounted) return;
+
+      setState(() {
+        _bannerAd = ad;
+      });
+    } catch (error) {
+      debugPrint('Start.io banner gagal dimuat: $error');
+    } finally {
+      _loading = false;
+    }
   }
 
   @override
   Widget build(BuildContext context) {
-    if (!widget.enabled || !_loaded || _ad == null) {
+    if (!widget.enabled || _bannerAd == null) {
       return const SizedBox.shrink();
     }
+
     return Container(
       width: double.infinity,
       color: ManorColors.charcoal,
       alignment: Alignment.center,
-      child: SizedBox(
-        width: _ad!.size.width.toDouble(),
-        height: _ad!.size.height.toDouble(),
-        child: AdWidget(ad: _ad!),
-      ),
+      child: StartAppBanner(_bannerAd!),
     );
   }
 }
