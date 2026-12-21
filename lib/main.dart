@@ -20,6 +20,7 @@ void main() async {
   await state.init();
   // Tunggu AdMob selesai diinisialisasi sebelum UI dibuat.
 await AdsService.init();
+  await AdsService.testStartIoConnection();
 
 runApp(TalesManorApp(state: state));
 }

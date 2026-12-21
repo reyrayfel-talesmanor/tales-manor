@@ -1,6 +1,7 @@
 import 'dart:io';
 import 'package:flutter/foundation.dart';
 import 'package:google_mobile_ads/google_mobile_ads.dart';
+import 'package:startapp_sdk/startapp.dart';
 
 class AdIds {
   static const String bannerUnitId =
@@ -17,6 +18,28 @@ class AdIds {
 }
 
 class AdsService {
+  static final StartAppSdk _startAppSdk = StartAppSdk();
+  static bool _startIoChecked = false;
+  static String _startIoVersion = 'Belum diperiksa';
+
+  static Future<void> testStartIoConnection() async {
+    if (!Platform.isAndroid || _startIoChecked) return;
+
+    try {
+      final version = await _startAppSdk.getSdkVersion();
+      _startIoVersion = version.toString();
+      _startIoChecked = true;
+      debugPrint('Start.io SDK terhubung. Versi: $_startIoVersion');
+      await _startAppSdk.setTestAdsEnabled(true);
+      debugPrint('Start.io mode pengujian aktif.');
+    } catch (e) {
+      debugPrint('Start.io gagal diperiksa: $e');
+    }
+  }
+
+  static bool get startIoChecked => _startIoChecked;
+  static String get startIoVersion => _startIoVersion;
+
   static bool _initialized = false;
   static InterstitialAd? _interstitial;
   static bool _loadingInterstitial = false;
