@@ -8,25 +8,30 @@ import 'state/app_state.dart';
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
+
   SystemChrome.setSystemUIOverlayStyle(const SystemUiOverlayStyle(
     statusBarColor: Colors.transparent,
     statusBarIconBrightness: Brightness.light,
     systemNavigationBarColor: ManorColors.charcoal,
     systemNavigationBarIconBrightness: Brightness.light,
   ));
-  SystemChrome.setPreferredOrientations([DeviceOrientation.portraitUp]);
+
+  SystemChrome.setPreferredOrientations([
+    DeviceOrientation.portraitUp,
+  ]);
 
   final state = AppState();
   await state.init();
-  // Tunggu AdMob selesai diinisialisasi sebelum UI dibuat.
-await AdsService.init();
-  await AdsService.testStartIoConnection();
 
-runApp(TalesManorApp(state: state));
+  await AdsService.testStartIoConnection();
+  await AdsService.init();
+
+  runApp(TalesManorApp(state: state));
 }
 
 class TalesManorApp extends StatelessWidget {
   final AppState state;
+
   const TalesManorApp({super.key, required this.state});
 
   @override

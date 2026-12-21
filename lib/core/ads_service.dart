@@ -19,6 +19,7 @@ class AdIds {
 
 class AdsService {
   static final StartAppSdk _startAppSdk = StartAppSdk();
+
   static bool _startIoChecked = false;
   static String _startIoVersion = 'Belum diperiksa';
 
@@ -29,7 +30,9 @@ class AdsService {
       final version = await _startAppSdk.getSdkVersion();
       _startIoVersion = version.toString();
       _startIoChecked = true;
+
       debugPrint('Start.io SDK terhubung. Versi: $_startIoVersion');
+
       await _startAppSdk.setTestAdsEnabled(true);
       debugPrint('Start.io mode pengujian aktif.');
     } catch (e) {
@@ -41,9 +44,10 @@ class AdsService {
   static String get startIoVersion => _startIoVersion;
 
   static bool _initialized = false;
-  static InterstitialAd? _interstitial;
   static bool _loadingInterstitial = false;
   static bool _showingInterstitial = false;
+
+  static StartAppInterstitialAd? _startIoInterstitial;
 
   static int _chaptersSinceLastAd = 0;
   static DateTime? _lastShownAt;
@@ -59,41 +63,82 @@ class AdsService {
 
     try {
       await MobileAds.instance.initialize();
+
       _initialized = true;
-      debugPrint('AdMob berhasil diinisialisasi.');
-      _loadInterstitial();
+      debugPrint('Ads service berhasil diinisialisasi.');
+
+      if (Platform.isAndroid) {
+        _loadStartIoInterstitial();
+      }
     } catch (e) {
-      debugPrint('AdMob init error: $e');
+      debugPrint('Ads service init error: $e');
     }
   }
 
   static bool get isReady => _initialized;
 
-  static void _loadInterstitial() {
-    if (!_initialized ||
+  static Future<void> _loadStartIoInterstitial() async {
+    if (!Platform.isAndroid ||
+        !_initialized ||
         _loadingInterstitial ||
-        _interstitial != null) {
+        _showingInterstitial ||
+        _startIoInterstitial != null) {
       return;
     }
 
     _loadingInterstitial = true;
 
-    InterstitialAd.load(
-      adUnitId: AdIds.interstitialUnitId,
-      request: const AdRequest(),
-      adLoadCallback: InterstitialAdLoadCallback(
-        onAdLoaded: (ad) {
-          _interstitial = ad;
-          _loadingInterstitial = false;
-          debugPrint('Interstitial berhasil dimuat.');
-          _tryShowInterstitial();
+    try {
+      late StartAppInterstitialAd ad;
+
+      ad = await _startAppSdk.loadInterstitialAd(
+        onAdDisplayed: () {
+          _lastShownAt = DateTime.now();
+          _chaptersSinceLastAd = 0;
+          debugPrint('Start.io interstitial berhasil ditampilkan.');
         },
-        onAdFailedToLoad: (error) {
-          _loadingInterstitial = false;
-          debugPrint('Interstitial gagal dimuat: $error');
+        onAdNotDisplayed: () {
+          debugPrint('Start.io interstitial tidak berhasil ditampilkan.');
+          _finishStartIoInterstitial(ad);
         },
-      ),
-    );
+        onAdHidden: () {
+          debugPrint('Start.io interstitial ditutup.');
+          _finishStartIoInterstitial(ad);
+        },
+        onAdClicked: () {
+          debugPrint('Start.io interstitial diklik.');
+        },
+        onAdImpression: () {
+          debugPrint('Start.io interstitial mendapat impression.');
+        },
+      );
+
+      _startIoInterstitial = ad;
+
+      debugPrint('Start.io interstitial berhasil dimuat.');
+
+      _tryShowInterstitial();
+    } catch (e) {
+      debugPrint('Start.io interstitial gagal dimuat: $e');
+    } finally {
+      _loadingInterstitial = false;
+    }
+  }
+
+  static void _finishStartIoInterstitial(
+    StartAppInterstitialAd ad,
+  ) {
+    if (!_showingInterstitial) return;
+
+    _showingInterstitial = false;
+
+    if (identical(_startIoInterstitial, ad)) {
+      _startIoInterstitial = null;
+    }
+
+    ad.dispose();
+
+    _loadStartIoInterstitial();
   }
 
   static void onChapterOpened(
@@ -103,6 +148,7 @@ class AdsService {
     if (!_initialized) return;
 
     final key = '$storyId:$chapterNumber';
+
     if (!_countedChapters.add(key)) return;
 
     _chaptersSinceLastAd++;
@@ -117,6 +163,7 @@ class AdsService {
 
   static void _tryShowInterstitial() {
     if (!_initialized || _showingInterstitial) return;
+
     if (_chaptersSinceLastAd < _chaptersBetweenAds) return;
 
     final now = DateTime.now();
@@ -126,35 +173,26 @@ class AdsService {
       return;
     }
 
-    final ad = _interstitial;
+    final ad = _startIoInterstitial;
 
     if (ad == null) {
-      _loadInterstitial();
+      _loadStartIoInterstitial();
       return;
     }
 
-    _interstitial = null;
+    _startIoInterstitial = null;
     _showingInterstitial = true;
 
-    ad.fullScreenContentCallback = FullScreenContentCallback(
-      onAdShowedFullScreenContent: (ad) {
-        _lastShownAt = DateTime.now();
-        _chaptersSinceLastAd = 0;
-        debugPrint('Interstitial berhasil ditampilkan.');
-      },
-      onAdDismissedFullScreenContent: (ad) {
-        _showingInterstitial = false;
-        ad.dispose();
-        _loadInterstitial();
-      },
-      onAdFailedToShowFullScreenContent: (ad, error) {
-        _showingInterstitial = false;
-        debugPrint('Interstitial gagal ditampilkan: $error');
-        ad.dispose();
-        _loadInterstitial();
-      },
-    );
+    ad.show().then((shown) {
+      debugPrint('Start.io show() result: $shown');
 
-    ad.show();
+      if (!shown) {
+        debugPrint('Start.io tidak dapat menampilkan iklan.');
+        _finishStartIoInterstitial(ad);
+      }
+    }).catchError((error) {
+      debugPrint('Start.io gagal menampilkan interstitial: $error');
+      _finishStartIoInterstitial(ad);
+    });
   }
 }
