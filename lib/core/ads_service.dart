@@ -1,4 +1,7 @@
+
+import 'dart:async';
 import 'dart:io';
+
 import 'package:flutter/foundation.dart';
 import 'package:google_mobile_ads/google_mobile_ads.dart';
 import 'package:startapp_sdk/startapp.dart';
@@ -49,6 +52,10 @@ class AdsService {
 
   static StartAppInterstitialAd? _startIoInterstitial;
 
+  static StartAppRewardedVideoAd? _startIoRewarded;
+  static bool _loadingRewarded = false;
+  static bool _showingRewarded = false;
+
   static int _chaptersSinceLastAd = 0;
   static DateTime? _lastShownAt;
 
@@ -59,6 +66,7 @@ class AdsService {
 
   static Future<void> init() async {
     if (_initialized) return;
+
     if (!Platform.isAndroid && !Platform.isIOS) return;
 
     try {
@@ -76,6 +84,8 @@ class AdsService {
   }
 
   static bool get isReady => _initialized;
+
+  // ---------- Start.io Interstitial ----------
 
   static Future<void> _loadStartIoInterstitial() async {
     if (!Platform.isAndroid ||
@@ -95,10 +105,14 @@ class AdsService {
         onAdDisplayed: () {
           _lastShownAt = DateTime.now();
           _chaptersSinceLastAd = 0;
+
           debugPrint('Start.io interstitial berhasil ditampilkan.');
         },
         onAdNotDisplayed: () {
-          debugPrint('Start.io interstitial tidak berhasil ditampilkan.');
+          debugPrint(
+            'Start.io interstitial tidak berhasil ditampilkan.',
+          );
+
           _finishStartIoInterstitial(ad);
         },
         onAdHidden: () {
@@ -109,7 +123,9 @@ class AdsService {
           debugPrint('Start.io interstitial diklik.');
         },
         onAdImpression: () {
-          debugPrint('Start.io interstitial mendapat impression.');
+          debugPrint(
+            'Start.io interstitial mendapat impression.',
+          );
         },
       );
 
@@ -141,6 +157,121 @@ class AdsService {
     _loadStartIoInterstitial();
   }
 
+  // ---------- Start.io Rewarded Video ----------
+
+  static Future<bool> showRewardedVideo({
+    required VoidCallback onVideoCompleted,
+  }) async {
+    if (!Platform.isAndroid ||
+        !_initialized ||
+        _loadingRewarded ||
+        _showingRewarded) {
+      debugPrint('Rewarded Video belum bisa dijalankan.');
+      return false;
+    }
+
+    _loadingRewarded = true;
+
+    StartAppRewardedVideoAd? ad;
+    final completer = Completer<bool>();
+
+    bool completed = false;
+    bool finished = false;
+
+    void finish(bool result) {
+      if (finished) return;
+
+      finished = true;
+      _showingRewarded = false;
+
+      if (ad != null) {
+        if (identical(_startIoRewarded, ad)) {
+          _startIoRewarded = null;
+        }
+
+        ad!.dispose();
+      }
+
+      if (!completer.isCompleted) {
+        completer.complete(result);
+      }
+    }
+
+    try {
+      ad = await _startAppSdk.loadRewardedVideoAd(
+        onVideoCompleted: () {
+          if (completed || finished) return;
+
+          completed = true;
+
+          debugPrint(
+            'Rewarded Video selesai. Reward diberikan.',
+          );
+
+          try {
+            onVideoCompleted();
+          } catch (e) {
+            debugPrint('Reward callback error: $e');
+          }
+
+          finish(true);
+        },
+        onAdNotDisplayed: () {
+          debugPrint(
+            'Rewarded Video gagal ditampilkan.',
+          );
+
+          finish(false);
+        },
+        onAdHidden: () {
+          debugPrint('Rewarded Video ditutup.');
+
+          // Menutup iklan bukan berarti video selesai.
+          finish(completed);
+        },
+        onAdDisplayed: () {
+          debugPrint(
+            'Rewarded Video mulai ditampilkan.',
+          );
+        },
+      );
+
+      _startIoRewarded = ad;
+      _showingRewarded = true;
+
+      final shown = await ad.show();
+
+      if (!shown) {
+        debugPrint(
+          'Rewarded Video tidak berhasil diputar.',
+        );
+
+        finish(false);
+        return await completer.future;
+      }
+
+      // Tunggu video selesai atau iklan ditutup.
+      // show() saja bukan bukti bahwa video selesai.
+      return await completer.future.timeout(
+        const Duration(minutes: 3),
+        onTimeout: () {
+          debugPrint('Rewarded Video melewati batas waktu.');
+          finish(false);
+          return false;
+        },
+      );
+    } catch (e) {
+      debugPrint('Rewarded Video error: $e');
+
+      finish(false);
+      return false;
+    } finally {
+      _loadingRewarded = false;
+    }
+  }
+
+  // ---------- Chapter Tracking ----------
+
   static void onChapterOpened(
     String storyId,
     int chapterNumber,
@@ -164,7 +295,9 @@ class AdsService {
   static void _tryShowInterstitial() {
     if (!_initialized || _showingInterstitial) return;
 
-    if (_chaptersSinceLastAd < _chaptersBetweenAds) return;
+    if (_chaptersSinceLastAd < _chaptersBetweenAds) {
+      return;
+    }
 
     final now = DateTime.now();
 
@@ -187,11 +320,17 @@ class AdsService {
       debugPrint('Start.io show() result: $shown');
 
       if (!shown) {
-        debugPrint('Start.io tidak dapat menampilkan iklan.');
+        debugPrint(
+          'Start.io tidak dapat menampilkan iklan.',
+        );
+
         _finishStartIoInterstitial(ad);
       }
     }).catchError((error) {
-      debugPrint('Start.io gagal menampilkan interstitial: $error');
+      debugPrint(
+        'Start.io gagal menampilkan interstitial: $error',
+      );
+
       _finishStartIoInterstitial(ad);
     });
   }

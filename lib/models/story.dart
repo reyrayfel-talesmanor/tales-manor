@@ -26,7 +26,10 @@ class Chapter {
       };
 
   int get wordCount => paragraphs.fold<int>(
-      0, (sum, p) => sum + p.split(RegExp(r'\s+')).where((w) => w.isNotEmpty).length);
+        0,
+        (sum, p) =>
+            sum + p.split(RegExp(r'\s+')).where((w) => w.isNotEmpty).length,
+      );
 }
 
 class Story {
@@ -40,16 +43,28 @@ class Story {
   final int accentIndex;
   final List<Chapter> chapters;
 
+  // Premium metadata
+  final bool isPremium;
+  final String? status;
+  final String? rewardType;
+  final String? unlock;
+  final String? cover;
+
   const Story({
     required this.id,
     required this.title,
     required this.author,
     required this.genre,
     required this.synopsis,
-    required this.tagline,
-    required this.featured,
-    required this.accentIndex,
+    this.tagline = '',
+    this.featured = false,
+    this.accentIndex = 0,
     required this.chapters,
+    this.isPremium = false,
+    this.status,
+    this.rewardType,
+    this.unlock,
+    this.cover,
   });
 
   factory Story.fromJson(Map<String, dynamic> json) {
@@ -65,6 +80,11 @@ class Story {
       chapters: (json['chapters'] as List<dynamic>)
           .map((e) => Chapter.fromJson(e as Map<String, dynamic>))
           .toList(growable: false),
+      isPremium: (json['isPremium'] ?? false) as bool,
+      status: json['status'] as String?,
+      rewardType: json['rewardType'] as String?,
+      unlock: json['unlock'] as String?,
+      cover: json['cover'] as String?,
     );
   }
 
@@ -78,6 +98,11 @@ class Story {
         'featured': featured,
         'accentIndex': accentIndex,
         'chapters': chapters.map((c) => c.toJson()).toList(),
+        'isPremium': isPremium,
+        'status': status,
+        'rewardType': rewardType,
+        'unlock': unlock,
+        'cover': cover,
       };
 
   Story copyWith({
@@ -87,7 +112,7 @@ class Story {
   }) {
     return Story(
       id: id,
-      title: title ?? this.title,
+      title: title,
       author: author,
       genre: genre,
       synopsis: synopsis ?? this.synopsis,
@@ -95,10 +120,16 @@ class Story {
       featured: featured ?? this.featured,
       accentIndex: accentIndex,
       chapters: chapters,
+      isPremium: isPremium,
+      status: status,
+      rewardType: rewardType,
+      unlock: unlock,
+      cover: cover,
     );
   }
 
-  int get totalWords => chapters.fold(0, (s, c) => s + c.wordCount);
+  int get totalWords =>
+      chapters.fold(0, (sum, chapter) => sum + chapter.wordCount);
 
   int get readingMinutes => (totalWords / 200).ceil();
 }

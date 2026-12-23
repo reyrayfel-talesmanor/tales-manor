@@ -56,7 +56,9 @@ class AppState extends ChangeNotifier {
   static const _kHistory = 'tm_history';
   static const _kFontSize = 'tm_font_size';
   static const _kDarkReading = 'tm_dark_reading';
-  static const _kLanguage = 'tm_language';
+  static const _kLanguage = 'tm_language';static const _kPremiumUnlocks = 'tm_premium_unlocks';
+
+final Map<String, int> premiumUnlockExpiryMs = {};
 
   Future<void> init() async {
     try {
@@ -74,7 +76,19 @@ class AppState extends ChangeNotifier {
 
   void _loadPrefs() {
     final p = _prefs;
-    if (p == null) return;
+    if (p == null) return;final premiumRaw = p.getString(_kPremiumUnlocks);
+if (premiumRaw != null && premiumRaw.isNotEmpty) {
+  try {
+    final decoded = jsonDecode(premiumRaw) as Map<String, dynamic>;
+    decoded.forEach((id, expiry) {
+      if (expiry is num) {
+        premiumUnlockExpiryMs[id] = expiry.toInt();
+      }
+    });
+  } catch (_) {
+    premiumUnlockExpiryMs.clear();
+  }
+}
     final bm = p.getStringList(_kBookmarks) ?? [];
     bookmarks.addAll(bm);
     final histRaw = p.getString(_kHistory);
@@ -127,6 +141,38 @@ class AppState extends ChangeNotifier {
     }).toList();
   }
 
+// ---------- Premium 24 Jam ----------
+
+bool isStoryUnlocked(String storyId) {
+  final expiry = premiumUnlockExpiryMs[storyId];
+  if (expiry == null) return false;
+
+  return expiry > DateTime.now().millisecondsSinceEpoch;
+}
+
+Future<void> unlockStoryFor24Hours(String storyId) async {
+  final expiry = DateTime.now()
+      .add(const Duration(hours: 24))
+      .millisecondsSinceEpoch;
+
+  premiumUnlockExpiryMs[storyId] = expiry;
+
+  final data = premiumUnlockExpiryMs.map(
+    (id, timestamp) => MapEntry(id, timestamp),
+  );
+
+  await _prefs?.setString(_kPremiumUnlocks, jsonEncode(data));
+
+  notifyListeners();
+}
+
+Future<void> savePremiumUnlocks() async {
+  final data = premiumUnlockExpiryMs.map(
+    (id, timestamp) => MapEntry(id, timestamp),
+  );
+
+  await _prefs?.setString(_kPremiumUnlocks, jsonEncode(data));
+}
   // ---------- Bookmark ----------
   bool isBookmarked(String storyId) => bookmarks.contains(storyId);
 
