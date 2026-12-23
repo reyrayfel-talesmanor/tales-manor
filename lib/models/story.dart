@@ -112,7 +112,7 @@ class Story {
   }) {
     return Story(
       id: id,
-      title: title,
+      title: title ?? this.title,
       author: author,
       genre: genre,
       synopsis: synopsis ?? this.synopsis,
