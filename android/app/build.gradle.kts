@@ -12,6 +12,10 @@ plugins {
 val keystoreProperties = Properties()
 val keystorePropertiesFile = rootProject.file("key.properties")
 val hasReleaseKeystore = keystorePropertiesFile.exists()
+
+if (System.getenv("GITHUB_ACTIONS") == "true" && !hasReleaseKeystore) {
+    throw GradleException("Release signing keystore is missing. Refusing to build.")
+}
 if (hasReleaseKeystore) {
     keystoreProperties.load(FileInputStream(keystorePropertiesFile))
 }

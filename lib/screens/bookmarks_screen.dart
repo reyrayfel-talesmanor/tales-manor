@@ -1,8 +1,10 @@
 import 'package:flutter/material.dart';
 
 import '../core/theme.dart';
+import '../core/tv_focus.dart';
+import '../core/tv_style.dart';
 import '../state/app_state.dart';
-import '../widgets/story_cover.dart';
+import '../widgets/tv_story_card.dart';
 import 'story_detail_screen.dart';
 
 class BookmarksScreen extends StatelessWidget {
@@ -18,6 +20,7 @@ class BookmarksScreen extends StatelessWidget {
   }
 
   Widget _buildContent(BuildContext context) {
+    final m = TvMetrics.of(context);
     final list = state.bookmarkedStories;
     return SafeArea(
       bottom: false,
@@ -25,14 +28,14 @@ class BookmarksScreen extends StatelessWidget {
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           Padding(
-            padding: const EdgeInsets.fromLTRB(20, 18, 20, 4),
-            child: Text(state.strings.t('saved'), style: ManorTheme.display(size: 26)),
+            padding: EdgeInsets.fromLTRB(m.hPad, m.vPad, m.hPad, 4),
+            child: Text(state.strings.t('saved'), style: ManorTheme.display(size: m.text(26))),
           ),
           Padding(
-            padding: const EdgeInsets.symmetric(horizontal: 20),
+            padding: EdgeInsets.symmetric(horizontal: m.hPad),
             child: Text(
               '${list.length} ${state.strings.t('bookmarksSubtitle')}',
-              style: ManorTheme.body(size: 13, color: ManorColors.muted),
+              style: ManorTheme.body(size: m.text(13), color: ManorColors.muted),
             ),
           ),
           const SizedBox(height: 12),
@@ -48,59 +51,52 @@ class BookmarksScreen extends StatelessWidget {
                           const SizedBox(height: 14),
                           Text(
                             state.strings.t('emptyBookmarks'),
-                            style: ManorTheme.body(size: 15, color: ManorColors.muted),
+                            style: ManorTheme.body(size: m.text(15), color: ManorColors.muted),
                           ),
                           const SizedBox(height: 6),
                           Text(
                             state.strings.t('emptyBookmarksHint'),
                             textAlign: TextAlign.center,
-                            style: ManorTheme.body(size: 13, color: ManorColors.muted.withOpacity(0.8)),
+                            style: ManorTheme.body(
+                              size: m.text(13),
+                              color: ManorColors.muted.withOpacity(0.8),
+                            ),
                           ),
                         ],
                       ),
                     ),
                   )
                 : ListView.separated(
-                    padding: const EdgeInsets.fromLTRB(20, 4, 20, 24),
+                    padding: EdgeInsets.fromLTRB(m.hPad, 4, m.hPad, 24),
                     itemCount: list.length,
                     separatorBuilder: (_, __) => const SizedBox(height: 12),
                     itemBuilder: (context, i) {
                       final story = list[i];
-                      return GestureDetector(
-                        onTap: () => Navigator.of(context).push(
-                          MaterialPageRoute(builder: (_) => StoryDetailScreen(state: state, story: story)),
-                        ),
-                        child: Container(
-                          padding: const EdgeInsets.all(12),
-                          decoration: BoxDecoration(
-                            color: ManorColors.charcoal,
-                            borderRadius: BorderRadius.circular(14),
-                            border: Border.all(color: ManorColors.line),
-                          ),
-                          child: Row(
-                            children: [
-                              StoryCover(story: story, width: 58, height: 80, radius: 8, showTitle: false),
-                              const SizedBox(width: 14),
-                              Expanded(
-                                child: Column(
-                                  crossAxisAlignment: CrossAxisAlignment.start,
-                                  children: [
-                                    Text(story.title, style: ManorTheme.display(size: 18)),
-                                    const SizedBox(height: 3),
-                                    Text(
-                                      '${state.strings.genre(story.genre)} · ${story.chapters.length} ${state.strings.t('chapters')}',
-                                      style: ManorTheme.body(size: 12.5, color: ManorColors.muted),
-                                    ),
-                                  ],
+                      return Row(
+                        children: [
+                          Expanded(
+                            child: TvStoryCard(
+                              story: story,
+                              showSynopsis: false,
+                              subtitle:
+                                  '${state.strings.genre(story.genre)} · ${story.chapters.length} ${state.strings.t('chapters')}',
+                              onTap: () => Navigator.of(context).push(
+                                MaterialPageRoute(
+                                  builder: (_) => StoryDetailScreen(state: state, story: story),
                                 ),
                               ),
-                              IconButton(
-                                icon: const Icon(Icons.bookmark, color: ManorColors.gold),
-                                onPressed: () => state.toggleBookmark(story.id),
-                              ),
-                            ],
+                            ),
                           ),
-                        ),
+                          const SizedBox(width: 8),
+                          TvFocusable(
+                            onTap: () => state.toggleBookmark(story.id),
+                            borderRadius: BorderRadius.circular(24),
+                            child: const Padding(
+                              padding: EdgeInsets.all(12),
+                              child: Icon(Icons.bookmark, color: ManorColors.gold),
+                            ),
+                          ),
+                        ],
                       );
                     },
                   ),

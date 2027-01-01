@@ -7,6 +7,10 @@ Aplikasi Android baca cerita bergaya **Dark Gothic Story Library**: gelap, elega
 - **± 42.000 kata** — versi 1.1.0: setiap bab diperluas menjadi 3 paragraf naratif yang lebih kaya
 - **AdMob saja** (banner + interstitial dengan frekuensi wajar), memakai **test ad unit** saat development
 - **Package name:** `com.talesmanor.app`
+- **Fire TV / Android TV ready** — navigasi penuh dengan remote D-pad (versi 1.2.0)
+
+> **Fire TV:** lihat [`docs/FIRE_TV_GUIDE.md`](docs/FIRE_TV_GUIDE.md) untuk pemetaan tombol remote,
+> tata letak TV 16:9, dan langkah build/instal di Fire TV.
 
 ---
 

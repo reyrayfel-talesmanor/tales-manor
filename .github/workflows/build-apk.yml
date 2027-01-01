@@ -1,8 +1,8 @@
-name: Build TALES MANOR APK
+name: Build TALES MANOR Fire TV APK
 
 on:
   push:
-    branches: [main]
+    branches: [firetv-upgrade]
   workflow_dispatch:
 
 permissions:
@@ -28,7 +28,67 @@ jobs:
           channel: stable
           cache: true
 
-      - name: Flutter dependencies
+      - name: Prepare release signing
+        env:
+          ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+          ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
+          ANDROID_KEYSTORE_BASE64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+          ANDROID_STORE_PASSWORD: ${{ secrets.ANDROID_STORE_PASSWORD }}
+        run: |
+          set -euo pipefail
+
+          for name in ANDROID_KEY_ALIAS ANDROID_KEY_PASSWORD ANDROID_KEYSTORE_BASE64 ANDROID_STORE_PASSWORD; do
+            if [ -z "${!name:-}" ]; then
+              echo "::error::Required signing secret is missing: $name"
+              exit 1
+            fi
+          done
+
+          KEYSTORE_PATH="$RUNNER_TEMP/tales-manor-release.jks"
+
+          printf '%s' "$ANDROID_KEYSTORE_BASE64" | base64 --decode > "$KEYSTORE_PATH"
+          chmod 600 "$KEYSTORE_PATH"
+
+          keytool -list \
+            -keystore "$KEYSTORE_PATH" \
+            -storepass "$ANDROID_STORE_PASSWORD" \
+            -alias "$ANDROID_KEY_ALIAS" > /dev/null
+
+          export KEYSTORE_PATH
+
+          python3 <<'PY'
+          import os
+
+          def escape(value):
+              result = []
+              for i, char in enumerate(value):
+                  if char == '\\':
+                      result.append('\\\\')
+                  elif char == '\t':
+                      result.append('\\t')
+                  elif char == '\n':
+                      result.append('\\n')
+                  elif char == '\r':
+                      result.append('\\r')
+                  elif char in '=:#!' or (char == ' ' and i == 0):
+                      result.append('\\' + char)
+                  else:
+                      result.append(char)
+              return ''.join(result)
+
+          values = {
+              'storePassword': os.environ['ANDROID_STORE_PASSWORD'],
+              'keyPassword': os.environ['ANDROID_KEY_PASSWORD'],
+              'keyAlias': os.environ['ANDROID_KEY_ALIAS'],
+              'storeFile': os.environ['KEYSTORE_PATH'],
+          }
+
+          with open('android/key.properties', 'w', encoding='utf-8') as file:
+              for key, value in values.items():
+                  file.write(f'{key}={escape(value)}\n')
+          PY
+
+      - name: Setup Flutter dependencies
         run: flutter pub get
 
       - name: Analyze
@@ -37,13 +97,24 @@ jobs:
       - name: Run tests
         run: flutter test
 
-      - name: Build release APK
+      - name: Build signed release APK
         run: flutter build apk --release
+
+      - name: Verify APK exists
+        run: |
+          test -s build/app/outputs/flutter-apk/app-release.apk
+          $ANDROID_HOME/build-tools/$(ls "$ANDROID_HOME/build-tools" | sort -V | tail -1)/apksigner verify --verbose build/app/outputs/flutter-apk/app-release.apk
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
-          name: tales-manor-release
+          name: tales-manor-firetv-release
           path: build/app/outputs/flutter-apk/app-release.apk
           if-no-files-found: error
           retention-days: 14
+
+      - name: Clean signing files
+        if: always()
+        run: |
+          rm -f android/key.properties
+          rm -f "$RUNNER_TEMP/tales-manor-release.jks"
